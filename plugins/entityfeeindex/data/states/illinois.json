@@ -1,0 +1,45 @@
+{
+  "slug": "illinois",
+  "name": "Illinois",
+  "code": "IL",
+  "region": "Midwest",
+  "lastVerifiedDate": "2026-12-20",
+  "domesticFormationFee": 150,
+  "domesticNotes": "Form LLC-5.5 Articles of Organization statutory filing fee is $150 under 805 ILCS 180/50-10.",
+  "foreignQualificationFee": 150,
+  "foreignNotes": "Form LLC-45.5 Application for Admission to Transact Business is $150 under 805 ILCS 180/50-10.",
+  "initialReportFee": 0,
+  "reportFrequency": "annual",
+  "reportFee": 75,
+  "annualFranchiseOrMinTax": 0,
+  "franchiseTaxNotes": "Illinois LLCs do not pay corporate franchise tax, but pass-through LLCs are subject to the 1.5% Illinois Personal Property Replacement Tax on net Illinois business income.",
+  "reportDueSchedule": "Annual Report ($75) due prior to the 1st day of the LLC's anniversary month each year.",
+  "latePenalty": "$100 statutory penalty if the annual report is filed more than 60 days past the due date.",
+  "processingNotes": "Online filings via Illinois Secretary of State (ilsos.gov) process in ~10 business days standard; 24-hour expedited service available for +$100.",
+  "publicationRequirement": false,
+  "publicationNotes": "No newspaper publication requirement.",
+  "sources": [
+    {
+      "label": "Illinois Compiled Statutes — 805 ILCS 180/50-10 LLC Statutory Fee Schedule",
+      "url": "https://law.justia.com/codes/illinois/chapter-805/act-805-ilcs-180/article-50/"
+    },
+    {
+      "label": "Illinois Secretary of State — LLC Online Formation & Annual Report Portal",
+      "url": "https://www.ilsos.gov/departments/business_services/annual_reports/llc_instructions.html"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does an Illinois LLC cost to form and maintain?",
+      "a": "Under 805 ILCS 180/50-10, Illinois charges $150 to form a domestic LLC (or register a foreign LLC) and $75 per year for the mandatory Annual Report."
+    },
+    {
+      "q": "When is the Illinois LLC Annual Report due?",
+      "a": "It is due prior to the first day of the anniversary month of formation or admission each year. Filing more than 60 days late triggers a $100 statutory penalty."
+    },
+    {
+      "q": "Do Illinois LLCs pay corporate franchise tax?",
+      "a": "No. Illinois franchise tax applies to corporations, not LLCs. However, Illinois LLCs do pay the 1.5% Personal Property Replacement Tax on net Illinois income."
+    }
+  ]
+}

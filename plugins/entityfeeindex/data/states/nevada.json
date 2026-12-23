@@ -1,0 +1,45 @@
+{
+  "slug": "nevada",
+  "name": "Nevada",
+  "code": "NV",
+  "region": "Mountain West",
+  "lastVerifiedDate": "2026-12-20",
+  "domesticFormationFee": 425,
+  "domesticNotes": "Total mandatory statutory startup cost is $425: $75 Articles of Organization + $150 Initial List of Managers/Members + $200 State Business License (all due at startup/within initial window).",
+  "foreignQualificationFee": 425,
+  "foreignNotes": "Total mandatory statutory startup cost is $425: $75 Foreign LLC Registration + $150 Initial List + $200 State Business License.",
+  "initialReportFee": 0,
+  "reportFrequency": "annual",
+  "reportFee": 350,
+  "annualFranchiseOrMinTax": 0,
+  "franchiseTaxNotes": "No state corporate or personal income tax; Nevada Commerce Tax applies only to businesses with >$4 million in Nevada gross revenue. However, every LLC pays $350/year combined for the Annual List ($150) + State Business License renewal ($200).",
+  "reportDueSchedule": "Annual List ($150) + State Business License ($200) = $350 due every year by the last day of the anniversary month.",
+  "latePenalty": "$175 combined statutory late penalty ($75 late Annual List + $100 late State Business License).",
+  "processingNotes": "Filed online via Nevada SilverFlume portal (nvsos.gov); standard online filings process in 1–3 business days.",
+  "publicationRequirement": false,
+  "publicationNotes": "No newspaper publication requirement.",
+  "sources": [
+    {
+      "label": "Nevada Secretary of State — Limited Liability Company Filing & Fee Portal",
+      "url": "https://www.nvsos.gov/sos/businesses/start-a-business/limited-liability-company"
+    },
+    {
+      "label": "Nevada Secretary of State — Business Entity Fee Schedule",
+      "url": "https://www.nvsos.gov/sos/businesses/commercial-recordings/forms-fees"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why does a Nevada LLC cost $425 to form when Articles are $75?",
+      "a": "Nevada requires every new LLC to file three mandatory statutory items at startup: Articles of Organization ($75), an Initial List of Managers/Members ($150), and a Nevada State Business License ($200), totaling $425."
+    },
+    {
+      "q": "What is the annual renewal cost of a Nevada LLC?",
+      "a": "Every Nevada domestic and foreign LLC pays $350 per year ($150 Annual List + $200 State Business License renewal) by the end of its anniversary month."
+    },
+    {
+      "q": "Is Wyoming cheaper than Nevada for a holding LLC?",
+      "a": "Yes. Wyoming costs $100 to form and $60/year to maintain ($340 over 5 years), whereas Nevada costs $425 to form and $350/year to maintain ($1,825 over 5 years)—a $1,485 statutory difference."
+    }
+  ]
+}

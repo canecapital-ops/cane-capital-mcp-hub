@@ -1,0 +1,488 @@
+{
+ "lastVerifiedDate": "2026-12-20",
+ "siteName": "StackCostIndex",
+ "domain": "stackcostindex.com",
+ "calculators": [
+  {
+   "slug": "make-vs-zapier-cost-calculator",
+   "category": "automation",
+   "title": "Make vs. Zapier Cost Calculator (2026 Verified Pricing)",
+   "h1": "Make vs. Zapier Cost Calculator",
+   "description": "Compare verified 2026 Make.com credit tiers against Zapier Professional & Team task tiers. Calculate exact monthly & annual TCO, cost per 1,000 runs, and break-even savings.",
+   "ctaVendors": [
+    "make",
+    "zapier"
+   ],
+   "faqs": [
+    {
+     "q": "How do Make credits compare to Zapier tasks?",
+     "a": "In Make, each module action inside a scenario consumes 1 credit. In Zapier, each successful action step consumes 1 task (and AI by Zapier steps consume 1–5 tasks depending on model tier). Because triggers and routers can differ, our calculator lets you tune average steps per run."
+    },
+    {
+     "q": "How much cheaper is Make than Zapier at 50,000 actions/month?",
+     "a": "At 50,000 actions/month on annual billing, Make Core scales around $45/mo whereas Zapier Professional 50,000 tasks is $289/mo ($433.50/mo monthly)—a savings of over 80% on pure execution volume."
+    },
+    {
+     "q": "When is Zapier still worth the higher price?",
+     "a": "Zapier shines when you need niche long-tail SaaS integrations (10,000+ apps), non-technical team onboarding, or Zapier MCP for quick agent tool connections without building custom webhooks."
+    }
+   ]
+  },
+  {
+   "slug": "make-vs-n8n-cost-calculator",
+   "category": "automation",
+   "title": "Make vs. n8n Cost Calculator (Cloud & Self-Hosted TCO)",
+   "h1": "Make vs. n8n Cost Calculator",
+   "description": "Compare Make's per-credit pricing against n8n's per-execution pricing (Cloud Starter/Pro and self-hosted VPS + DevOps overhead) using verified 2026 rate cards.",
+   "ctaVendors": [
+    "make",
+    "n8n"
+   ],
+   "faqs": [
+    {
+     "q": "Why does n8n beat Make on multi-step workflows?",
+     "a": "n8n bills per workflow execution regardless of whether your workflow has 3 nodes or 30 nodes. Make bills 1 credit per module action, so a 15-step workflow running 5,000 times uses 75,000 Make credits but only 5,000 n8n executions."
+    },
+    {
+     "q": "What hidden costs exist when self-hosting n8n?",
+     "a": "Self-hosting n8n Community Edition eliminates software license fees, but you still pay for VPS compute ($24–$110/mo), automated backups, SSL/reverse proxy upkeep, and engineering maintenance hours."
+    }
+   ]
+  },
+  {
+   "slug": "zapier-vs-n8n-cost-calculator",
+   "category": "automation",
+   "title": "Zapier vs. n8n Cost Calculator (2026 TCO Comparison)",
+   "h1": "Zapier vs. n8n Cost Calculator",
+   "description": "Calculate the exact break-even point between Zapier task plans and n8n Cloud or self-hosted VPS deployments—including engineering maintenance hours.",
+   "ctaVendors": [
+    "n8n",
+    "zapier"
+   ],
+   "faqs": [
+    {
+     "q": "At what volume does migrating from Zapier to n8n pay off?",
+     "a": "Teams running 10,000+ multi-step tasks per month typically cross $129–$253/mo on Zapier. Moving to n8n Cloud Starter (€20/mo annual) or Pro (€50/mo annual) can cut software spend by 60%–85%."
+    },
+    {
+     "q": "Does n8n charge extra for multi-step AI agent loops?",
+     "a": "No. n8n counts the entire workflow run as a single execution even when an AI agent loops through multiple tool calls, whereas Zapier bills 1–5 tasks per AI step and tool call."
+    }
+   ]
+  },
+  {
+   "slug": "workflow-automation-tco-calculator",
+   "category": "automation",
+   "title": "Workflow Automation TCO Calculator: Make vs. Zapier vs. n8n",
+   "h1": "Workflow Automation TCO Calculator",
+   "description": "Side-by-side 12-month Total Cost of Ownership calculator comparing Make, Zapier, n8n Cloud, and n8n Self-Hosted across software, AI step multipliers, and maintenance labor.",
+   "ctaVendors": [
+    "make",
+    "n8n",
+    "zapier"
+   ],
+   "faqs": [
+    {
+     "q": "What is included in a true workflow automation TCO?",
+     "a": "True TCO combines base subscription fees, overage or tier jumps, AI step multipliers, VPS infrastructure (if self-hosted), and monthly engineering hours spent maintaining broken webhooks and upgrades."
+    },
+    {
+     "q": "Should we choose annual or monthly billing?",
+     "a": "Make offers ~25% off annual billing, Zapier offers 33% off annual billing, and n8n Cloud saves ~17% annually. Start monthly for 30 days to baseline real volume, then lock annual once usage stabilizes."
+    }
+   ]
+  },
+  {
+   "slug": "agency-automation-margin-calculator",
+   "category": "automation",
+   "title": "AI Automation Agency Margin & Pricing Calculator (2026)",
+   "h1": "Agency Automation Margin Calculator",
+   "description": "Model retainer revenue, platform COGS (Make, Zapier, n8n), LLM token spend, and net gross margin per client for AI & workflow automation agencies.",
+   "ctaVendors": [
+    "make",
+    "n8n"
+   ],
+   "faqs": [
+    {
+     "q": "What gross margin should an automation agency target?",
+     "a": "High-performing automation agencies target 75%–88% gross margin on monthly maintenance retainers by keeping platform COGS (Make/n8n + LLM API) under 10%–15% of client retainer fees."
+    },
+    {
+     "q": "Should agencies bill clients on their own Make/Zapier account or the client's?",
+     "a": "Most agencies place high-volume Zapier accounts on the client's card to protect agency margin, or bundle Make/self-hosted n8n into a managed retainer where software costs stay predictable."
+    }
+   ]
+  },
+  {
+   "slug": "elevenlabs-cost-calculator",
+   "category": "voice",
+   "title": "ElevenLabs Cost Calculator (2026 Plans, Credits & API Pricing)",
+   "h1": "ElevenLabs Cost Calculator",
+   "description": "Calculate exact monthly ElevenLabs costs across Starter, Creator, Pro, Scale, Business, and ElevenAPI TTS/STT rates ($0.04–$0.08 per 1k characters).",
+   "ctaVendors": [
+    "elevenlabs"
+   ],
+   "faqs": [
+    {
+     "q": "How many characters equal one minute of spoken audio?",
+     "a": "Standard English speech averages 150 words per minute, or roughly 900 characters per minute. At ElevenLabs v4 Turbo / Flash pricing ($0.04 per 1,000 characters), 1 minute of TTS audio costs approximately $0.036."
+    },
+    {
+     "q": "Which ElevenLabs tier is best for production voice agents?",
+     "a": "Creator ($22/mo, 275 agent minutes) is ideal for prototyping, Pro ($99/mo, 1,238 agent minutes) fits early production, and Business ($990/mo) unlocks low-latency TTS down to $0.05/min."
+    }
+   ]
+  },
+  {
+   "slug": "ai-voice-agent-per-minute-calculator",
+   "category": "voice",
+   "title": "AI Voice Agent Cost Per Minute Calculator (STT + LLM + TTS + Telephony)",
+   "h1": "AI Voice Agent Per-Minute Cost Calculator",
+   "description": "Break down the exact per-minute unit economics of an AI voice agent: Speech-to-Text (Scribe Live), LLM tokens (OpenAI, Anthropic, xAI), TTS (ElevenLabs), and SIP/WebRTC telephony.",
+   "ctaVendors": [
+    "elevenlabs",
+    "make"
+   ],
+   "faqs": [
+    {
+     "q": "What is the real all-in cost per minute of an AI voice agent in 2026?",
+     "a": "A bundled ElevenAgents call runs ~$0.08/min plus LLM token pass-through (~$0.005–$0.02/min) and telephony (~$0.013/min for SIP), landing around $0.095–$0.12/min all-in. DIY modular pipelines with fast models can reach $0.05–$0.07/min."
+    },
+    {
+     "q": "Which component dominates voice agent cost?",
+     "a": "Text-to-Speech (TTS) and platform orchestration typically account for 60%–75% of per-minute cost, while fast LLM routing (gpt-6-luna or Claude Haiku 5.5) adds less than $0.005/min."
+    }
+   ]
+  },
+  {
+   "slug": "ai-customer-support-voice-roi-calculator",
+   "category": "voice",
+   "title": "AI Customer Support Voice Agent ROI Calculator (2026)",
+   "h1": "AI Voice Support ROI Calculator",
+   "description": "Compare human call-center hourly labor against AI voice agents (ElevenLabs + LLM + telephony) to calculate monthly savings, containment ROI, and payback period.",
+   "ctaVendors": [
+    "elevenlabs",
+    "make"
+   ],
+   "faqs": [
+    {
+     "q": "What containment rate is realistic for Tier-1 voice support?",
+     "a": "Well-scoped Tier-1 workflows (order status, appointment booking, billing FAQ, qualification) routinely achieve 50%–75% autonomous containment while escalating complex edge cases to human agents."
+    },
+    {
+     "q": "How fast do AI voice support deployments pay back?",
+     "a": "Replacing even 3,000 minutes/month of $26/hr live agent talk time (~$1,300+ direct labor before overhead) with ~$300–$360/mo in AI voice usage typically pays back implementation in under 45 days."
+    }
+   ]
+  },
+  {
+   "slug": "tts-api-pricing-calculator",
+   "category": "voice",
+   "title": "TTS & Speech-to-Text API Pricing Calculator (2026)",
+   "h1": "TTS & STT API Pricing Calculator",
+   "description": "Compare ElevenLabs v4, v4 Turbo, Flash, and Scribe v3 / v3 Live API costs by character volume, audio hours, and concurrency.",
+   "ctaVendors": [
+    "elevenlabs"
+   ],
+   "faqs": [
+    {
+     "q": "What is the price difference between ElevenLabs v4 and v4 Turbo?",
+     "a": "ElevenLabs v4 costs $0.08 per 1,000 characters for maximum studio expressiveness, while v4 Turbo and Flash cost $0.04 per 1,000 characters (50% less) with 75ms–100ms latency."
+    },
+    {
+     "q": "How much does real-time speech transcription cost?",
+     "a": "ElevenLabs Scribe v3 Live costs $0.22 per audio hour (~$0.0037/min), while batch Scribe v3 costs $0.20 per audio hour."
+    }
+   ]
+  },
+  {
+   "slug": "llm-workflow-token-cost-calculator",
+   "category": "voice",
+   "title": "LLM Workflow Token Cost Calculator: OpenAI vs. Anthropic vs. xAI (2026)",
+   "h1": "LLM Workflow Token Cost Calculator",
+   "description": "Compare verified Dec 2026 API token pricing across OpenAI (gpt-6 series), Anthropic (Claude 5.5 series), and xAI (Grok 4.5–4.7) with prompt caching savings.",
+   "ctaVendors": [
+    "make",
+    "elevenlabs",
+    "railway"
+   ],
+   "faqs": [
+    {
+     "q": "How much does prompt caching reduce workflow LLM bills?",
+     "a": "Cached input tokens drop by 75%–95% across OpenAI, Anthropic, and xAI (e.g., $2.00/M to $0.10/M on gpt-6.2-sol and Claude Sonnet 5.5). Repeated system prompts and tool definitions benefit immediately."
+    },
+    {
+     "q": "When should workflows route to budget models like gpt-6-luna or Claude Haiku 5.5?",
+     "a": "Use $0.10/$0.50 per 1M token models for classification, JSON extraction, routing, and summarization, and reserve $2/$10+ frontier models for multi-step reasoning or customer-facing synthesis."
+    }
+   ]
+  },
+  {
+   "slug": "kinsta-vs-cloudways-cost-calculator",
+   "category": "hosting",
+   "title": "Kinsta vs. Cloudways Cost Calculator (2026 Verified Pricing)",
+   "h1": "Kinsta vs. Cloudways Cost Calculator",
+   "description": "Compare Kinsta's per-site/visit managed WordPress plans against Cloudways' per-server DigitalOcean Premium plans (unlimited sites & visits) to see exact monthly & annual TCO.",
+   "ctaVendors": [
+    "kinsta",
+    "cloudways",
+    "railway"
+   ],
+   "faqs": [
+    {
+     "q": "Why is Cloudways usually cheaper for multi-site portfolios?",
+     "a": "Cloudways bills per server ($14–$99/mo on DigitalOcean Premium) with unlimited websites and visits. Kinsta bills by WordPress install count and monthly visit caps ($35/mo for 1 site up to $675/mo for 60 sites)."
+    },
+    {
+     "q": "When is Kinsta worth the premium over Cloudways?",
+     "a": "Kinsta is ideal when you want hands-off container isolation, guaranteed 24/7 WordPress engineering support, zero server tuning, and predictable agency workflows without managing server RAM sizing."
+    }
+   ]
+  },
+  {
+   "slug": "kinsta-vs-wp-engine-cost-calculator",
+   "category": "hosting",
+   "title": "Kinsta vs. WP Engine Cost Calculator (2026 TCO Comparison)",
+   "h1": "Kinsta vs. WP Engine Cost Calculator",
+   "description": "Compare Kinsta Single/WP plans against WP Engine Essential & Business tiers across site count, monthly visits, storage, and annual billing discounts.",
+   "ctaVendors": [
+    "kinsta",
+    "wpengine",
+    "railway"
+   ],
+   "faqs": [
+    {
+     "q": "How do Kinsta and WP Engine compare on entry-level pricing?",
+     "a": "On annual billing, WP Engine Essential starts at $28/mo for 1 site (25k visits) while Kinsta Single 35k is $30/mo annual ($35/mo monthly) with the first month free and 35k visits included."
+    },
+    {
+     "q": "How do multi-site agency plans compare at 10–30 sites?",
+     "a": "WP Engine Essential scales to 10 sites ($115/mo annual) and 30 sites ($290/mo annual), while Kinsta WP 10 is $188/mo annual (315k visits) and WP 20 is $284/mo annual (500k visits)."
+    }
+   ]
+  },
+  {
+   "slug": "cloudways-vs-wp-engine-cost-calculator",
+   "category": "hosting",
+   "title": "Cloudways vs. WP Engine Cost Calculator (2026 Pricing)",
+   "h1": "Cloudways vs. WP Engine Cost Calculator",
+   "description": "Compare Cloudways DigitalOcean Premium servers against WP Engine Essential & Business tiers across multi-site portfolios, visit spikes, and DevOps effort.",
+   "ctaVendors": [
+    "cloudways",
+    "wpengine",
+    "railway"
+   ],
+   "faqs": [
+    {
+     "q": "Does Cloudways charge visit overage fees like WP Engine?",
+     "a": "No. Cloudways does not meter monthly visits—you scale vertically when CPU/RAM utilization grows. WP Engine plans carry visit allowances (25k–800k/mo) where sustained overages require tier upgrades."
+    },
+    {
+     "q": "Which host is better for non-technical marketing teams?",
+     "a": "WP Engine offers a more turnkey WordPress-only dashboard with Genesis Blocks and phone support on Business, whereas Cloudways gives technical teams and agencies far lower per-site cost."
+    }
+   ]
+  },
+  {
+   "slug": "managed-wordpress-tco-calculator",
+   "category": "hosting",
+   "title": "Managed WordPress Hosting TCO Calculator: Kinsta vs. Cloudways vs. WP Engine",
+   "h1": "Managed WordPress TCO Calculator",
+   "description": "All-in 12-month Total Cost of Ownership benchmark comparing Kinsta, Cloudways, and WP Engine by site count, monthly traffic, storage, and management hours.",
+   "ctaVendors": [
+    "kinsta",
+    "cloudways",
+    "wpengine",
+    "railway"
+   ],
+   "faqs": [
+    {
+     "q": "What hidden costs should I factor into managed WordPress TCO?",
+     "a": "Beyond base monthly fees, factor in extra site add-ons ($30/mo on Kinsta), extra disk space ($20/20GB on Kinsta), annual vs. monthly discounts, and internal engineering hours spent tuning servers on Cloudways."
+    },
+    {
+     "q": "How much can switching hosts save a 10-site business?",
+     "a": "A 10-site portfolio with 150k total monthly visits runs ~$37–$54/mo on Cloudways, ~$115/mo annual on WP Engine, and ~$188–$225/mo on Kinsta—a $1,000–$2,000/yr spread."
+    }
+   ]
+  },
+  {
+   "slug": "agency-hosting-reseller-margin-calculator",
+   "category": "hosting",
+   "title": "Agency WordPress Hosting Reseller Margin Calculator (2026)",
+   "h1": "Agency Hosting Reseller Margin Calculator",
+   "description": "Calculate monthly recurring profit and gross margin when reselling managed WordPress care plans hosted on Cloudways, Kinsta, or WP Engine.",
+   "ctaVendors": [
+    "cloudways",
+    "kinsta",
+    "railway"
+   ],
+   "faqs": [
+    {
+     "q": "How much do agencies charge clients for WordPress hosting & care plans?",
+     "a": "Agencies typically charge $49–$149/mo per client site for managed hosting, uptime monitoring, plugin updates, and backups—yielding 75%–92% gross margin on Cloudways or 60%–80% on Kinsta Agency plans."
+    },
+    {
+     "q": "At how many client sites does Kinsta Agency vs. Cloudways maximize profit?",
+     "a": "Cloudways delivers the highest raw margin at every tier (often >90% at 15+ sites), while Kinsta WP 20/40/60 plans minimize agency support labor with isolated containers and 24/7 Kinsta engineers."
+    }
+   ]
+  },
+  {
+   "slug": "self-hosting-n8n-on-railway-cost",
+   "category": "automation",
+   "title": "Self-Hosting n8n on Railway Cost Calculator: n8n Cloud vs Make (2026)",
+   "h1": "Self-Hosting n8n on Railway Cost Calculator",
+   "description": "Estimate the monthly cost of self-hosting n8n on Railway from Railway's published per-second CPU, memory and volume rates, then compare it with n8n Cloud and Make.com at your workflow volume, with optional DevOps time.",
+   "ctaVendors": [
+    "railway",
+    "make",
+    "n8n"
+   ],
+   "faqs": [
+    {
+     "q": "How does Railway bill a self-hosted n8n instance?",
+     "a": "Railway bills usage per second: $0.00000772 per vCPU-second of active CPU, $0.00000386 per GB-second of memory while the service is awake, $0.00000006 per GB-second of volume storage, and $0.05 per GB of egress (railway.com/pricing, checked Dec 21, 2026). The Hobby plan has a $5 monthly minimum that includes $5 of usage, and Pro has a $20 monthly minimum that includes $20 of usage. This calculator converts those per-second rates to a 730-hour month and charges the larger of the plan minimum or measured usage."
+    },
+    {
+     "q": "Is self-hosting n8n on Railway cheaper than n8n Cloud?",
+     "a": "It depends on execution volume, how much CPU and memory your instance actually uses, and whether you count maintenance time. n8n Cloud bills per workflow execution (Starter €20/mo billed annually for 2,500 executions; Pro €50/mo billed annually for 10,000), while Railway bills resources. Use the sliders to size the instance and add DevOps hours to see the break-even for your workload."
+    },
+    {
+     "q": "Does the Railway estimate include a database?",
+     "a": "You can add an optional always-on Postgres service on the same Railway project. Its CPU, memory and volume are sized with the same sliders and billed at the same published Railway rates. LLM API tokens, backups beyond the volume you size, and taxes are excluded."
+    }
+   ]
+  },
+  {
+   "slug": "zapier-vs-make-vs-n8n-pricing",
+   "category": "automation",
+   "title": "Zapier vs Make.com vs n8n Pricing Calculator (2026 Task-Volume Comparison)",
+   "h1": "Zapier vs. Make.com vs. n8n Pricing & Task-Volume Calculator",
+   "description": "Compare Zapier tasks, Make.com credits and n8n workflow executions side by side at your monthly run volume and steps per run, on annual or monthly billing, with cost per 1,000 runs and 12-month totals.",
+   "ctaVendors": [
+    "make",
+    "railway",
+    "zapier",
+    "n8n"
+   ],
+   "faqs": [
+    {
+     "q": "Why do Zapier, Make and n8n prices differ so much at the same workload?",
+     "a": "They bill different units. Zapier counts 1 task per successful action step, Make counts 1 credit per module action, and n8n counts 1 workflow execution regardless of how many steps run inside it. Workflows with many steps therefore consume more Zapier tasks and Make credits than n8n executions."
+    },
+    {
+     "q": "Which is cheapest: Zapier, Make or n8n?",
+     "a": "There is no single answer. At high step counts n8n Cloud is often the lowest list price because steps are unlimited per execution, and Make is usually well below Zapier on pure execution volume. Zapier can still be the right fit for niche app coverage (10,000+ apps) or Zapier MCP. Self-hosted n8n adds server and maintenance costs, which the Railway calculator on this site models."
+    },
+    {
+     "q": "Are annual discounts included?",
+     "a": "Yes, when you select annual billing. The calculator applies Make's ~25% annual discount, Zapier's 33% annual discount, and n8n's annual prices (€20 vs €24 Starter, €50 vs €60 Pro per month). n8n euro prices are converted at the site's €1 = $1.08 reference rate."
+    }
+   ]
+  },
+  {
+   "slug": "ai-agent-stack-cost",
+   "category": "automation",
+   "title": "Open-Source AI Agent Stack Hosting Cost Calculator: Railway, n8n, Make, Crawl4AI, Firecrawl, Qdrant (2026)",
+   "h1": "Open-Source AI Agent Stack Hosting & Automation Cost Calculator",
+   "description": "Price a self-hosted AI agent stack (n8n, Crawl4AI, Qdrant and LangGraph on Railway) against n8n Cloud or Make.com automation plus Firecrawl's published cloud plans, at your monthly runs and pages crawled.",
+   "ctaVendors": [
+    "railway",
+    "make",
+    "n8n"
+   ],
+   "faqs": [
+    {
+     "q": "What does an open-source AI agent stack cost to host?",
+     "a": "The open-source software (n8n Community Edition, Crawl4AI, Qdrant and LangGraph) has no license fee for self-hosting, so the hosting bill is the infrastructure. This calculator prices each always-on service on Railway at Railway's published per-second CPU, memory and volume rates, subject to the Hobby ($5) or Pro ($20) monthly minimum. LLM API tokens are excluded because they are billed separately by the model provider."
+    },
+    {
+     "q": "Crawl4AI or Firecrawl: which costs less?",
+     "a": "Crawl4AI is open source and self-hosted, so its cost is the server it runs on. Firecrawl is a managed API with published plans: Free 1,000 credits/month, Hobby $19/mo monthly or $16/mo billed annually for 15,000 credits, Standard $99 or $83 for 100,000, Growth $399 or $333 for 500,000, and Scale $749 or $599 for 1,000,000 (firecrawl.dev/pricing, checked Dec 21, 2026). The calculator picks the cheapest Firecrawl plan that covers your monthly pages."
+    },
+    {
+     "q": "Is Qdrant free?",
+     "a": "Qdrant is open source and can be self-hosted, and Qdrant Cloud offers a free-forever tier with a single node of 0.5 vCPU, 1 GB RAM and 4 GB disk for testing and prototypes (qdrant.tech/pricing, checked Dec 21, 2026). Larger production clusters on Qdrant Cloud are usage-based; this calculator models self-hosted Qdrant on Railway."
+    }
+   ]
+  },
+  {
+   "slug": "make-com-pricing-calculator",
+   "category": "automation",
+   "title": "Make.com Pricing Calculator (2026): Credits, Core, Pro & Teams Cost",
+   "h1": "Make.com Pricing Calculator",
+   "description": "Estimate your monthly and annual Make.com bill from verified 2026 list prices: Free (1,000 credits), Core from $12/mo, Pro from $21/mo and Teams from $38/mo per 10,000 credits, with volume discounts on larger credit blocks and about 25% off annual billing.",
+   "ctaVendors": [
+    "make",
+    "zapier",
+    "n8n"
+   ],
+   "faqs": [
+    {
+     "q": "How much does Make.com cost per month in 2026?",
+     "a": "Make's Free plan includes 1,000 credits per month. Paid plans start at $12/mo (Core), $21/mo (Pro) and $38/mo (Teams) per 10,000-credit block on monthly billing, with about 25% off when billed annually. Larger credit blocks get 5%, 10% or 15% volume discounts."
+    },
+    {
+     "q": "What counts as a Make credit?",
+     "a": "In Make, each module action inside a scenario consumes 1 credit. A workflow that runs 10,000 times with 5 action steps uses about 50,000 credits per month."
+    },
+    {
+     "q": "Is annual billing cheaper on Make?",
+     "a": "Yes. Make's annual billing is about 25% cheaper than monthly billing on the same credit block, so a $12/mo Core block is about $9/mo equivalent when billed annually."
+    }
+   ]
+  },
+  {
+   "slug": "railway-pricing-calculator",
+   "category": "hosting",
+   "title": "Railway Pricing Calculator (2026): vCPU, Memory, Volume & Egress Cost",
+   "h1": "Railway Pricing Calculator",
+   "description": "Estimate a monthly Railway bill from verified per-second usage rates: CPU $0.00000772 per vCPU-second, memory $0.00000386 per GB-second, volumes $0.00000006 per GB-second and egress $0.05/GB, with the Hobby ($5/mo) and Pro ($20/mo) plan minimums.",
+   "ctaVendors": [
+    "railway",
+    "make"
+   ],
+   "faqs": [
+    {
+     "q": "How does Railway pricing work?",
+     "a": "Railway bills actual usage per second: $0.00000772 per vCPU-second, $0.00000386 per GB-second of memory, $0.00000006 per GB-second of volume storage, and $0.05 per GB of egress. Hobby has a $5/mo minimum that includes $5 of usage; Pro has a $20/mo minimum that includes $20 of usage."
+    },
+    {
+     "q": "How much does a small always-on Railway service cost?",
+     "a": "A service averaging 0.5 vCPU and 0.5 GB RAM running all month uses roughly $14 of CPU and RAM at list rates (730-hour month), before volumes and egress. Your actual bill depends on average resource use, which is often below peak allocation."
+    },
+    {
+     "q": "When does the Railway plan minimum matter?",
+     "a": "If measured usage is below the plan minimum, you pay the minimum ($5 Hobby or $20 Pro). Once usage exceeds the minimum, you pay usage."
+    }
+   ]
+  },
+  {
+   "slug": "zapier-pricing-calculator",
+   "category": "automation",
+   "title": "Zapier Pricing Calculator (2026): Task Tiers, Pro vs Team Cost",
+   "h1": "Zapier Pricing Calculator",
+   "description": "Estimate your Zapier bill from verified 2026 task tiers: Professional from $19.99/mo (annual) for 750 tasks up to 1,000,000 tasks, Team plans, monthly vs annual billing (about 33% off annually), and cost per 1,000 tasks.",
+   "ctaVendors": [
+    "make",
+    "zapier",
+    "n8n"
+   ],
+   "faqs": [
+    {
+     "q": "How much does Zapier cost per month in 2026?",
+     "a": "Zapier Professional starts at $19.99/mo billed annually ($29.99 monthly) for 750 tasks. Price scales with the task tier, for example $129/mo annual for 10,000 tasks and $289/mo annual for 50,000 tasks."
+    },
+    {
+     "q": "What counts as a Zapier task?",
+     "a": "Each successful action step counts as 1 task. AI by Zapier steps can count as 1 to 5 tasks depending on the model tier. Triggers generally do not count as tasks."
+    },
+    {
+     "q": "Is Zapier cheaper billed annually?",
+     "a": "Yes. Zapier annual billing is about 33% cheaper than monthly billing on the same task tier."
+    }
+   ]
+  }
+ ]
+}

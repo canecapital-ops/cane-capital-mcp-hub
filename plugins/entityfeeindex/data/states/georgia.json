@@ -1,0 +1,45 @@
+{
+  "slug": "georgia",
+  "name": "Georgia",
+  "code": "GA",
+  "region": "Southeast",
+  "lastVerifiedDate": "2026-12-20",
+  "domesticFormationFee": 100,
+  "domesticNotes": "Articles of Organization statutory fee is $100 online ($110 by mail/paper with $10 service charge).",
+  "foreignQualificationFee": 225,
+  "foreignNotes": "Certificate of Authority for a Foreign LLC is $225 online ($235 by mail).",
+  "initialReportFee": 0,
+  "reportFrequency": "annual",
+  "reportFee": 50,
+  "annualFranchiseOrMinTax": 0,
+  "franchiseTaxNotes": "No franchise tax or minimum annual LLC tax for pass-through LLCs; standard Georgia state income tax applies to members.",
+  "reportDueSchedule": "Annual Registration ($50 online; $60 by mail) due between January 1 and April 1 each year.",
+  "latePenalty": "$25 late fee after April 1 (verified on georgia.gov/renew-llc); continued failure leads to administrative dissolution.",
+  "processingNotes": "Filed online via Georgia Corporations Division eCorp portal (ecorp.sos.ga.gov); typically processed in 5–7 business days.",
+  "publicationRequirement": false,
+  "publicationNotes": "No newspaper publication requirement for LLCs (Georgia's publication rule applies only to corporations).",
+  "sources": [
+    {
+      "label": "Georgia.gov — Renew an LLC (April 1 Deadline & $25 Late Fee)",
+      "url": "https://georgia.gov/renew-llc"
+    },
+    {
+      "label": "Georgia Secretary of State — Corporations Division eCorp Portal",
+      "url": "https://ecorp.sos.ga.gov/"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the Georgia LLC Annual Registration deadline and fee?",
+      "a": "Georgia LLC Annual Registration is due between January 1 and April 1 each year. The fee is $50 online ($60 by mail), with a $25 late penalty after April 1."
+    },
+    {
+      "q": "How much does it cost to foreign-qualify an LLC in Georgia?",
+      "a": "Registering an out-of-state (foreign) LLC in Georgia costs $225 online ($235 by mail)—more than double the $100 domestic formation fee."
+    },
+    {
+      "q": "Do Georgia LLCs need to publish a notice in a newspaper?",
+      "a": "No. Georgia's notice-of-intent publication requirement applies to corporations, not LLCs."
+    }
+  ]
+}

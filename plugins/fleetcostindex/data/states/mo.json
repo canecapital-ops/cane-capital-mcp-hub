@@ -1,0 +1,32 @@
+{
+ "slug": "missouri",
+ "code": "MO",
+ "name": "Missouri",
+ "quarter": "4Q 2026",
+ "iftaMatrixUpdated": "2026-12-21",
+ "lastVerifiedDate": "2026-12-21",
+ "dieselRate": 0.295,
+ "gasolineRate": 0.295,
+ "surchargeRate": 0,
+ "splitRateNote": null,
+ "iftaSourceUrl": "https://www.iftach.org/taxmatrix4/Taxmatrix.php?QY=4Q2026",
+ "stateAgencyName": "Missouri Department of Transportation — Motor Carrier Services (IFTA)",
+ "stateAgencyUrl": "https://www.modot.org/ifta",
+ "irpNote": "Missouri-based interstate carriers obtain IRP apportioned plates and IFTA credentials through MoDOT Motor Carrier Services.",
+ "fuelPermitNote": "Qualified motor vehicles (26,001+ lbs GVW or 3+ axles) without an IFTA license must buy a temporary Missouri trip/fuel permit before operating in the state; confirm current permit terms with Missouri Department of Transportation.",
+ "corridorHighlights": "At $0.2950/gal for Special Diesel in 4Q 2026, Missouri is one of the lower-tax freight states on I-70, I-44 and I-35, so fuel bought in Missouri and burned in higher-tax neighboring states such as Illinois typically produces an IFTA balance owed.",
+ "faqs": [
+  {
+   "q": "What is the Missouri IFTA diesel fuel tax rate for 4Q 2026?",
+   "a": "Per the official IFTA, Inc. 4Q 2026 Tax Matrix (checked Dec 21, 2026), Missouri gasoline and Special Diesel are both taxed at $0.2950 per U.S. gallon."
+  },
+  {
+   "q": "When are Missouri quarterly IFTA returns due?",
+   "a": "IFTA returns are due by the last day of the month following each quarter: April 30 (Q1), July 31 (Q2), October 31 (Q3), and January 31 (Q4)."
+  },
+  {
+   "q": "How do I calculate net Missouri IFTA tax owed?",
+   "a": "Divide Missouri taxable miles by your fleet's quarterly MPG to get Missouri taxable gallons, subtract tax-paid diesel gallons purchased in Missouri, and multiply the net gallons by $0.2950."
+  }
+ ]
+}

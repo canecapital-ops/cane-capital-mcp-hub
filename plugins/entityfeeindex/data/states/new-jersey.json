@@ -1,0 +1,45 @@
+{
+ "slug": "new-jersey",
+ "name": "New Jersey",
+ "code": "NJ",
+ "region": "Mid-Atlantic",
+ "lastVerifiedDate": "2026-12-21",
+ "domesticFormationFee": 100,
+ "domesticNotes": "Certificate of Formation statutory fee is $100 per the NJ Division of Revenue and Enterprise Services LLC filing fee schedule.",
+ "foreignQualificationFee": 100,
+ "foreignNotes": "Certificate of Registration for a foreign LLC is $100 (same as domestic formation).",
+ "initialReportFee": 0,
+ "reportFrequency": "annual",
+ "reportFee": 75,
+ "annualFranchiseOrMinTax": 0,
+ "franchiseTaxNotes": "No separate Secretary of State franchise tax is listed on the LLC filing fee schedule; the $75 Annual Report is the recurring state filing. New Jersey partnership/LLC filing fees or minimum taxes administered by the Division of Taxation are not included.",
+ "reportDueSchedule": "Annual Report ($75) filed with the NJ Division of Revenue and Enterprise Services, due each year by the end of the LLC's anniversary month.",
+ "latePenalty": "Continued failure to file annual reports can lead to revocation of the LLC's charter; confirm current reinstatement fees with NJ DORES.",
+ "processingNotes": "Filed online through the NJ Division of Revenue and Enterprise Services business filing portal.",
+ "publicationRequirement": false,
+ "publicationNotes": "No newspaper publication requirement.",
+ "sources": [
+  {
+   "label": "NJ Division of Revenue and Enterprise Services — Filing Fees (LLC Certificate of Formation $100, Foreign $100, Annual Report $75)",
+   "url": "https://www.state.nj.us/treasury/revenue/fees.shtml"
+  },
+  {
+   "label": "Business.NJ.gov — Taxes and Annual Report",
+   "url": "https://business.nj.gov/pages/filings-and-accounting"
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How much does it cost to form an LLC in New Jersey?",
+   "a": "The NJ Division of Revenue and Enterprise Services fee schedule lists $100 for an LLC Certificate of Formation."
+  },
+  {
+   "q": "What is the New Jersey LLC Annual Report fee?",
+   "a": "The Annual Report fee is $75 per year, due by the end of the LLC's anniversary month. Over 5 years that is $100 formation + 4 annual reports ($300) = $400 in statutory state fees."
+  },
+  {
+   "q": "How much is foreign LLC registration in New Jersey?",
+   "a": "A Certificate of Registration for a foreign LLC costs $100, plus the $75 Annual Report each year."
+  }
+ ]
+}

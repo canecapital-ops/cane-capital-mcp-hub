@@ -1,0 +1,32 @@
+{
+  "slug": "california",
+  "code": "CA",
+  "name": "California",
+  "quarter": "4Q 2026",
+  "iftaMatrixUpdated": "2026-12-17",
+  "lastVerifiedDate": "2026-12-20",
+  "dieselRate": 0.979,
+  "gasolineRate": null,
+  "surchargeRate": 0,
+  "splitRateNote": "California does not tax gasoline under IFTA (marked N/A on IFTA Matrix); Special Diesel and Biodiesel are $0.9790/gal in 4Q 2026.",
+  "iftaSourceUrl": "https://www.iftach.org/taxmatrix4/Taxmatrix.php?QY=4Q2026",
+  "stateAgencyName": "California Department of Tax and Fee Administration (CDTFA)",
+  "stateAgencyUrl": "https://cdtfa.ca.gov/formspubs/pub50/introduction.htm",
+  "irpNote": "California IRP apportioned registration is administered by the California DMV, separate from CDTFA IFTA fuel tax accounts.",
+  "fuelPermitNote": "Non-IFTA interstate diesel carriers entering California must purchase a California Fuel Trip Permit from CDTFA prior to operation.",
+  "corridorHighlights": "At $0.9790/gal in 4Q 2026, California carries the highest diesel IFTA rate among the top 10 U.S. freight states. Purchasing diesel in California yields a large $0.9790/gal tax-paid credit that offsets IFTA liabilities in neighboring lower-tax states.",
+  "faqs": [
+    {
+      "q": "What is the California IFTA diesel tax rate in 4Q 2026?",
+      "a": "According to the official IFTA, Inc. 4Q 2026 Tax Matrix, California's Special Diesel and Biodiesel tax rate is $0.9790 per U.S. gallon."
+    },
+    {
+      "q": "Does California include gasoline in IFTA?",
+      "a": "No. Under California's IFTA footnote (#1), gasoline is not subject to IFTA reporting in California; diesel and alternative fuels such as CNG, LNG, and propane are reported."
+    },
+    {
+      "q": "Should I fuel inside or outside California for IFTA optimization?",
+      "a": "IFTA equalizes fuel tax by where miles are driven, not where fuel is bought. Compare base pump price minus $0.9790/gal in California against base pump price minus the local tax in Arizona or Nevada to find the lowest true pre-tax diesel price."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "florida",
+  "name": "Florida",
+  "code": "FL",
+  "region": "Southeast",
+  "lastVerifiedDate": "2026-12-20",
+  "domesticFormationFee": 125,
+  "domesticNotes": "$125 total ($100 Articles of Organization + $25 mandatory Registered Agent designation fee) via Sunbiz.",
+  "foreignQualificationFee": 125,
+  "foreignNotes": "$125 total ($100 Foreign LLC Qualification + $25 Registered Agent designation fee).",
+  "initialReportFee": 0,
+  "reportFrequency": "annual",
+  "reportFee": 138.75,
+  "annualFranchiseOrMinTax": 0,
+  "franchiseTaxNotes": "No state personal income tax; pass-through LLCs pay no Florida corporate income tax (only C-Corp taxed entities pay FL corporate tax).",
+  "reportDueSchedule": "Annual Report ($138.75) due between January 1 and May 1 every year starting the year after formation.",
+  "latePenalty": "Strict $400 mandatory late fee if filed after May 1 (cannot be waived by the Division of Corporations); administrative dissolution occurs in late September.",
+  "processingNotes": "Filed online via Sunbiz (efile.sunbiz.org); credit/debit filings typically post in 2–3 business days.",
+  "publicationRequirement": false,
+  "publicationNotes": "No newspaper publication requirement.",
+  "sources": [
+    {
+      "label": "Florida Division of Corporations (Sunbiz) — LLC Articles of Organization Fees",
+      "url": "https://efile.sunbiz.org/llc_filing_help.html"
+    },
+    {
+      "label": "Florida Division of Corporations (Sunbiz) — LLC Annual Report ($138.75) & $400 Late Fee",
+      "url": "https://efile.sunbiz.org/llc_ar_help.html"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much is the Florida LLC Annual Report in 2026?",
+      "a": "The Florida LLC Annual Report fee is $138.75 if filed electronically via Sunbiz between January 1 and May 1."
+    },
+    {
+      "q": "Can the Florida $400 LLC late fee be waived?",
+      "a": "No. Florida Statute mandates a non-waivable $400 late fee for any LLC annual report filed after May 1, bringing a late filing to $538.75."
+    },
+    {
+      "q": "What does it cost to register a foreign LLC in Florida?",
+      "a": "Florida charges $125 ($100 qualification + $25 registered agent designation) to foreign-qualify an out-of-state LLC, plus the same $138.75 annual report every year."
+    }
+  ]
+}

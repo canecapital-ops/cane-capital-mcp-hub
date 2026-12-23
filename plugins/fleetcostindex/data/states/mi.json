@@ -1,0 +1,32 @@
+{
+ "slug": "michigan",
+ "code": "MI",
+ "name": "Michigan",
+ "quarter": "4Q 2026",
+ "iftaMatrixUpdated": "2026-12-21",
+ "lastVerifiedDate": "2026-12-21",
+ "dieselRate": 0.524,
+ "gasolineRate": 0.524,
+ "surchargeRate": 0,
+ "splitRateNote": null,
+ "iftaSourceUrl": "https://www.iftach.org/taxmatrix4/Taxmatrix.php?QY=4Q2026",
+ "stateAgencyName": "Michigan Department of Treasury — Motor Fuel Taxes",
+ "stateAgencyUrl": "https://www.michigan.gov/taxes/business-taxes/motor-fuel",
+ "irpNote": "Michigan-based interstate carriers register apportioned IRP plates and their IFTA license through Michigan's motor carrier tax programs administered with the Michigan Department of Treasury.",
+ "fuelPermitNote": "Qualified motor vehicles (26,001+ lbs GVW or 3+ axles) without an IFTA license must buy a temporary Michigan trip/fuel permit before operating in the state; confirm current permit terms with Michigan Department of Treasury.",
+ "corridorHighlights": "At $0.5240/gal for Special Diesel in 4Q 2026, Michigan sits above the $0.20/gal rate in Texas and below Illinois ($0.7380/gal). Detroit and Port Huron are major US-Canada freight crossings on I-75 and I-94.",
+ "faqs": [
+  {
+   "q": "What is the Michigan IFTA diesel fuel tax rate for 4Q 2026?",
+   "a": "Per the official IFTA, Inc. 4Q 2026 Tax Matrix (checked Dec 21, 2026), Michigan gasoline and Special Diesel are both taxed at $0.5240 per U.S. gallon, with no separate IFTA surcharge."
+  },
+  {
+   "q": "When are Michigan quarterly IFTA returns due?",
+   "a": "IFTA returns are due by the last day of the month following each quarter: April 30 (Q1), July 31 (Q2), October 31 (Q3), and January 31 (Q4)."
+  },
+  {
+   "q": "How do I calculate net Michigan IFTA tax owed?",
+   "a": "Divide Michigan taxable miles by your fleet's quarterly MPG to get Michigan taxable gallons, subtract tax-paid diesel gallons purchased in Michigan, and multiply the net gallons by $0.5240."
+  }
+ ]
+}

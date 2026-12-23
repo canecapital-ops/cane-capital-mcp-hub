@@ -1,0 +1,32 @@
+{
+  "slug": "georgia",
+  "code": "GA",
+  "name": "Georgia",
+  "quarter": "4Q 2026",
+  "iftaMatrixUpdated": "2026-12-17",
+  "lastVerifiedDate": "2026-12-20",
+  "dieselRate": 0.373,
+  "gasolineRate": 0.333,
+  "surchargeRate": 0,
+  "splitRateNote": null,
+  "iftaSourceUrl": "https://www.iftach.org/taxmatrix4/Taxmatrix.php?QY=4Q2026",
+  "stateAgencyName": "Georgia Department of Revenue (DOR)",
+  "stateAgencyUrl": "https://dor.georgia.gov/taxes/international-fuel-tax-agreement",
+  "irpNote": "Georgia manages both IFTA (via Georgia Tax Center) and IRP apportioned registration through the Georgia Department of Revenue.",
+  "fuelPermitNote": "Interstate carriers without IFTA decals must purchase a Georgia temporary fuel permit prior to crossing into Georgia on I-75, I-85, I-20, or I-95.",
+  "corridorHighlights": "Serving the Port of Savannah and the Atlanta I-75/I-85/I-20 freight triangle, Georgia's 4Q 2026 Special Diesel rate is $0.3730/gal—moderately lower than neighboring Florida ($0.4097) and North Carolina ($0.4100), but higher than Tennessee ($0.2700).",
+  "faqs": [
+    {
+      "q": "What is the Georgia IFTA diesel tax rate in 4Q 2026?",
+      "a": "Per the official IFTA, Inc. 4Q 2026 Tax Matrix, Georgia Special Diesel and Biodiesel are taxed at $0.3730 per U.S. gallon (Gasoline is $0.3330/gal)."
+    },
+    {
+      "q": "Where do Georgia carriers file quarterly IFTA returns?",
+      "a": "Georgia-based carriers file and pay quarterly IFTA returns online through the Georgia Tax Center (GTC) operated by the Georgia Department of Revenue."
+    },
+    {
+      "q": "Does Georgia charge an extra IFTA surcharge on diesel?",
+      "a": "No. Georgia's 4Q 2026 IFTA matrix lists a single $0.3730/gal Special Diesel rate with no separate IFTA surcharge."
+    }
+  ]
+}

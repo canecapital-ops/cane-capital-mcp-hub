@@ -1,0 +1,41 @@
+{
+  "slug": "ohio",
+  "name": "Ohio",
+  "code": "OH",
+  "region": "Midwest",
+  "lastVerifiedDate": "2026-12-20",
+  "domesticFormationFee": 99,
+  "domesticNotes": "Form 610 Articles of Organization statutory filing fee is $99 (verified on ohiosos.gov).",
+  "foreignQualificationFee": 99,
+  "foreignNotes": "Form 617 Registration of a Foreign LLC is $99 (verified on ohiosos.gov).",
+  "initialReportFee": 0,
+  "reportFrequency": "none",
+  "reportFee": 0,
+  "annualFranchiseOrMinTax": 0,
+  "franchiseTaxNotes": "Ohio LLCs have NO annual report and $0 ongoing Secretary of State renewal fees. Ohio's Commercial Activity Tax (CAT) applies only to businesses with over $6 million in annual Ohio taxable gross receipts (2025–2026 exemption threshold).",
+  "reportDueSchedule": "No annual or biennial report required for Ohio LLCs.",
+  "latePenalty": "None for annual reports (not applicable to LLCs).",
+  "processingNotes": "Filed online via Ohio Business Central (bsportal.ohiosos.gov); typically approved within 1–3 business days.",
+  "publicationRequirement": false,
+  "publicationNotes": "No newspaper publication requirement.",
+  "sources": [
+    {
+      "label": "Ohio Secretary of State — Business Filing Forms & Fee Schedule ($99 Domestic & Foreign)",
+      "url": "https://www.ohiosos.gov/business/business-filing-forms"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do Ohio LLCs pay an annual report fee?",
+      "a": "No. Ohio LLCs do not file an annual or biennial report with the Secretary of State, making Ohio's 5-year statutory SOS cost a flat $99."
+    },
+    {
+      "q": "How much does it cost to register a foreign LLC in Ohio?",
+      "a": "Per the Ohio Secretary of State fee schedule, Form 617 Registration of a Foreign LLC costs $99—the exact same fee as a domestic LLC."
+    },
+    {
+      "q": "Does my small Ohio LLC owe the Commercial Activity Tax (CAT)?",
+      "a": "Most small businesses are exempt: starting in 2025 and continuing in 2026, businesses with $6 million or less in annual Ohio taxable gross receipts owe $0 CAT."
+    }
+  ]
+}

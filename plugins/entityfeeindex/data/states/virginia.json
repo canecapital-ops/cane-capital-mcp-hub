@@ -1,0 +1,49 @@
+{
+ "slug": "virginia",
+ "name": "Virginia",
+ "code": "VA",
+ "region": "Mid-Atlantic",
+ "lastVerifiedDate": "2026-12-21",
+ "domesticFormationFee": 100,
+ "domesticNotes": "Form a new Virginia LLC (LLC1011) statutory fee is $100 per the Virginia SCC fee schedule.",
+ "foreignQualificationFee": 100,
+ "foreignNotes": "Register a new Foreign LLC (LLC1052) fee is $100.",
+ "initialReportFee": 0,
+ "reportFrequency": "annual",
+ "reportFee": 50,
+ "annualFranchiseOrMinTax": 0,
+ "franchiseTaxNotes": "Virginia LLCs pay a $50 annual registration fee instead of an annual report; no minimum franchise tax applies to LLCs.",
+ "reportDueSchedule": "Annual registration fee ($50) due on or before the last day of the month in which the LLC was organized or registered.",
+ "latePenalty": "$25 penalty for LLCs and other non-corporate business types not paid by the due date (Virginia SCC); continued non-payment leads to cancellation.",
+ "processingNotes": "Filed online through the Virginia SCC Clerk's Information System.",
+ "publicationRequirement": false,
+ "publicationNotes": "No newspaper publication requirement.",
+ "sources": [
+  {
+   "label": "Virginia SCC — Virginia Limited Liability Companies (Form a new Virginia LLC $100)",
+   "url": "https://www.scc.virginia.gov/businesses/forms-and-fees/virginia-limited-liability-companies/"
+  },
+  {
+   "label": "Virginia SCC — Foreign Limited Liability Companies (Register a new Foreign LLC $100)",
+   "url": "https://www.scc.virginia.gov/businesses/forms-and-fees/foreign-limited-liability-companies/"
+  },
+  {
+   "label": "Virginia SCC — Annual Registration Fees (LLC $50; $25 late penalty for LLCs)",
+   "url": "https://www.scc.virginia.gov/businesses/business-faqs/annual-registration-fees/"
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How much does it cost to form an LLC in Virginia?",
+   "a": "The Virginia SCC lists $100 to form a new Virginia LLC (LLC1011)."
+  },
+  {
+   "q": "Does Virginia require an LLC annual report?",
+   "a": "Virginia LLCs pay a $50 annual registration fee, due by the last day of the anniversary month of organization or registration. A $25 penalty applies if it is not paid on time."
+  },
+  {
+   "q": "How much does it cost to foreign-qualify an LLC in Virginia?",
+   "a": "Registering a foreign LLC in Virginia costs $100, plus the $50 annual registration fee each year."
+  }
+ ]
+}

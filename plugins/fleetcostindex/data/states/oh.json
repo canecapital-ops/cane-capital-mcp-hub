@@ -1,0 +1,37 @@
+{
+  "slug": "ohio",
+  "code": "OH",
+  "name": "Ohio",
+  "quarter": "4Q 2026",
+  "iftaMatrixUpdated": "2026-12-17",
+  "lastVerifiedDate": "2026-12-20",
+  "dieselRate": 0.47,
+  "gasolineRate": 0.385,
+  "surchargeRate": 0,
+  "splitRateNote": "CRITICAL 4Q 2026 SPLIT RATE (IFTA Footnote #28): Ohio enacted a fuel tax rate reduction holiday from 10/4/2026 through 1/2/2027, lowering Special Diesel from $0.4700/gal (Oct 1–3, 2026) to $0.0001/gal (Oct 4, 2026 – Jan 2, 2027). Use the rate selector below to model either period.",
+  "alternateDieselRate": {
+    "label": "4Q 2026 Holiday Split-Rate ($0.0001/gal • Oct 4, 2026 – Jan 2, 2027)",
+    "rate": 0.0001,
+    "effectiveRange": "2026-10-04 to 2027-01-02"
+  },
+  "iftaSourceUrl": "https://www.iftach.org/taxmatrix4/Taxmatrix.php?QY=4Q2026",
+  "stateAgencyName": "Ohio Department of Taxation",
+  "stateAgencyUrl": "https://tax.ohio.gov/business/international-fuel-tax-agreement",
+  "irpNote": "Ohio IRP registration is handled by the Ohio Bureau of Motor Vehicles (BMV), while IFTA quarterly returns are filed through the Ohio Business Gateway with the Ohio Department of Taxation.",
+  "fuelPermitNote": "Carriers operating in Ohio during a split-rate quarter must separate miles and tax-paid gallons by effective date (Oct 1–3 vs. Oct 4–Dec 31) on their 4Q 2026 IFTA return.",
+  "corridorHighlights": "Ohio sits at the crossroads of I-70, I-71, I-75, and the I-80/I-90 Turnpike. Its standard diesel rate is $0.4700/gal, but for 4Q 2026 carriers must account for Ohio's official rate-reduction holiday ($0.0001/gal effective Oct 4, 2026 – Jan 2, 2027) per IFTA Footnote #28.",
+  "faqs": [
+    {
+      "q": "Why does Ohio have two diesel rates on the 4Q 2026 IFTA Tax Matrix?",
+      "a": "Per IFTA, Inc. 4Q 2026 Footnote #28, Ohio enacted a fuel tax rate reduction holiday from October 4, 2026 through January 2, 2027. Special Diesel is $0.4700/gal for Oct 1–3, 2026 and $0.0001/gal for Oct 4–Dec 31, 2026."
+    },
+    {
+      "q": "How should fleets report Ohio miles in 4Q 2026?",
+      "a": "Use your ELD GPS jurisdiction logs to split Ohio miles and diesel receipts between the pre-holiday window (Oct 1–3) and the holiday window (Oct 4–Dec 31) so your net tax or credit is computed accurately."
+    },
+    {
+      "q": "What is Ohio's standard IFTA diesel rate outside the holiday?",
+      "a": "Ohio's standard Special Diesel IFTA rate is $0.4700 per U.S. gallon ($0.3850/gal for gasoline)."
+    }
+  ]
+}

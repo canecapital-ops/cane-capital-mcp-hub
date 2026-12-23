@@ -1,0 +1,110 @@
+{
+  "lastVerifiedDate": "2026-12-20",
+  "sources": {
+    "operatingAuthorityFee": "https://www.fmcsa.dot.gov/faq/what-cost-obtaining-operating-authority-mcffmx-number",
+    "insuranceRequirements": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+    "processAgentsBoc3": "https://www.fmcsa.dot.gov/registration/process-agents"
+  },
+  "fees": {
+    "usdotNumber": 0,
+    "operatingAuthorityPerType": 300,
+    "nameChange": 14,
+    "authorityReinstatement": 80,
+    "boc3TypicalRange": {
+      "low": 19,
+      "default": 35,
+      "high": 50
+    },
+    "boc3Note": "FMCSA charges $0 directly for BOC-3, but for-hire carriers and brokers must use an FMCSA-listed Blanket Company or state process agents (FMCSA directory lists blanket filers starting at $19–$35)."
+  },
+  "insuranceMinimums": [
+    {
+      "id": "property-under-10001",
+      "entityType": "For-Hire Property Carrier (Non-Hazardous)",
+      "vehicleType": "GVWR under 10,001 lbs",
+      "bipdMinimum": 300000,
+      "cargoMinimum": 0,
+      "suretyBondMinimum": 0,
+      "forms": "BMC-91, BMC-91X, or BMC-82 (+ MCS-90 endorsement)",
+      "cfr": "49 CFR 387.303",
+      "marketNote": "Many freight brokers still require $1,000,000 auto liability and $100,000 cargo contractually."
+    },
+    {
+      "id": "property-10001-plus",
+      "entityType": "For-Hire Property Carrier (Non-Hazardous)",
+      "vehicleType": "GVWR 10,001 lbs or more",
+      "bipdMinimum": 750000,
+      "cargoMinimum": 0,
+      "suretyBondMinimum": 0,
+      "forms": "BMC-91, BMC-91X, or BMC-82 (+ MCS-90 endorsement)",
+      "cfr": "49 CFR 387.303",
+      "marketNote": "Federal floor is $750,000 BIPD, but most major brokers and shippers contractually require $1,000,000 auto liability + $100,000 cargo."
+    },
+    {
+      "id": "hazmat-oil-general",
+      "entityType": "For-Hire Carrier of Certain Hazardous Materials (Oil, Class B/C, etc.)",
+      "vehicleType": "Any qualifying CMV",
+      "bipdMinimum": 1000000,
+      "cargoMinimum": 0,
+      "suretyBondMinimum": 0,
+      "forms": "BMC-91, BMC-91X, or BMC-82 (+ MCS-90 endorsement)",
+      "cfr": "49 CFR 387.9 / 387.303",
+      "marketNote": "Applies to oil listed in 49 CFR 172.101 and designated hazardous substances/materials."
+    },
+    {
+      "id": "hazmat-high-risk",
+      "entityType": "For-Hire & Private Carrier of Explosives, Poison Gas, or Radioactive Materials",
+      "vehicleType": "Any qualifying CMV",
+      "bipdMinimum": 5000000,
+      "cargoMinimum": 0,
+      "suretyBondMinimum": 0,
+      "forms": "BMC-91, BMC-91X, or BMC-82 (+ MCS-90 endorsement)",
+      "cfr": "49 CFR 387.9 / 387.303",
+      "marketNote": "Highest federal BIPD threshold; applies to both for-hire and private interstate carriers of high-risk hazmat."
+    },
+    {
+      "id": "household-goods",
+      "entityType": "For-Hire Carrier of Household Goods",
+      "vehicleType": "GVWR 10,001 lbs or more",
+      "bipdMinimum": 750000,
+      "cargoMinimum": 5000,
+      "suretyBondMinimum": 0,
+      "forms": "BMC-91/91X/82 + BMC-34 or BMC-83 (Cargo)",
+      "cfr": "49 CFR 387.303",
+      "marketNote": "Federal cargo filing ($5,000/vehicle, $10,000/occurrence) is mandatory for household goods carriers."
+    },
+    {
+      "id": "passenger-15-or-less",
+      "entityType": "For-Hire Carrier of Passengers",
+      "vehicleType": "15 or fewer passengers",
+      "bipdMinimum": 1500000,
+      "cargoMinimum": 0,
+      "suretyBondMinimum": 0,
+      "forms": "BMC-91, BMC-91X, or BMC-82",
+      "cfr": "49 CFR 387.303",
+      "marketNote": "Applies to interstate for-hire passenger vans and shuttles seating 15 or fewer."
+    },
+    {
+      "id": "passenger-16-plus",
+      "entityType": "For-Hire Carrier of Passengers",
+      "vehicleType": "16 or more passengers",
+      "bipdMinimum": 5000000,
+      "cargoMinimum": 0,
+      "suretyBondMinimum": 0,
+      "forms": "BMC-91, BMC-91X, or BMC-82",
+      "cfr": "49 CFR 387.303",
+      "marketNote": "Applies to motorcoaches and buses seating 16 or more passengers."
+    },
+    {
+      "id": "property-broker",
+      "entityType": "Property Broker / Freight Forwarder",
+      "vehicleType": "Non-asset / Broker authority",
+      "bipdMinimum": 0,
+      "cargoMinimum": 0,
+      "suretyBondMinimum": 75000,
+      "forms": "BMC-84 (Surety Bond) or BMC-85 (Trust Fund Agreement)",
+      "cfr": "49 CFR 387.307",
+      "marketNote": "Updated FMCSA broker financial responsibility enforcement rules took effect January 16, 2026."
+    }
+  ]
+}

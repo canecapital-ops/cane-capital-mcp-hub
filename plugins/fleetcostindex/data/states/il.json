@@ -1,0 +1,32 @@
+{
+  "slug": "illinois",
+  "code": "IL",
+  "name": "Illinois",
+  "quarter": "4Q 2026",
+  "iftaMatrixUpdated": "2026-12-17",
+  "lastVerifiedDate": "2026-12-20",
+  "dieselRate": 0.738,
+  "gasolineRate": 0.653,
+  "surchargeRate": 0,
+  "splitRateNote": "Illinois IDOR also publishes semiannual Motor Fuel Use Tax updates (e.g., FY 2027-16 effective Jan 1, 2027 through June 30, 2027); verify 1Q 2027 rates before filing Q1.",
+  "iftaSourceUrl": "https://www.iftach.org/taxmatrix4/Taxmatrix.php?QY=4Q2026",
+  "stateAgencyName": "Illinois Department of Revenue (IDOR)",
+  "stateAgencyUrl": "https://tax.illinois.gov/research/news/fy-2027-16-motor-fuel-use-tax.html",
+  "irpNote": "Illinois IRP apportioned plates are issued by the Illinois Secretary of State, while IFTA is administered by the Illinois Department of Revenue via MyTax Illinois.",
+  "fuelPermitNote": "Non-IFTA interstate commercial vehicles must obtain an Illinois Single Trip Permit prior to entering the state.",
+  "corridorHighlights": "As the nation's central rail-and-trucking intermodal hub (I-80, I-90, I-55, I-57), Illinois carries a steep $0.7380/gal Special Diesel rate in 4Q 2026—second only to California and Pennsylvania among the top 10 freight states.",
+  "faqs": [
+    {
+      "q": "What is the Illinois IFTA diesel tax rate for 4Q 2026?",
+      "a": "Per the official IFTA, Inc. 4Q 2026 Tax Matrix, Illinois Special Diesel and Biodiesel are taxed at $0.7380 per U.S. gallon (Gasoline is $0.6530/gal)."
+    },
+    {
+      "q": "Does Illinois adjust its IFTA fuel tax rate frequently?",
+      "a": "Yes. Illinois combines a base motor fuel tax with a Part B sales-tax-equivalent rate that IDOR updates periodically (including semiannual Motor Fuel Use Tax bulletins)."
+    },
+    {
+      "q": "How do I calculate net Illinois IFTA tax owed?",
+      "a": "Divide Illinois taxable miles by your fleet's quarterly MPG to get Illinois taxable gallons, subtract tax-paid diesel gallons purchased in Illinois, and multiply the net gallons by $0.7380."
+    }
+  ]
+}

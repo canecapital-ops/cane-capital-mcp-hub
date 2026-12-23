@@ -1,0 +1,215 @@
+{
+  "lastVerifiedDate": "2026-12-20",
+  "currency": "USD",
+  "sources": {
+    "elevenlabsPlans": "https://elevenlabs.io/pricing",
+    "elevenlabsApi": "https://elevenlabs.io/pricing/api",
+    "elevenlabsAgents": "https://elevenlabs.io/pricing/agents",
+    "openai": "https://platform.openai.com/docs/pricing",
+    "anthropic": "https://docs.anthropic.com/en/docs/about-claude/pricing",
+    "xai": "https://x.ai/docs/developers/pricing"
+  },
+  "elevenlabs": {
+    "plans": [
+      {
+        "id": "free",
+        "name": "Free",
+        "monthlyUsd": 0,
+        "annualMonthlyUsd": 0,
+        "credits": 10000,
+        "agentMinutes": 15
+      },
+      {
+        "id": "starter",
+        "name": "Starter",
+        "monthlyUsd": 6,
+        "annualMonthlyUsd": 5,
+        "credits": 30000,
+        "agentMinutes": 75
+      },
+      {
+        "id": "creator",
+        "name": "Creator",
+        "monthlyUsd": 22,
+        "annualMonthlyUsd": 18.33,
+        "credits": 121000,
+        "agentMinutes": 275
+      },
+      {
+        "id": "pro",
+        "name": "Pro",
+        "monthlyUsd": 99,
+        "annualMonthlyUsd": 82.5,
+        "credits": 600000,
+        "agentMinutes": 1238
+      },
+      {
+        "id": "scale",
+        "name": "Scale",
+        "monthlyUsd": 299,
+        "annualMonthlyUsd": 249.17,
+        "credits": 1800000,
+        "agentMinutes": 3738
+      },
+      {
+        "id": "business",
+        "name": "Business",
+        "monthlyUsd": 990,
+        "annualMonthlyUsd": 825,
+        "credits": 6000000,
+        "agentMinutes": 13750
+      }
+    ],
+    "ttsApiModels": [
+      {
+        "id": "v4-turbo",
+        "name": "ElevenLabs v4 Turbo",
+        "usdPer1kChars": 0.04,
+        "latencyMs": 100,
+        "note": "Best for real-time voice agents"
+      },
+      {
+        "id": "flash-turbo",
+        "name": "ElevenLabs Flash / Turbo",
+        "usdPer1kChars": 0.04,
+        "latencyMs": 75,
+        "note": "Ultra-low latency synthesis"
+      },
+      {
+        "id": "v3-conv",
+        "name": "ElevenLabs v3 Conversational",
+        "usdPer1kChars": 0.04,
+        "latencyMs": 280,
+        "note": "Conversational expressiveness"
+      },
+      {
+        "id": "v4",
+        "name": "ElevenLabs v4",
+        "usdPer1kChars": 0.08,
+        "latencyMs": 250,
+        "note": "Highest expressive fidelity"
+      },
+      {
+        "id": "v2-multi",
+        "name": "ElevenLabs v2 Multilingual",
+        "usdPer1kChars": 0.08,
+        "latencyMs": 300,
+        "note": "Long-form narration"
+      }
+    ],
+    "sttApiModels": [
+      {
+        "id": "scribe-v3",
+        "name": "Scribe v3 (Batch)",
+        "usdPerHour": 0.2,
+        "usdPerMinute": 0.00333
+      },
+      {
+        "id": "scribe-v3-live",
+        "name": "Scribe v3 Live (Realtime)",
+        "usdPerHour": 0.22,
+        "usdPerMinute": 0.00367
+      }
+    ],
+    "agentsEffectiveRatePerMin": 0.08,
+    "businessLowLatencyRatePerMin": 0.05,
+    "avgCharsPerSpokenMinute": 900
+  },
+  "llmModels": [
+    {
+      "id": "gpt-6-luna",
+      "provider": "OpenAI",
+      "name": "gpt-6-luna",
+      "tier": "Fast / Budget",
+      "inputPer1M": 0.1,
+      "outputPer1M": 0.5,
+      "cachedInputPer1M": 0.01
+    },
+    {
+      "id": "claude-haiku-5.5",
+      "provider": "Anthropic",
+      "name": "Claude Haiku 5.5",
+      "tier": "Fast / Budget",
+      "inputPer1M": 0.1,
+      "outputPer1M": 0.5,
+      "cachedInputPer1M": 0.01
+    },
+    {
+      "id": "gpt-6.1-terra",
+      "provider": "OpenAI",
+      "name": "gpt-6.1-terra",
+      "tier": "Mid-Tier",
+      "inputPer1M": 1,
+      "outputPer1M": 5,
+      "cachedInputPer1M": 0.05
+    },
+    {
+      "id": "grok-4.5",
+      "provider": "xAI",
+      "name": "grok-4.5",
+      "tier": "Frontier",
+      "inputPer1M": 2,
+      "outputPer1M": 6,
+      "cachedInputPer1M": 0.3
+    },
+    {
+      "id": "grok-4.7",
+      "provider": "xAI",
+      "name": "grok-4.7",
+      "tier": "Frontier",
+      "inputPer1M": 2,
+      "outputPer1M": 6,
+      "cachedInputPer1M": 0.5
+    },
+    {
+      "id": "gpt-6.2-sol",
+      "provider": "OpenAI",
+      "name": "gpt-6.2-sol",
+      "tier": "Frontier",
+      "inputPer1M": 2,
+      "outputPer1M": 10,
+      "cachedInputPer1M": 0.1
+    },
+    {
+      "id": "claude-sonnet-5.5",
+      "provider": "Anthropic",
+      "name": "Claude Sonnet 5.5",
+      "tier": "Frontier",
+      "inputPer1M": 2,
+      "outputPer1M": 10,
+      "cachedInputPer1M": 0.1
+    },
+    {
+      "id": "claude-opus-5.5",
+      "provider": "Anthropic",
+      "name": "Claude Opus 5.5",
+      "tier": "Heavy Agentic",
+      "inputPer1M": 4,
+      "outputPer1M": 20,
+      "cachedInputPer1M": 0.2
+    },
+    {
+      "id": "gpt-6.3-astra",
+      "provider": "OpenAI",
+      "name": "gpt-6.3-astra",
+      "tier": "Max Reasoning",
+      "inputPer1M": 8,
+      "outputPer1M": 40,
+      "cachedInputPer1M": 0.4
+    },
+    {
+      "id": "claude-fable-5.2",
+      "provider": "Anthropic",
+      "name": "Claude Fable 5.2",
+      "tier": "Max Reasoning",
+      "inputPer1M": 8,
+      "outputPer1M": 40,
+      "cachedInputPer1M": 0.2
+    }
+  ],
+  "telephonyBenchmarks": {
+    "sipTrunkPerMinUsd": 0.013,
+    "webrtcPerMinUsd": 0.002,
+    "avgHumanAgentHourlyUsd": 26
+  }
+}

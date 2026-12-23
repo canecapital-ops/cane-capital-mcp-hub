@@ -1,0 +1,212 @@
+{
+  "lastVerifiedDate": "2026-12-20",
+  "currency": "USD",
+  "sources": {
+    "kinsta": "https://kinsta.com/pricing/",
+    "kinstaDocs": "https://kinsta.com/docs/billing/wordpress-hosting-plans/",
+    "cloudways": "https://www.cloudways.com/en/pricing.php",
+    "wpengine": "https://wpengine.com/plans/",
+    "wpengineSb": "https://wpengine.com/small-business-pricing-plans/"
+  },
+  "kinsta": {
+    "name": "Kinsta",
+    "billingModel": "Per WordPress install + monthly visits (or server bandwidth)",
+    "extraSiteAddonMonthlyUsd": 30,
+    "extra20GbDiskMonthlyUsd": 20,
+    "plans": [
+      {
+        "id": "single-35k",
+        "name": "Single 35k",
+        "sites": 1,
+        "visits": 35000,
+        "storageGb": 10,
+        "monthlyUsd": 35,
+        "annualMonthlyUsd": 30
+      },
+      {
+        "id": "single-65k",
+        "name": "Single 65k",
+        "sites": 1,
+        "visits": 65000,
+        "storageGb": 10,
+        "monthlyUsd": 50,
+        "annualMonthlyUsd": 42
+      },
+      {
+        "id": "single-125k",
+        "name": "Single 125k",
+        "sites": 1,
+        "visits": 125000,
+        "storageGb": 10,
+        "monthlyUsd": 90,
+        "annualMonthlyUsd": 75
+      },
+      {
+        "id": "wp-2",
+        "name": "WP 2",
+        "sites": 2,
+        "visits": 70000,
+        "storageGb": 20,
+        "monthlyUsd": 70,
+        "annualMonthlyUsd": 59
+      },
+      {
+        "id": "wp-5",
+        "name": "WP 5",
+        "sites": 5,
+        "visits": 125000,
+        "storageGb": 30,
+        "monthlyUsd": 115,
+        "annualMonthlyUsd": 96
+      },
+      {
+        "id": "wp-10",
+        "name": "WP 10",
+        "sites": 10,
+        "visits": 315000,
+        "storageGb": 40,
+        "monthlyUsd": 225,
+        "annualMonthlyUsd": 188
+      },
+      {
+        "id": "wp-20",
+        "name": "WP 20",
+        "sites": 20,
+        "visits": 500000,
+        "storageGb": 50,
+        "monthlyUsd": 340,
+        "annualMonthlyUsd": 284
+      },
+      {
+        "id": "wp-40",
+        "name": "WP 40",
+        "sites": 40,
+        "visits": 750000,
+        "storageGb": 100,
+        "monthlyUsd": 450,
+        "annualMonthlyUsd": 375
+      },
+      {
+        "id": "wp-60",
+        "name": "WP 60 Agency",
+        "sites": 60,
+        "visits": 1250000,
+        "storageGb": 150,
+        "monthlyUsd": 675,
+        "annualMonthlyUsd": 563
+      }
+    ]
+  },
+  "cloudways": {
+    "name": "Cloudways",
+    "billingModel": "Per managed cloud server (unlimited websites & unlimited visits)",
+    "plans": [
+      {
+        "id": "do-micro",
+        "name": "DO Premium Micro (1GB)",
+        "ramGb": 1,
+        "vcpu": 1,
+        "storageGb": 25,
+        "bandwidthTb": 1,
+        "recommendedSites": 3,
+        "recommendedVisits": 45000,
+        "monthlyUsd": 14
+      },
+      {
+        "id": "do-small",
+        "name": "DO Premium Small (2GB)",
+        "ramGb": 2,
+        "vcpu": 1,
+        "storageGb": 50,
+        "bandwidthTb": 2,
+        "recommendedSites": 8,
+        "recommendedVisits": 120000,
+        "monthlyUsd": 28
+      },
+      {
+        "id": "do-small-plus",
+        "name": "DO Premium Small+ (2GB/2vCPU)",
+        "ramGb": 2,
+        "vcpu": 2,
+        "storageGb": 60,
+        "bandwidthTb": 3,
+        "recommendedSites": 12,
+        "recommendedVisits": 180000,
+        "monthlyUsd": 37
+      },
+      {
+        "id": "do-medium",
+        "name": "DO Premium Medium (4GB)",
+        "ramGb": 4,
+        "vcpu": 2,
+        "storageGb": 80,
+        "bandwidthTb": 4,
+        "recommendedSites": 22,
+        "recommendedVisits": 350000,
+        "monthlyUsd": 54
+      },
+      {
+        "id": "do-large",
+        "name": "DO Premium Large (8GB)",
+        "ramGb": 8,
+        "vcpu": 4,
+        "storageGb": 160,
+        "bandwidthTb": 5,
+        "recommendedSites": 50,
+        "recommendedVisits": 800000,
+        "monthlyUsd": 99
+      }
+    ]
+  },
+  "wpengine": {
+    "name": "WP Engine",
+    "billingModel": "Essential (1–30 sites, 25k–400k visits) & Business (400k–800k visits)",
+    "plans": [
+      {
+        "id": "essential-1",
+        "name": "Essential (1 Site)",
+        "sites": 1,
+        "visits": 25000,
+        "storageGb": 10,
+        "annualMonthlyUsd": 28,
+        "monthlyUsd": 34
+      },
+      {
+        "id": "essential-3",
+        "name": "Essential (Up to 3 Sites)",
+        "sites": 3,
+        "visits": 75000,
+        "storageGb": 15,
+        "annualMonthlyUsd": 59,
+        "monthlyUsd": 72
+      },
+      {
+        "id": "essential-10",
+        "name": "Essential (Up to 10 Sites)",
+        "sites": 10,
+        "visits": 100000,
+        "storageGb": 20,
+        "annualMonthlyUsd": 115,
+        "monthlyUsd": 138
+      },
+      {
+        "id": "essential-30",
+        "name": "Essential (Up to 30 Sites)",
+        "sites": 30,
+        "visits": 400000,
+        "storageGb": 50,
+        "annualMonthlyUsd": 290,
+        "monthlyUsd": 348
+      },
+      {
+        "id": "business",
+        "name": "Business (Isolated)",
+        "sites": 30,
+        "visits": 800000,
+        "storageGb": 100,
+        "annualMonthlyUsd": 400,
+        "monthlyUsd": 480
+      }
+    ]
+  }
+}

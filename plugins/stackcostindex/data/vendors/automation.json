@@ -1,0 +1,209 @@
+{
+  "lastVerifiedDate": "2026-12-20",
+  "currency": "USD",
+  "eurToUsdReference": 1.08,
+  "sources": {
+    "make": "https://www.make.com/en/pricing",
+    "zapier": "https://zapier.com/pricing",
+    "zapierRates": "https://zapier.com/pricing/rates",
+    "n8n": "https://n8n.io/pricing/"
+  },
+  "make": {
+    "name": "Make",
+    "billingUnit": "credits (1 module action = 1 credit)",
+    "annualDiscountRate": 0.25,
+    "plans": {
+      "free": {
+        "monthlyUsd": 0,
+        "includedCredits": 1000
+      },
+      "core": {
+        "baseMonthlyUsd": 12,
+        "baseCredits": 10000,
+        "ratePer1kCreditsMonthly": 1.2,
+        "minIntervalMin": 1
+      },
+      "pro": {
+        "baseMonthlyUsd": 21,
+        "baseCredits": 10000,
+        "ratePer1kCreditsMonthly": 2.1,
+        "minIntervalMin": 1
+      },
+      "teams": {
+        "baseMonthlyUsd": 38,
+        "baseCredits": 10000,
+        "ratePer1kCreditsMonthly": 3.8,
+        "minIntervalMin": 1
+      }
+    },
+    "creditBlocks": [
+      10000,
+      20000,
+      40000,
+      150000,
+      300000,
+      800000,
+      2000000
+    ]
+  },
+  "zapier": {
+    "name": "Zapier",
+    "billingUnit": "tasks (1 successful action = 1 task; AI steps 1–5 tasks)",
+    "annualDiscountNote": "33% off monthly rate when billed annually",
+    "freeTasks": 100,
+    "aiTaskMultipliers": {
+      "standard": 1,
+      "byoModel": 1,
+      "advanced": 3,
+      "premium": 5
+    },
+    "tiers": [
+      {
+        "tasks": 750,
+        "proAnnual": 19.99,
+        "proMonthly": 29.99,
+        "teamAnnual": null,
+        "teamMonthly": null
+      },
+      {
+        "tasks": 1500,
+        "proAnnual": 39,
+        "proMonthly": 58.5,
+        "teamAnnual": null,
+        "teamMonthly": null
+      },
+      {
+        "tasks": 2000,
+        "proAnnual": 49,
+        "proMonthly": 73.5,
+        "teamAnnual": 69,
+        "teamMonthly": 103.5
+      },
+      {
+        "tasks": 5000,
+        "proAnnual": 89,
+        "proMonthly": 133.5,
+        "teamAnnual": 119,
+        "teamMonthly": 178.5
+      },
+      {
+        "tasks": 10000,
+        "proAnnual": 129,
+        "proMonthly": 193.5,
+        "teamAnnual": 169,
+        "teamMonthly": 253.5
+      },
+      {
+        "tasks": 20000,
+        "proAnnual": 189,
+        "proMonthly": 283.5,
+        "teamAnnual": 249,
+        "teamMonthly": 373.5
+      },
+      {
+        "tasks": 50000,
+        "proAnnual": 289,
+        "proMonthly": 433.5,
+        "teamAnnual": 399,
+        "teamMonthly": 598.5
+      },
+      {
+        "tasks": 100000,
+        "proAnnual": 489,
+        "proMonthly": 733.5,
+        "teamAnnual": 599,
+        "teamMonthly": 898.5
+      },
+      {
+        "tasks": 200000,
+        "proAnnual": 769,
+        "proMonthly": 1149,
+        "teamAnnual": 999,
+        "teamMonthly": 1499
+      },
+      {
+        "tasks": 300000,
+        "proAnnual": 1069,
+        "proMonthly": 1599,
+        "teamAnnual": 1199,
+        "teamMonthly": 1799
+      },
+      {
+        "tasks": 400000,
+        "proAnnual": 1269,
+        "proMonthly": 1899,
+        "teamAnnual": 1399,
+        "teamMonthly": 2099
+      },
+      {
+        "tasks": 500000,
+        "proAnnual": 1499,
+        "proMonthly": 2199,
+        "teamAnnual": 1799,
+        "teamMonthly": 2699
+      },
+      {
+        "tasks": 750000,
+        "proAnnual": 1999,
+        "proMonthly": 2999,
+        "teamAnnual": 2199,
+        "teamMonthly": 3299
+      },
+      {
+        "tasks": 1000000,
+        "proAnnual": 2199,
+        "proMonthly": 3299,
+        "teamAnnual": 2499,
+        "teamMonthly": 3749
+      }
+    ]
+  },
+  "n8n": {
+    "name": "n8n",
+    "billingUnit": "workflow executions (unlimited steps per execution)",
+    "cloudPlans": [
+      {
+        "id": "starter",
+        "name": "Cloud Starter",
+        "annualEurPerMo": 20,
+        "monthlyEurPerMo": 24,
+        "executions": 2500,
+        "concurrent": 5
+      },
+      {
+        "id": "pro",
+        "name": "Cloud Pro",
+        "annualEurPerMo": 50,
+        "monthlyEurPerMo": 60,
+        "executions": 10000,
+        "concurrent": 50
+      },
+      {
+        "id": "pro-50k",
+        "name": "Cloud Pro (50k scale)",
+        "annualEurPerMo": 120,
+        "monthlyEurPerMo": 144,
+        "executions": 50000,
+        "concurrent": 50
+      }
+    ],
+    "businessSelfHostedAnnualEur": 667,
+    "selfHostedVpsPresetsUsd": {
+      "small": {
+        "label": "2 vCPU / 4GB RAM VPS",
+        "monthlyUsd": 24,
+        "recommendedMaxExecutions": 50000
+      },
+      "medium": {
+        "label": "4 vCPU / 8GB RAM VPS + Queue",
+        "monthlyUsd": 48,
+        "recommendedMaxExecutions": 250000
+      },
+      "large": {
+        "label": "8 vCPU / 16GB RAM + Managed Postgres/Redis",
+        "monthlyUsd": 110,
+        "recommendedMaxExecutions": 1000000
+      }
+    }
+  }
+}

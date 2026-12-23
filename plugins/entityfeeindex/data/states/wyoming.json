@@ -1,0 +1,45 @@
+{
+  "slug": "wyoming",
+  "name": "Wyoming",
+  "code": "WY",
+  "region": "Mountain West",
+  "lastVerifiedDate": "2026-12-20",
+  "domesticFormationFee": 100,
+  "domesticNotes": "Articles of Organization statutory fee is $100 ($102 when filed online with the $2 portal convenience fee).",
+  "foreignQualificationFee": 150,
+  "foreignNotes": "Application for Certificate of Authority for a Foreign LLC is $150 (paper/mail; requires Certificate of Existence dated within 60 days).",
+  "initialReportFee": 0,
+  "reportFrequency": "annual",
+  "reportFee": 60,
+  "annualFranchiseOrMinTax": 0,
+  "franchiseTaxNotes": "No state corporate or personal income tax. Annual Report license tax is $60 minimum (or $0.0002 per dollar of assets located and employed in Wyoming, whichever is greater; $62 online).",
+  "reportDueSchedule": "Due on the 1st day of the anniversary month of formation/qualification each year.",
+  "latePenalty": "No immediate dollar late fee, but the LLC becomes delinquent and faces administrative dissolution 60 days after the due date.",
+  "processingNotes": "Online filings through the Wyoming Secretary of State Business Center (wyobiz.wyo.gov) are typically approved immediately.",
+  "publicationRequirement": false,
+  "publicationNotes": "No newspaper publication requirement. Member and manager names are not required on public Articles of Organization.",
+  "sources": [
+    {
+      "label": "Wyoming Secretary of State — Business Filing Fee Schedule",
+      "url": "https://sos.wyo.gov/Business/docs/BusinessFees-Effective-07.01.2021.pdf"
+    },
+    {
+      "label": "Wyoming Secretary of State — Business Division Portal",
+      "url": "https://sos.wyo.gov/Business/Default.aspx"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the minimum annual cost to maintain a Wyoming LLC?",
+      "a": "The statutory Wyoming LLC annual report license tax is $60 minimum per year ($62 online) for entities with up to $300,000 in Wyoming-situs assets, plus your registered agent fee."
+    },
+    {
+      "q": "Does a Wyoming LLC have to pay state income tax?",
+      "a": "No. Wyoming levies no state corporate income tax and no personal income tax. However, if your LLC has nexus in another state, you still owe taxes and foreign qualification fees in that state."
+    },
+    {
+      "q": "How much does it cost to register a foreign LLC in Wyoming?",
+      "a": "The statutory foreign LLC Certificate of Authority filing fee in Wyoming is $150."
+    }
+  ]
+}

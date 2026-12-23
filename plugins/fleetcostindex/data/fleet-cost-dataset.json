@@ -1,0 +1,828 @@
+{
+  "dataset": "FleetCostIndex Trucking Compliance Cost Dataset",
+  "publisher": "Cane Capital LLC",
+  "site": "https://fleetcostindex.com/",
+  "description": "FMCSA operating authority fees and insurance minimums, UCR fee brackets for 2026 and 2027, and 4Q 2026 IFTA fuel tax rates for 13 states, with official source URLs and last-verified dates.",
+  "dateModified": "2026-12-21",
+  "methodology": "Each row is taken from the FleetCostIndex data files: FMCSA fee and insurance-minimum records, UCR Plan fee brackets by registration year, and IFTA, Inc. quarterly tax-matrix rates by state. Market notes describe typical broker contract requirements and are not federal minimums.",
+  "recordCount": 41,
+  "license": "Free to cite, quote and reuse with attribution to the site name and a link to its /data/ page. Figures are informational estimates compiled from the cited primary sources; underlying government publications remain subject to their publishers' terms. See the site Terms of Use.",
+  "records": [
+    {
+      "recordType": "federal-fee",
+      "item": "usdotNumber",
+      "value": 0,
+      "unit": "USD",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "operatingAuthorityFee",
+          "url": "https://www.fmcsa.dot.gov/faq/what-cost-obtaining-operating-authority-mcffmx-number"
+        }
+      ],
+      "sourceUrls": "https://www.fmcsa.dot.gov/faq/what-cost-obtaining-operating-authority-mcffmx-number"
+    },
+    {
+      "recordType": "federal-fee",
+      "item": "operatingAuthorityPerType",
+      "value": 300,
+      "unit": "USD",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "operatingAuthorityFee",
+          "url": "https://www.fmcsa.dot.gov/faq/what-cost-obtaining-operating-authority-mcffmx-number"
+        }
+      ],
+      "sourceUrls": "https://www.fmcsa.dot.gov/faq/what-cost-obtaining-operating-authority-mcffmx-number"
+    },
+    {
+      "recordType": "federal-fee",
+      "item": "nameChange",
+      "value": 14,
+      "unit": "USD",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "operatingAuthorityFee",
+          "url": "https://www.fmcsa.dot.gov/faq/what-cost-obtaining-operating-authority-mcffmx-number"
+        }
+      ],
+      "sourceUrls": "https://www.fmcsa.dot.gov/faq/what-cost-obtaining-operating-authority-mcffmx-number"
+    },
+    {
+      "recordType": "federal-fee",
+      "item": "authorityReinstatement",
+      "value": 80,
+      "unit": "USD",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "operatingAuthorityFee",
+          "url": "https://www.fmcsa.dot.gov/faq/what-cost-obtaining-operating-authority-mcffmx-number"
+        }
+      ],
+      "sourceUrls": "https://www.fmcsa.dot.gov/faq/what-cost-obtaining-operating-authority-mcffmx-number"
+    },
+    {
+      "recordType": "federal-fee",
+      "item": "boc3TypicalRange.low",
+      "value": 19,
+      "unit": "USD",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "processAgentsBoc3",
+          "url": "https://www.fmcsa.dot.gov/registration/process-agents"
+        }
+      ],
+      "sourceUrls": "https://www.fmcsa.dot.gov/registration/process-agents"
+    },
+    {
+      "recordType": "federal-fee",
+      "item": "boc3TypicalRange.default",
+      "value": 35,
+      "unit": "USD",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "processAgentsBoc3",
+          "url": "https://www.fmcsa.dot.gov/registration/process-agents"
+        }
+      ],
+      "sourceUrls": "https://www.fmcsa.dot.gov/registration/process-agents"
+    },
+    {
+      "recordType": "federal-fee",
+      "item": "boc3TypicalRange.high",
+      "value": 50,
+      "unit": "USD",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "processAgentsBoc3",
+          "url": "https://www.fmcsa.dot.gov/registration/process-agents"
+        }
+      ],
+      "sourceUrls": "https://www.fmcsa.dot.gov/registration/process-agents"
+    },
+    {
+      "recordType": "note",
+      "item": "boc3Note",
+      "note": "FMCSA charges $0 directly for BOC-3, but for-hire carriers and brokers must use an FMCSA-listed Blanket Company or state process agents (FMCSA directory lists blanket filers starting at $19–$35).",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "processAgentsBoc3",
+          "url": "https://www.fmcsa.dot.gov/registration/process-agents"
+        }
+      ],
+      "sourceUrls": "https://www.fmcsa.dot.gov/registration/process-agents"
+    },
+    {
+      "recordType": "fmcsa-insurance-minimum",
+      "item": "For-Hire Property Carrier (Non-Hazardous)",
+      "vehicleOrScope": "GVWR under 10,001 lbs",
+      "bipdMinimumUsd": 300000,
+      "cargoMinimumUsd": 0,
+      "suretyBondMinimumUsd": 0,
+      "forms": "BMC-91, BMC-91X, or BMC-82 (+ MCS-90 endorsement)",
+      "cfr": "49 CFR 387.303",
+      "note": "Many freight brokers still require $1,000,000 auto liability and $100,000 cargo contractually.",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "insuranceRequirements",
+          "url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements"
+        }
+      ],
+      "sourceUrls": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements"
+    },
+    {
+      "recordType": "fmcsa-insurance-minimum",
+      "item": "For-Hire Property Carrier (Non-Hazardous)",
+      "vehicleOrScope": "GVWR 10,001 lbs or more",
+      "bipdMinimumUsd": 750000,
+      "cargoMinimumUsd": 0,
+      "suretyBondMinimumUsd": 0,
+      "forms": "BMC-91, BMC-91X, or BMC-82 (+ MCS-90 endorsement)",
+      "cfr": "49 CFR 387.303",
+      "note": "Federal floor is $750,000 BIPD, but most major brokers and shippers contractually require $1,000,000 auto liability + $100,000 cargo.",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "insuranceRequirements",
+          "url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements"
+        }
+      ],
+      "sourceUrls": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements"
+    },
+    {
+      "recordType": "fmcsa-insurance-minimum",
+      "item": "For-Hire Carrier of Certain Hazardous Materials (Oil, Class B/C, etc.)",
+      "vehicleOrScope": "Any qualifying CMV",
+      "bipdMinimumUsd": 1000000,
+      "cargoMinimumUsd": 0,
+      "suretyBondMinimumUsd": 0,
+      "forms": "BMC-91, BMC-91X, or BMC-82 (+ MCS-90 endorsement)",
+      "cfr": "49 CFR 387.9 / 387.303",
+      "note": "Applies to oil listed in 49 CFR 172.101 and designated hazardous substances/materials.",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "insuranceRequirements",
+          "url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements"
+        }
+      ],
+      "sourceUrls": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements"
+    },
+    {
+      "recordType": "fmcsa-insurance-minimum",
+      "item": "For-Hire & Private Carrier of Explosives, Poison Gas, or Radioactive Materials",
+      "vehicleOrScope": "Any qualifying CMV",
+      "bipdMinimumUsd": 5000000,
+      "cargoMinimumUsd": 0,
+      "suretyBondMinimumUsd": 0,
+      "forms": "BMC-91, BMC-91X, or BMC-82 (+ MCS-90 endorsement)",
+      "cfr": "49 CFR 387.9 / 387.303",
+      "note": "Highest federal BIPD threshold; applies to both for-hire and private interstate carriers of high-risk hazmat.",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "insuranceRequirements",
+          "url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements"
+        }
+      ],
+      "sourceUrls": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements"
+    },
+    {
+      "recordType": "fmcsa-insurance-minimum",
+      "item": "For-Hire Carrier of Household Goods",
+      "vehicleOrScope": "GVWR 10,001 lbs or more",
+      "bipdMinimumUsd": 750000,
+      "cargoMinimumUsd": 5000,
+      "suretyBondMinimumUsd": 0,
+      "forms": "BMC-91/91X/82 + BMC-34 or BMC-83 (Cargo)",
+      "cfr": "49 CFR 387.303",
+      "note": "Federal cargo filing ($5,000/vehicle, $10,000/occurrence) is mandatory for household goods carriers.",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "insuranceRequirements",
+          "url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements"
+        }
+      ],
+      "sourceUrls": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements"
+    },
+    {
+      "recordType": "fmcsa-insurance-minimum",
+      "item": "For-Hire Carrier of Passengers",
+      "vehicleOrScope": "15 or fewer passengers",
+      "bipdMinimumUsd": 1500000,
+      "cargoMinimumUsd": 0,
+      "suretyBondMinimumUsd": 0,
+      "forms": "BMC-91, BMC-91X, or BMC-82",
+      "cfr": "49 CFR 387.303",
+      "note": "Applies to interstate for-hire passenger vans and shuttles seating 15 or fewer.",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "insuranceRequirements",
+          "url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements"
+        }
+      ],
+      "sourceUrls": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements"
+    },
+    {
+      "recordType": "fmcsa-insurance-minimum",
+      "item": "For-Hire Carrier of Passengers",
+      "vehicleOrScope": "16 or more passengers",
+      "bipdMinimumUsd": 5000000,
+      "cargoMinimumUsd": 0,
+      "suretyBondMinimumUsd": 0,
+      "forms": "BMC-91, BMC-91X, or BMC-82",
+      "cfr": "49 CFR 387.303",
+      "note": "Applies to motorcoaches and buses seating 16 or more passengers.",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "insuranceRequirements",
+          "url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements"
+        }
+      ],
+      "sourceUrls": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements"
+    },
+    {
+      "recordType": "fmcsa-insurance-minimum",
+      "item": "Property Broker / Freight Forwarder",
+      "vehicleOrScope": "Non-asset / Broker authority",
+      "bipdMinimumUsd": 0,
+      "cargoMinimumUsd": 0,
+      "suretyBondMinimumUsd": 75000,
+      "forms": "BMC-84 (Surety Bond) or BMC-85 (Trust Fund Agreement)",
+      "cfr": "49 CFR 387.307",
+      "note": "Updated FMCSA broker financial responsibility enforcement rules took effect January 16, 2026.",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "insuranceRequirements",
+          "url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements"
+        }
+      ],
+      "sourceUrls": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements"
+    },
+    {
+      "recordType": "ucr-fee",
+      "year": "2026",
+      "item": "UCR carrier fee 0–2 vehicles",
+      "bracket": "B1",
+      "vehicles": "0–2 vehicles",
+      "value": 46,
+      "unit": "USD",
+      "brokerFeeUsd": 46,
+      "note": "Registration effective 2025-10-01; due before 2026-01-01.",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Unified Carrier Registration (UCR) Plan — Official Fee Brackets",
+          "url": "https://plan.ucr.gov/fee-brackets/"
+        }
+      ],
+      "sourceUrls": "https://plan.ucr.gov/fee-brackets/"
+    },
+    {
+      "recordType": "ucr-fee",
+      "year": "2026",
+      "item": "UCR carrier fee 3–5 vehicles",
+      "bracket": "B2",
+      "vehicles": "3–5 vehicles",
+      "value": 138,
+      "unit": "USD",
+      "brokerFeeUsd": 46,
+      "note": "Registration effective 2025-10-01; due before 2026-01-01.",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Unified Carrier Registration (UCR) Plan — Official Fee Brackets",
+          "url": "https://plan.ucr.gov/fee-brackets/"
+        }
+      ],
+      "sourceUrls": "https://plan.ucr.gov/fee-brackets/"
+    },
+    {
+      "recordType": "ucr-fee",
+      "year": "2026",
+      "item": "UCR carrier fee 6–20 vehicles",
+      "bracket": "B3",
+      "vehicles": "6–20 vehicles",
+      "value": 276,
+      "unit": "USD",
+      "brokerFeeUsd": 46,
+      "note": "Registration effective 2025-10-01; due before 2026-01-01.",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Unified Carrier Registration (UCR) Plan — Official Fee Brackets",
+          "url": "https://plan.ucr.gov/fee-brackets/"
+        }
+      ],
+      "sourceUrls": "https://plan.ucr.gov/fee-brackets/"
+    },
+    {
+      "recordType": "ucr-fee",
+      "year": "2026",
+      "item": "UCR carrier fee 21–100 vehicles",
+      "bracket": "B4",
+      "vehicles": "21–100 vehicles",
+      "value": 963,
+      "unit": "USD",
+      "brokerFeeUsd": 46,
+      "note": "Registration effective 2025-10-01; due before 2026-01-01.",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Unified Carrier Registration (UCR) Plan — Official Fee Brackets",
+          "url": "https://plan.ucr.gov/fee-brackets/"
+        }
+      ],
+      "sourceUrls": "https://plan.ucr.gov/fee-brackets/"
+    },
+    {
+      "recordType": "ucr-fee",
+      "year": "2026",
+      "item": "UCR carrier fee 101–1,000 vehicles",
+      "bracket": "B5",
+      "vehicles": "101–1,000 vehicles",
+      "value": 4592,
+      "unit": "USD",
+      "brokerFeeUsd": 46,
+      "note": "Registration effective 2025-10-01; due before 2026-01-01.",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Unified Carrier Registration (UCR) Plan — Official Fee Brackets",
+          "url": "https://plan.ucr.gov/fee-brackets/"
+        }
+      ],
+      "sourceUrls": "https://plan.ucr.gov/fee-brackets/"
+    },
+    {
+      "recordType": "ucr-fee",
+      "year": "2026",
+      "item": "UCR carrier fee 1,001+ vehicles",
+      "bracket": "B6",
+      "vehicles": "1,001+ vehicles",
+      "value": 44836,
+      "unit": "USD",
+      "brokerFeeUsd": 46,
+      "note": "Registration effective 2025-10-01; due before 2026-01-01.",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Unified Carrier Registration (UCR) Plan — Official Fee Brackets",
+          "url": "https://plan.ucr.gov/fee-brackets/"
+        }
+      ],
+      "sourceUrls": "https://plan.ucr.gov/fee-brackets/"
+    },
+    {
+      "recordType": "ucr-fee",
+      "year": "2027",
+      "item": "UCR carrier fee 0–2 vehicles",
+      "bracket": "B1",
+      "vehicles": "0–2 vehicles",
+      "value": 55,
+      "unit": "USD",
+      "brokerFeeUsd": 55,
+      "note": "Registration effective 2026-10-01; due before 2027-01-01.",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Unified Carrier Registration (UCR) Plan — Official Fee Brackets",
+          "url": "https://plan.ucr.gov/fee-brackets/"
+        }
+      ],
+      "sourceUrls": "https://plan.ucr.gov/fee-brackets/"
+    },
+    {
+      "recordType": "ucr-fee",
+      "year": "2027",
+      "item": "UCR carrier fee 3–5 vehicles",
+      "bracket": "B2",
+      "vehicles": "3–5 vehicles",
+      "value": 167,
+      "unit": "USD",
+      "brokerFeeUsd": 55,
+      "note": "Registration effective 2026-10-01; due before 2027-01-01.",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Unified Carrier Registration (UCR) Plan — Official Fee Brackets",
+          "url": "https://plan.ucr.gov/fee-brackets/"
+        }
+      ],
+      "sourceUrls": "https://plan.ucr.gov/fee-brackets/"
+    },
+    {
+      "recordType": "ucr-fee",
+      "year": "2027",
+      "item": "UCR carrier fee 6–20 vehicles",
+      "bracket": "B3",
+      "vehicles": "6–20 vehicles",
+      "value": 333,
+      "unit": "USD",
+      "brokerFeeUsd": 55,
+      "note": "Registration effective 2026-10-01; due before 2027-01-01.",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Unified Carrier Registration (UCR) Plan — Official Fee Brackets",
+          "url": "https://plan.ucr.gov/fee-brackets/"
+        }
+      ],
+      "sourceUrls": "https://plan.ucr.gov/fee-brackets/"
+    },
+    {
+      "recordType": "ucr-fee",
+      "year": "2027",
+      "item": "UCR carrier fee 21–100 vehicles",
+      "bracket": "B4",
+      "vehicles": "21–100 vehicles",
+      "value": 1163,
+      "unit": "USD",
+      "brokerFeeUsd": 55,
+      "note": "Registration effective 2026-10-01; due before 2027-01-01.",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Unified Carrier Registration (UCR) Plan — Official Fee Brackets",
+          "url": "https://plan.ucr.gov/fee-brackets/"
+        }
+      ],
+      "sourceUrls": "https://plan.ucr.gov/fee-brackets/"
+    },
+    {
+      "recordType": "ucr-fee",
+      "year": "2027",
+      "item": "UCR carrier fee 101–1,000 vehicles",
+      "bracket": "B5",
+      "vehicles": "101–1,000 vehicles",
+      "value": 5548,
+      "unit": "USD",
+      "brokerFeeUsd": 55,
+      "note": "Registration effective 2026-10-01; due before 2027-01-01.",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Unified Carrier Registration (UCR) Plan — Official Fee Brackets",
+          "url": "https://plan.ucr.gov/fee-brackets/"
+        }
+      ],
+      "sourceUrls": "https://plan.ucr.gov/fee-brackets/"
+    },
+    {
+      "recordType": "ucr-fee",
+      "year": "2027",
+      "item": "UCR carrier fee 1,001+ vehicles",
+      "bracket": "B6",
+      "vehicles": "1,001+ vehicles",
+      "value": 54165,
+      "unit": "USD",
+      "brokerFeeUsd": 55,
+      "note": "Registration effective 2026-10-01; due before 2027-01-01.",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Unified Carrier Registration (UCR) Plan — Official Fee Brackets",
+          "url": "https://plan.ucr.gov/fee-brackets/"
+        }
+      ],
+      "sourceUrls": "https://plan.ucr.gov/fee-brackets/"
+    },
+    {
+      "recordType": "ifta-rate",
+      "state": "California",
+      "stateCode": "CA",
+      "quarter": "4Q 2026",
+      "item": "IFTA diesel / gasoline rate",
+      "dieselRateUsdPerGal": 0.979,
+      "gasolineRateUsdPerGal": null,
+      "surchargeUsdPerGal": 0,
+      "note": "California does not tax gasoline under IFTA (marked N/A on IFTA Matrix); Special Diesel and Biodiesel are $0.9790/gal in 4Q 2026.",
+      "matrixUpdated": "2026-12-17",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "IFTA, Inc. tax matrix 4Q 2026",
+          "url": "https://www.iftach.org/taxmatrix4/Taxmatrix.php?QY=4Q2026"
+        },
+        {
+          "name": "California Department of Tax and Fee Administration (CDTFA)",
+          "url": "https://cdtfa.ca.gov/formspubs/pub50/introduction.htm"
+        }
+      ],
+      "calculatorUrl": "https://fleetcostindex.com/california-ifta-fuel-tax-calculator/",
+      "sourceUrls": "https://www.iftach.org/taxmatrix4/Taxmatrix.php?QY=4Q2026 | https://cdtfa.ca.gov/formspubs/pub50/introduction.htm"
+    },
+    {
+      "recordType": "ifta-rate",
+      "state": "Florida",
+      "stateCode": "FL",
+      "quarter": "4Q 2026",
+      "item": "IFTA diesel / gasoline rate",
+      "dieselRateUsdPerGal": 0.4097,
+      "gasolineRateUsdPerGal": 0.411,
+      "surchargeUsdPerGal": 0,
+      "note": "",
+      "matrixUpdated": "2026-12-17",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "IFTA, Inc. tax matrix 4Q 2026",
+          "url": "https://www.iftach.org/taxmatrix4/Taxmatrix.php?QY=4Q2026"
+        },
+        {
+          "name": "Florida Department of Highway Safety and Motor Vehicles (FLHSMV)",
+          "url": "https://www.flhsmv.gov/driver-licenses-id-cards/commercial-motor-vehicle-drivers/international-fuel-tax-agreement/"
+        }
+      ],
+      "calculatorUrl": "https://fleetcostindex.com/florida-ifta-fuel-tax-calculator/",
+      "sourceUrls": "https://www.iftach.org/taxmatrix4/Taxmatrix.php?QY=4Q2026 | https://www.flhsmv.gov/driver-licenses-id-cards/commercial-motor-vehicle-drivers/international-fuel-tax-agreement/"
+    },
+    {
+      "recordType": "ifta-rate",
+      "state": "Georgia",
+      "stateCode": "GA",
+      "quarter": "4Q 2026",
+      "item": "IFTA diesel / gasoline rate",
+      "dieselRateUsdPerGal": 0.373,
+      "gasolineRateUsdPerGal": 0.333,
+      "surchargeUsdPerGal": 0,
+      "note": "",
+      "matrixUpdated": "2026-12-17",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "IFTA, Inc. tax matrix 4Q 2026",
+          "url": "https://www.iftach.org/taxmatrix4/Taxmatrix.php?QY=4Q2026"
+        },
+        {
+          "name": "Georgia Department of Revenue (DOR)",
+          "url": "https://dor.georgia.gov/taxes/international-fuel-tax-agreement"
+        }
+      ],
+      "calculatorUrl": "https://fleetcostindex.com/georgia-ifta-fuel-tax-calculator/",
+      "sourceUrls": "https://www.iftach.org/taxmatrix4/Taxmatrix.php?QY=4Q2026 | https://dor.georgia.gov/taxes/international-fuel-tax-agreement"
+    },
+    {
+      "recordType": "ifta-rate",
+      "state": "Illinois",
+      "stateCode": "IL",
+      "quarter": "4Q 2026",
+      "item": "IFTA diesel / gasoline rate",
+      "dieselRateUsdPerGal": 0.738,
+      "gasolineRateUsdPerGal": 0.653,
+      "surchargeUsdPerGal": 0,
+      "note": "Illinois IDOR also publishes semiannual Motor Fuel Use Tax updates (e.g., FY 2027-16 effective Jan 1, 2027 through June 30, 2027); verify 1Q 2027 rates before filing Q1.",
+      "matrixUpdated": "2026-12-17",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "IFTA, Inc. tax matrix 4Q 2026",
+          "url": "https://www.iftach.org/taxmatrix4/Taxmatrix.php?QY=4Q2026"
+        },
+        {
+          "name": "Illinois Department of Revenue (IDOR)",
+          "url": "https://tax.illinois.gov/research/news/fy-2027-16-motor-fuel-use-tax.html"
+        }
+      ],
+      "calculatorUrl": "https://fleetcostindex.com/illinois-ifta-fuel-tax-calculator/",
+      "sourceUrls": "https://www.iftach.org/taxmatrix4/Taxmatrix.php?QY=4Q2026 | https://tax.illinois.gov/research/news/fy-2027-16-motor-fuel-use-tax.html"
+    },
+    {
+      "recordType": "ifta-rate",
+      "state": "Indiana",
+      "stateCode": "IN",
+      "quarter": "4Q 2026",
+      "item": "IFTA diesel / gasoline rate",
+      "dieselRateUsdPerGal": 0.63,
+      "gasolineRateUsdPerGal": 0.37,
+      "surchargeUsdPerGal": 0,
+      "note": "Indiana Special Diesel remained $0.6300/gal throughout 4Q 2026 (note: Indiana's separate $0.6300 surcharge row on the 4Q 2026 matrix applies to Propane only, not diesel; Gasoline resumed $0.3700/gal on 12/5/2026).",
+      "matrixUpdated": "2026-12-17",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "IFTA, Inc. tax matrix 4Q 2026",
+          "url": "https://www.iftach.org/taxmatrix4/Taxmatrix.php?QY=4Q2026"
+        },
+        {
+          "name": "Indiana Department of Revenue — Motor Carrier Services",
+          "url": "https://www.in.gov/dor/motor-carrier-services/fuel-tax/new-ifta-account-registration-checklist/"
+        }
+      ],
+      "calculatorUrl": "https://fleetcostindex.com/indiana-ifta-fuel-tax-calculator/",
+      "sourceUrls": "https://www.iftach.org/taxmatrix4/Taxmatrix.php?QY=4Q2026 | https://www.in.gov/dor/motor-carrier-services/fuel-tax/new-ifta-account-registration-checklist/"
+    },
+    {
+      "recordType": "ifta-rate",
+      "state": "North Carolina",
+      "stateCode": "NC",
+      "quarter": "4Q 2026",
+      "item": "IFTA diesel / gasoline rate",
+      "dieselRateUsdPerGal": 0.41,
+      "gasolineRateUsdPerGal": 0.41,
+      "surchargeUsdPerGal": 0,
+      "note": "",
+      "matrixUpdated": "2026-12-17",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "IFTA, Inc. tax matrix 4Q 2026",
+          "url": "https://www.iftach.org/taxmatrix4/Taxmatrix.php?QY=4Q2026"
+        },
+        {
+          "name": "North Carolina Department of Revenue (NCDOR)",
+          "url": "https://www.ncdor.gov/iftaintrastate-e-file"
+        }
+      ],
+      "calculatorUrl": "https://fleetcostindex.com/north-carolina-ifta-fuel-tax-calculator/",
+      "sourceUrls": "https://www.iftach.org/taxmatrix4/Taxmatrix.php?QY=4Q2026 | https://www.ncdor.gov/iftaintrastate-e-file"
+    },
+    {
+      "recordType": "ifta-rate",
+      "state": "Ohio",
+      "stateCode": "OH",
+      "quarter": "4Q 2026",
+      "item": "IFTA diesel / gasoline rate",
+      "dieselRateUsdPerGal": 0.47,
+      "gasolineRateUsdPerGal": 0.385,
+      "surchargeUsdPerGal": 0,
+      "note": "CRITICAL 4Q 2026 SPLIT RATE (IFTA Footnote #28): Ohio enacted a fuel tax rate reduction holiday from 10/4/2026 through 1/2/2027, lowering Special Diesel from $0.4700/gal (Oct 1–3, 2026) to $0.0001/gal (Oct 4, 2026 – Jan 2, 2027). Use the rate selector below to model either period.",
+      "matrixUpdated": "2026-12-17",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "IFTA, Inc. tax matrix 4Q 2026",
+          "url": "https://www.iftach.org/taxmatrix4/Taxmatrix.php?QY=4Q2026"
+        },
+        {
+          "name": "Ohio Department of Taxation",
+          "url": "https://tax.ohio.gov/business/international-fuel-tax-agreement"
+        }
+      ],
+      "calculatorUrl": "https://fleetcostindex.com/ohio-ifta-fuel-tax-calculator/",
+      "sourceUrls": "https://www.iftach.org/taxmatrix4/Taxmatrix.php?QY=4Q2026 | https://tax.ohio.gov/business/international-fuel-tax-agreement"
+    },
+    {
+      "recordType": "ifta-rate",
+      "state": "Pennsylvania",
+      "stateCode": "PA",
+      "quarter": "4Q 2026",
+      "item": "IFTA diesel / gasoline rate",
+      "dieselRateUsdPerGal": 0.741,
+      "gasolineRateUsdPerGal": 0.576,
+      "surchargeUsdPerGal": 0,
+      "note": "",
+      "matrixUpdated": "2026-12-17",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "IFTA, Inc. tax matrix 4Q 2026",
+          "url": "https://www.iftach.org/taxmatrix4/Taxmatrix.php?QY=4Q2026"
+        },
+        {
+          "name": "Pennsylvania Department of Revenue",
+          "url": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/motor-and-alternative-fuel-taxes/motor-carriers-road-tax"
+        }
+      ],
+      "calculatorUrl": "https://fleetcostindex.com/pennsylvania-ifta-fuel-tax-calculator/",
+      "sourceUrls": "https://www.iftach.org/taxmatrix4/Taxmatrix.php?QY=4Q2026 | https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/motor-and-alternative-fuel-taxes/motor-carriers-road-tax"
+    },
+    {
+      "recordType": "ifta-rate",
+      "state": "Tennessee",
+      "stateCode": "TN",
+      "quarter": "4Q 2026",
+      "item": "IFTA diesel / gasoline rate",
+      "dieselRateUsdPerGal": 0.27,
+      "gasolineRateUsdPerGal": 0.26,
+      "surchargeUsdPerGal": 0,
+      "note": "",
+      "matrixUpdated": "2026-12-17",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "IFTA, Inc. tax matrix 4Q 2026",
+          "url": "https://www.iftach.org/taxmatrix4/Taxmatrix.php?QY=4Q2026"
+        },
+        {
+          "name": "Tennessee Department of Revenue",
+          "url": "https://www.tn.gov/revenue/motor-carrier/international-fuel-tax-agreement.html"
+        }
+      ],
+      "calculatorUrl": "https://fleetcostindex.com/tennessee-ifta-fuel-tax-calculator/",
+      "sourceUrls": "https://www.iftach.org/taxmatrix4/Taxmatrix.php?QY=4Q2026 | https://www.tn.gov/revenue/motor-carrier/international-fuel-tax-agreement.html"
+    },
+    {
+      "recordType": "ifta-rate",
+      "state": "Texas",
+      "stateCode": "TX",
+      "quarter": "4Q 2026",
+      "item": "IFTA diesel / gasoline rate",
+      "dieselRateUsdPerGal": 0.2,
+      "gasolineRateUsdPerGal": 0.2,
+      "surchargeUsdPerGal": 0,
+      "note": "",
+      "matrixUpdated": "2026-12-17",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "IFTA, Inc. tax matrix 4Q 2026",
+          "url": "https://www.iftach.org/taxmatrix4/Taxmatrix.php?QY=4Q2026"
+        },
+        {
+          "name": "Texas Comptroller of Public Accounts",
+          "url": "https://comptroller.texas.gov/taxes/fuels/ifta.php"
+        }
+      ],
+      "calculatorUrl": "https://fleetcostindex.com/texas-ifta-fuel-tax-calculator/",
+      "sourceUrls": "https://www.iftach.org/taxmatrix4/Taxmatrix.php?QY=4Q2026 | https://comptroller.texas.gov/taxes/fuels/ifta.php"
+    },
+    {
+      "recordType": "ifta-rate",
+      "state": "Michigan",
+      "stateCode": "MI",
+      "quarter": "4Q 2026",
+      "item": "IFTA diesel / gasoline rate",
+      "dieselRateUsdPerGal": 0.524,
+      "gasolineRateUsdPerGal": 0.524,
+      "surchargeUsdPerGal": 0,
+      "note": "",
+      "matrixUpdated": "2026-12-21",
+      "lastVerifiedDate": "2026-12-21",
+      "sources": [
+        {
+          "name": "IFTA, Inc. tax matrix 4Q 2026",
+          "url": "https://www.iftach.org/taxmatrix4/Taxmatrix.php?QY=4Q2026"
+        },
+        {
+          "name": "Michigan Department of Treasury — Motor Fuel Taxes",
+          "url": "https://www.michigan.gov/taxes/business-taxes/motor-fuel"
+        }
+      ],
+      "calculatorUrl": "https://fleetcostindex.com/michigan-ifta-fuel-tax-calculator/",
+      "sourceUrls": "https://www.iftach.org/taxmatrix4/Taxmatrix.php?QY=4Q2026 | https://www.michigan.gov/taxes/business-taxes/motor-fuel"
+    },
+    {
+      "recordType": "ifta-rate",
+      "state": "Missouri",
+      "stateCode": "MO",
+      "quarter": "4Q 2026",
+      "item": "IFTA diesel / gasoline rate",
+      "dieselRateUsdPerGal": 0.295,
+      "gasolineRateUsdPerGal": 0.295,
+      "surchargeUsdPerGal": 0,
+      "note": "",
+      "matrixUpdated": "2026-12-21",
+      "lastVerifiedDate": "2026-12-21",
+      "sources": [
+        {
+          "name": "IFTA, Inc. tax matrix 4Q 2026",
+          "url": "https://www.iftach.org/taxmatrix4/Taxmatrix.php?QY=4Q2026"
+        },
+        {
+          "name": "Missouri Department of Transportation — Motor Carrier Services (IFTA)",
+          "url": "https://www.modot.org/ifta"
+        }
+      ],
+      "calculatorUrl": "https://fleetcostindex.com/missouri-ifta-fuel-tax-calculator/",
+      "sourceUrls": "https://www.iftach.org/taxmatrix4/Taxmatrix.php?QY=4Q2026 | https://www.modot.org/ifta"
+    },
+    {
+      "recordType": "ifta-rate",
+      "state": "Wisconsin",
+      "stateCode": "WI",
+      "quarter": "4Q 2026",
+      "item": "IFTA diesel / gasoline rate",
+      "dieselRateUsdPerGal": 0.329,
+      "gasolineRateUsdPerGal": 0.329,
+      "surchargeUsdPerGal": 0,
+      "note": "",
+      "matrixUpdated": "2026-12-21",
+      "lastVerifiedDate": "2026-12-21",
+      "sources": [
+        {
+          "name": "IFTA, Inc. tax matrix 4Q 2026",
+          "url": "https://www.iftach.org/taxmatrix4/Taxmatrix.php?QY=4Q2026"
+        },
+        {
+          "name": "Wisconsin Department of Transportation — Motor Carriers & Truckers",
+          "url": "https://wisconsindot.gov/Pages/dmv/com-drv-vehs/mtr-car-trkr/default.aspx"
+        }
+      ],
+      "calculatorUrl": "https://fleetcostindex.com/wisconsin-ifta-fuel-tax-calculator/",
+      "sourceUrls": "https://www.iftach.org/taxmatrix4/Taxmatrix.php?QY=4Q2026 | https://wisconsindot.gov/Pages/dmv/com-drv-vehs/mtr-car-trkr/default.aspx"
+    }
+  ]
+}

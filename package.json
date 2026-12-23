@@ -1,0 +1,19 @@
+{
+  "name": "cane-capital-mcp-hub",
+  "version": "0.1.0",
+  "private": false,
+  "license": "MIT",
+  "description": "Combined read-only Streamable HTTP MCP hub serving all five Cane Capital LLC digital-property plugins on a single Node service.",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node test/verify-hub.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  }
+}

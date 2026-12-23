@@ -1,0 +1,45 @@
+{
+  "slug": "new-york",
+  "name": "New York",
+  "code": "NY",
+  "region": "Northeast",
+  "lastVerifiedDate": "2026-12-20",
+  "domesticFormationFee": 200,
+  "domesticNotes": "Articles of Organization statutory filing fee is $200. Plus mandatory $50 Certificate of Publication filing fee (and newspaper ad costs) within 120 days.",
+  "foreignQualificationFee": 250,
+  "foreignNotes": "Application for Authority for a Foreign LLC is $250, plus the same mandatory 120-day publication requirement and $50 Certificate of Publication fee.",
+  "initialReportFee": 50,
+  "reportFrequency": "biennial",
+  "reportFee": 9,
+  "annualFranchiseOrMinTax": 25,
+  "franchiseTaxNotes": "New York levies an annual IT-204-LL LLC Filing Fee starting at $25/year for LLCs with NY-source gross income ≤ $100,000, scaling up to $4,500/year for NY gross income over $25M.",
+  "reportDueSchedule": "Biennial Statement ($9) due every 2 years during the calendar month of formation. Certificate of Publication ($50 + newspaper fees) due within 120 days of formation.",
+  "latePenalty": "Failure to publish within 120 days suspends the LLC's authority to carry on business in NY; missing the Biennial Statement marks the entity past due.",
+  "processingNotes": "Online filings via NY Department of State (dos.ny.gov) are typically processed immediately or within 1–2 business days.",
+  "publicationRequirement": true,
+  "publicationNotes": "NY LLC Law §206 requires publishing notice of formation for 6 consecutive weeks in two county-designated newspapers (1 daily, 1 weekly) within 120 days, then filing a $50 Certificate of Publication. Newspaper ad costs range from ~$50–$150 in Albany County to $1,000–$1,500+ in NYC counties.",
+  "sources": [
+    {
+      "label": "New York Department of State — Official LLC Fee Schedule",
+      "url": "https://dos.ny.gov/fee-schedules"
+    },
+    {
+      "label": "New York Department of State — Foreign LLC Application for Authority",
+      "url": "https://dos.ny.gov/application-authority-foreign-limited-liability-company"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the New York LLC publication requirement?",
+      "a": "Under NY LLC Law §206, both domestic and foreign LLCs must publish notice of formation for 6 consecutive weeks in two newspapers designated by the county clerk within 120 days, then file a $50 Certificate of Publication with DOS."
+    },
+    {
+      "q": "How much is the New York LLC Biennial Statement?",
+      "a": "The NY Department of State Biennial Statement is $9 every two years, separate from the annual NY Department of Taxation IT-204-LL filing fee (minimum $25/year)."
+    },
+    {
+      "q": "How much does foreign qualification cost in New York?",
+      "a": "The statutory Application for Authority fee for a foreign LLC is $250, plus the $50 Certificate of Publication filing fee and county newspaper publication expenses."
+    }
+  ]
+}

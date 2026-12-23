@@ -1,0 +1,2167 @@
+{
+  "dataset": "ContractorBondIndex License, Bond & Insurance Dataset",
+  "publisher": "Cane Capital LLC",
+  "site": "https://contractorbondindex.com/",
+  "description": "State contractor licensing fees, statutory license bond amounts, board general-liability and workers compensation rules for 13 US states, state-by-trade overrides, and illustrative trade insurance premium ranges.",
+  "dateModified": "2026-12-21",
+  "methodology": "Rows of recordType \"state\" hold statewide licensing fees and bond rules from the licensing board pages cited in sourceUrls. Rows of recordType \"state-trade\" hold trade-specific overrides recorded for that state. Rows of recordType \"trade-market-range\" are illustrative market premium ranges used by the calculators (not statutory) and carry no board source.",
+  "recordCount": 83,
+  "license": "Free to cite, quote and reuse with attribution to the site name and a link to its /data/ page. Figures are informational estimates compiled from the cited primary sources; underlying government publications remain subject to their publishers' terms. See the site Terms of Use.",
+  "records": [
+    {
+      "recordType": "state",
+      "state": "Arizona",
+      "stateCode": "AZ",
+      "licensingBoard": "Arizona Registrar of Contractors (ROC)",
+      "statewideGcLicense": true,
+      "licenseCycleYears": 2,
+      "applicationFeeUsd": 200,
+      "initialLicenseFeeSoleUsd": 580,
+      "initialLicenseFeeEntityUsd": 580,
+      "renewalFeeSoleUsd": 580,
+      "renewalFeeEntityUsd": 580,
+      "bondRequired": true,
+      "bondGeneralAmountUsd": 15000,
+      "bondSpecialtyAmountUsd": 7500,
+      "llcExtraBondUsd": 0,
+      "bondRuleSummary": "Mandatory volume-based bond schedule: Commercial General scales from $5,000 (<=$150k) to $15,000 ($150k–$500k), $25,000 ($500k–$1M), $50,000 ($1M–$5M), $75,000 ($5M–$10M), and $100,000 (>$10M). Residential General is $9,000 (<$750k) or $15,000 (>=$750k).",
+      "glRequiredByBoard": "ROC does not statutorily mandate GL for license issuance, but $1,000,000/$2,000,000 General Liability is standard across commercial GCs and residential contracts.",
+      "glMinAmountUsd": 1000000,
+      "wcRule": "Mandatory Workers' Compensation for all Arizona contractors with 1 or more employees.",
+      "feeNotes": "2-year ROC totals: General Commercial $780 ($580 renewal); Specialty Commercial $580 ($480 renewal); General Residential $870 incl. $370 Recovery Fund ($590 renewal); General Dual $1,050 ($750 renewal). Exams: $61 SRE + $66 PSI trade exam.",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Arizona Registrar of Contractors (ROC)",
+          "url": "https://roc.az.gov/licensing-fees"
+        },
+        {
+          "name": "",
+          "url": "https://roc.az.gov/bond-information"
+        }
+      ],
+      "sourceUrls": "https://roc.az.gov/licensing-fees | https://roc.az.gov/bond-information",
+      "calculatorUrl": "https://contractorbondindex.com/arizona-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "Arizona",
+      "stateCode": "AZ",
+      "licensingBoard": "Arizona Registrar of Contractors (ROC)",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Arizona Registrar of Contractors (ROC)",
+          "url": "https://roc.az.gov/licensing-fees"
+        },
+        {
+          "name": "",
+          "url": "https://roc.az.gov/bond-information"
+        }
+      ],
+      "sourceUrls": "https://roc.az.gov/licensing-fees | https://roc.az.gov/bond-information",
+      "trade": "general-contractor",
+      "tradeBondAmountUsd": 15000,
+      "tradeApplicationFeeUsd": null,
+      "tradeRenewalFeeUsd": null,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "AZ ROC General Commercial (B-1/B-2): $780 initial / $580 renewal; Dual (KB-1/KB-2): $1,050 initial",
+      "calculatorUrl": "https://contractorbondindex.com/arizona-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "Arizona",
+      "stateCode": "AZ",
+      "licensingBoard": "Arizona Registrar of Contractors (ROC)",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Arizona Registrar of Contractors (ROC)",
+          "url": "https://roc.az.gov/licensing-fees"
+        },
+        {
+          "name": "",
+          "url": "https://roc.az.gov/bond-information"
+        }
+      ],
+      "sourceUrls": "https://roc.az.gov/licensing-fees | https://roc.az.gov/bond-information",
+      "trade": "electrician",
+      "tradeBondAmountUsd": 7500,
+      "tradeApplicationFeeUsd": 100,
+      "tradeRenewalFeeUsd": 480,
+      "tradeInitialFeeUsd": 480,
+      "tradeNote": "AZ ROC Specialty Commercial (C-11) $580 initial or Dual (CR-11) $850 initial",
+      "calculatorUrl": "https://contractorbondindex.com/arizona-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "Arizona",
+      "stateCode": "AZ",
+      "licensingBoard": "Arizona Registrar of Contractors (ROC)",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Arizona Registrar of Contractors (ROC)",
+          "url": "https://roc.az.gov/licensing-fees"
+        },
+        {
+          "name": "",
+          "url": "https://roc.az.gov/bond-information"
+        }
+      ],
+      "sourceUrls": "https://roc.az.gov/licensing-fees | https://roc.az.gov/bond-information",
+      "trade": "plumber",
+      "tradeBondAmountUsd": 7500,
+      "tradeApplicationFeeUsd": 100,
+      "tradeRenewalFeeUsd": 480,
+      "tradeInitialFeeUsd": 480,
+      "tradeNote": "AZ ROC Specialty Commercial (C-37) $580 initial or Dual (CR-37) $850 initial",
+      "calculatorUrl": "https://contractorbondindex.com/arizona-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "Arizona",
+      "stateCode": "AZ",
+      "licensingBoard": "Arizona Registrar of Contractors (ROC)",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Arizona Registrar of Contractors (ROC)",
+          "url": "https://roc.az.gov/licensing-fees"
+        },
+        {
+          "name": "",
+          "url": "https://roc.az.gov/bond-information"
+        }
+      ],
+      "sourceUrls": "https://roc.az.gov/licensing-fees | https://roc.az.gov/bond-information",
+      "trade": "hvac",
+      "tradeBondAmountUsd": 7500,
+      "tradeApplicationFeeUsd": 100,
+      "tradeRenewalFeeUsd": 480,
+      "tradeInitialFeeUsd": 480,
+      "tradeNote": "AZ ROC Specialty Commercial (C-39) $580 initial or Dual (CR-39) $850 initial",
+      "calculatorUrl": "https://contractorbondindex.com/arizona-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "Arizona",
+      "stateCode": "AZ",
+      "licensingBoard": "Arizona Registrar of Contractors (ROC)",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Arizona Registrar of Contractors (ROC)",
+          "url": "https://roc.az.gov/licensing-fees"
+        },
+        {
+          "name": "",
+          "url": "https://roc.az.gov/bond-information"
+        }
+      ],
+      "sourceUrls": "https://roc.az.gov/licensing-fees | https://roc.az.gov/bond-information",
+      "trade": "roofer",
+      "tradeBondAmountUsd": 7500,
+      "tradeApplicationFeeUsd": 100,
+      "tradeRenewalFeeUsd": 480,
+      "tradeInitialFeeUsd": 480,
+      "tradeNote": "AZ ROC Specialty Commercial (C-42) $580 initial or Dual (CR-42) $850 initial",
+      "calculatorUrl": "https://contractorbondindex.com/arizona-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state",
+      "state": "California",
+      "stateCode": "CA",
+      "licensingBoard": "Contractors State License Board (CSLB)",
+      "statewideGcLicense": true,
+      "licenseCycleYears": 2,
+      "applicationFeeUsd": 450,
+      "initialLicenseFeeSoleUsd": 200,
+      "initialLicenseFeeEntityUsd": 350,
+      "renewalFeeSoleUsd": 450,
+      "renewalFeeEntityUsd": 700,
+      "bondRequired": true,
+      "bondGeneralAmountUsd": 25000,
+      "bondSpecialtyAmountUsd": 25000,
+      "llcExtraBondUsd": 100000,
+      "bondRuleSummary": "Mandatory $25,000 statutory contractor license bond for all active licenses. LLCs must also carry an additional $100,000 LLC Employee/Worker Bond.",
+      "glRequiredByBoard": "Mandatory for LLCs ($1,000,000 minimum for up to 5 personnel, scaling up to $5,000,000); not statutorily required by CSLB for sole proprietors/corporations, though $1M/$2M is standard for contracts.",
+      "glMinAmountUsd": 1000000,
+      "wcRule": "Mandatory for all contractors with employees, AND mandatory regardless of employees for C-8 Concrete, C-20 HVAC, C-22 Asbestos, C-39 Roofing, and D-49 Tree Service.",
+      "feeNotes": "C-10 Electrical active timely renewal adds $20 ($470 Sole / $720 Non-Sole). Fingerprinting adds $32 DOJ + $17 FBI + Live Scan rolling fee.",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Contractors State License Board (CSLB)",
+          "url": "https://www.cslb.ca.gov/about_us/library/fees.aspx"
+        },
+        {
+          "name": "",
+          "url": "https://www.cslb.ca.gov/contractors/applicants/contractors_license/exam_application/Issuing_My_License.aspx"
+        }
+      ],
+      "sourceUrls": "https://www.cslb.ca.gov/about_us/library/fees.aspx | https://www.cslb.ca.gov/contractors/applicants/contractors_license/exam_application/Issuing_My_License.aspx",
+      "calculatorUrl": "https://contractorbondindex.com/california-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "California",
+      "stateCode": "CA",
+      "licensingBoard": "Contractors State License Board (CSLB)",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Contractors State License Board (CSLB)",
+          "url": "https://www.cslb.ca.gov/about_us/library/fees.aspx"
+        },
+        {
+          "name": "",
+          "url": "https://www.cslb.ca.gov/contractors/applicants/contractors_license/exam_application/Issuing_My_License.aspx"
+        }
+      ],
+      "sourceUrls": "https://www.cslb.ca.gov/about_us/library/fees.aspx | https://www.cslb.ca.gov/contractors/applicants/contractors_license/exam_application/Issuing_My_License.aspx",
+      "trade": "general-contractor",
+      "tradeBondAmountUsd": 25000,
+      "tradeApplicationFeeUsd": null,
+      "tradeRenewalFeeUsd": null,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "Class B General Building: $450 app + $200/$350 initial fee",
+      "calculatorUrl": "https://contractorbondindex.com/california-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "California",
+      "stateCode": "CA",
+      "licensingBoard": "Contractors State License Board (CSLB)",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Contractors State License Board (CSLB)",
+          "url": "https://www.cslb.ca.gov/about_us/library/fees.aspx"
+        },
+        {
+          "name": "",
+          "url": "https://www.cslb.ca.gov/contractors/applicants/contractors_license/exam_application/Issuing_My_License.aspx"
+        }
+      ],
+      "sourceUrls": "https://www.cslb.ca.gov/about_us/library/fees.aspx | https://www.cslb.ca.gov/contractors/applicants/contractors_license/exam_application/Issuing_My_License.aspx",
+      "trade": "electrician",
+      "tradeBondAmountUsd": 25000,
+      "tradeApplicationFeeUsd": null,
+      "tradeRenewalFeeUsd": null,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "Class C-10 Electrical: $450 app + $200/$350 initial; renewal $470/$720",
+      "calculatorUrl": "https://contractorbondindex.com/california-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "California",
+      "stateCode": "CA",
+      "licensingBoard": "Contractors State License Board (CSLB)",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Contractors State License Board (CSLB)",
+          "url": "https://www.cslb.ca.gov/about_us/library/fees.aspx"
+        },
+        {
+          "name": "",
+          "url": "https://www.cslb.ca.gov/contractors/applicants/contractors_license/exam_application/Issuing_My_License.aspx"
+        }
+      ],
+      "sourceUrls": "https://www.cslb.ca.gov/about_us/library/fees.aspx | https://www.cslb.ca.gov/contractors/applicants/contractors_license/exam_application/Issuing_My_License.aspx",
+      "trade": "plumber",
+      "tradeBondAmountUsd": 25000,
+      "tradeApplicationFeeUsd": null,
+      "tradeRenewalFeeUsd": null,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "Class C-36 Plumbing: $450 app + $200/$350 initial fee",
+      "calculatorUrl": "https://contractorbondindex.com/california-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "California",
+      "stateCode": "CA",
+      "licensingBoard": "Contractors State License Board (CSLB)",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Contractors State License Board (CSLB)",
+          "url": "https://www.cslb.ca.gov/about_us/library/fees.aspx"
+        },
+        {
+          "name": "",
+          "url": "https://www.cslb.ca.gov/contractors/applicants/contractors_license/exam_application/Issuing_My_License.aspx"
+        }
+      ],
+      "sourceUrls": "https://www.cslb.ca.gov/about_us/library/fees.aspx | https://www.cslb.ca.gov/contractors/applicants/contractors_license/exam_application/Issuing_My_License.aspx",
+      "trade": "hvac",
+      "tradeBondAmountUsd": 25000,
+      "tradeApplicationFeeUsd": null,
+      "tradeRenewalFeeUsd": null,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "Class C-20 HVAC: $450 app + $200/$350 initial; Workers' Comp mandatory even with 0 employees",
+      "calculatorUrl": "https://contractorbondindex.com/california-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "California",
+      "stateCode": "CA",
+      "licensingBoard": "Contractors State License Board (CSLB)",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Contractors State License Board (CSLB)",
+          "url": "https://www.cslb.ca.gov/about_us/library/fees.aspx"
+        },
+        {
+          "name": "",
+          "url": "https://www.cslb.ca.gov/contractors/applicants/contractors_license/exam_application/Issuing_My_License.aspx"
+        }
+      ],
+      "sourceUrls": "https://www.cslb.ca.gov/about_us/library/fees.aspx | https://www.cslb.ca.gov/contractors/applicants/contractors_license/exam_application/Issuing_My_License.aspx",
+      "trade": "roofer",
+      "tradeBondAmountUsd": 25000,
+      "tradeApplicationFeeUsd": null,
+      "tradeRenewalFeeUsd": null,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "Class C-39 Roofing: $450 app + $200/$350 initial; Workers' Comp mandatory even with 0 employees",
+      "calculatorUrl": "https://contractorbondindex.com/california-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state",
+      "state": "Colorado",
+      "stateCode": "CO",
+      "licensingBoard": "Colorado DORA (Electrical & Plumbing) + Municipal Boards (e.g., Denver CPD)",
+      "statewideGcLicense": false,
+      "licenseCycleYears": 3,
+      "applicationFeeUsd": 250,
+      "initialLicenseFeeSoleUsd": 0,
+      "initialLicenseFeeEntityUsd": 0,
+      "renewalFeeSoleUsd": 250,
+      "renewalFeeEntityUsd": 250,
+      "bondRequired": false,
+      "bondGeneralAmountUsd": 0,
+      "bondSpecialtyAmountUsd": 0,
+      "llcExtraBondUsd": 0,
+      "bondRuleSummary": "No statewide contractor license bond. Select Colorado municipalities (e.g., Aurora, Colorado Springs, Lakewood, Pueblo) require local license bonds typically between $2,000 and $10,000.",
+      "glRequiredByBoard": "Required at the municipal level for GC/Roofing permits (typically $1,000,000 per occurrence in Denver and Front Range cities).",
+      "glMinAmountUsd": 1000000,
+      "wcRule": "Mandatory Workers' Compensation for all Colorado employers with 1 or more full-time or part-time employees (explicitly verified by DORA on Electrical/Plumbing registrations).",
+      "feeNotes": "Colorado DORA licenses Electrical & Plumbing contractors statewide on a 3-year cycle (expiring Sept 30). General Contractors and Roofers are licensed locally; benchmark fee shown reflects City of Denver Class A GC ($250 per 3 years).",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Colorado DORA (Electrical & Plumbing) + Municipal Boards (e.g., Denver CPD)",
+          "url": "https://dpo.colorado.gov/Electrical/Applications"
+        },
+        {
+          "name": "",
+          "url": "https://dpo.colorado.gov/Plumbing/Applications"
+        }
+      ],
+      "sourceUrls": "https://dpo.colorado.gov/Electrical/Applications | https://dpo.colorado.gov/Plumbing/Applications",
+      "calculatorUrl": "https://contractorbondindex.com/colorado-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "Colorado",
+      "stateCode": "CO",
+      "licensingBoard": "Colorado DORA (Electrical & Plumbing) + Municipal Boards (e.g., Denver CPD)",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Colorado DORA (Electrical & Plumbing) + Municipal Boards (e.g., Denver CPD)",
+          "url": "https://dpo.colorado.gov/Electrical/Applications"
+        },
+        {
+          "name": "",
+          "url": "https://dpo.colorado.gov/Plumbing/Applications"
+        }
+      ],
+      "sourceUrls": "https://dpo.colorado.gov/Electrical/Applications | https://dpo.colorado.gov/Plumbing/Applications",
+      "trade": "general-contractor",
+      "tradeBondAmountUsd": 0,
+      "tradeApplicationFeeUsd": null,
+      "tradeRenewalFeeUsd": null,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "Local municipal license (e.g., Denver Class A GC $250 / 3-yr); $1M GL standard",
+      "calculatorUrl": "https://contractorbondindex.com/colorado-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "Colorado",
+      "stateCode": "CO",
+      "licensingBoard": "Colorado DORA (Electrical & Plumbing) + Municipal Boards (e.g., Denver CPD)",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Colorado DORA (Electrical & Plumbing) + Municipal Boards (e.g., Denver CPD)",
+          "url": "https://dpo.colorado.gov/Electrical/Applications"
+        },
+        {
+          "name": "",
+          "url": "https://dpo.colorado.gov/Plumbing/Applications"
+        }
+      ],
+      "sourceUrls": "https://dpo.colorado.gov/Electrical/Applications | https://dpo.colorado.gov/Plumbing/Applications",
+      "trade": "electrician",
+      "tradeBondAmountUsd": 0,
+      "tradeApplicationFeeUsd": null,
+      "tradeRenewalFeeUsd": null,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "Statewide Colorado DORA Electrical Contractor Registration (3-yr cycle); proof of Workers' Comp & Unemployment compliance required",
+      "calculatorUrl": "https://contractorbondindex.com/colorado-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "Colorado",
+      "stateCode": "CO",
+      "licensingBoard": "Colorado DORA (Electrical & Plumbing) + Municipal Boards (e.g., Denver CPD)",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Colorado DORA (Electrical & Plumbing) + Municipal Boards (e.g., Denver CPD)",
+          "url": "https://dpo.colorado.gov/Electrical/Applications"
+        },
+        {
+          "name": "",
+          "url": "https://dpo.colorado.gov/Plumbing/Applications"
+        }
+      ],
+      "sourceUrls": "https://dpo.colorado.gov/Electrical/Applications | https://dpo.colorado.gov/Plumbing/Applications",
+      "trade": "plumber",
+      "tradeBondAmountUsd": 0,
+      "tradeApplicationFeeUsd": null,
+      "tradeRenewalFeeUsd": null,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "Statewide Colorado DORA Plumbing Contractor Registration (3-yr cycle); Master Plumber qualifier & Workers' Comp required",
+      "calculatorUrl": "https://contractorbondindex.com/colorado-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "Colorado",
+      "stateCode": "CO",
+      "licensingBoard": "Colorado DORA (Electrical & Plumbing) + Municipal Boards (e.g., Denver CPD)",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Colorado DORA (Electrical & Plumbing) + Municipal Boards (e.g., Denver CPD)",
+          "url": "https://dpo.colorado.gov/Electrical/Applications"
+        },
+        {
+          "name": "",
+          "url": "https://dpo.colorado.gov/Plumbing/Applications"
+        }
+      ],
+      "sourceUrls": "https://dpo.colorado.gov/Electrical/Applications | https://dpo.colorado.gov/Plumbing/Applications",
+      "trade": "hvac",
+      "tradeBondAmountUsd": 0,
+      "tradeApplicationFeeUsd": null,
+      "tradeRenewalFeeUsd": null,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "Local municipal mechanical/HVAC license (e.g., Denver Class D / Mechanical); $1M GL typical",
+      "calculatorUrl": "https://contractorbondindex.com/colorado-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "Colorado",
+      "stateCode": "CO",
+      "licensingBoard": "Colorado DORA (Electrical & Plumbing) + Municipal Boards (e.g., Denver CPD)",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Colorado DORA (Electrical & Plumbing) + Municipal Boards (e.g., Denver CPD)",
+          "url": "https://dpo.colorado.gov/Electrical/Applications"
+        },
+        {
+          "name": "",
+          "url": "https://dpo.colorado.gov/Plumbing/Applications"
+        }
+      ],
+      "sourceUrls": "https://dpo.colorado.gov/Electrical/Applications | https://dpo.colorado.gov/Plumbing/Applications",
+      "trade": "roofer",
+      "tradeBondAmountUsd": 0,
+      "tradeApplicationFeeUsd": null,
+      "tradeRenewalFeeUsd": null,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "Local municipal roofing license + Colorado Roofing Disclosure Act compliance; $1M GL typical",
+      "calculatorUrl": "https://contractorbondindex.com/colorado-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state",
+      "state": "Florida",
+      "stateCode": "FL",
+      "licensingBoard": "Florida DBPR — Construction Industry Licensing Board (CILB)",
+      "statewideGcLicense": true,
+      "licenseCycleYears": 2,
+      "applicationFeeUsd": 245,
+      "initialLicenseFeeSoleUsd": 0,
+      "initialLicenseFeeEntityUsd": 0,
+      "renewalFeeSoleUsd": 205,
+      "renewalFeeEntityUsd": 205,
+      "bondRequired": false,
+      "bondGeneralAmountUsd": 0,
+      "bondSpecialtyAmountUsd": 0,
+      "llcExtraBondUsd": 0,
+      "bondRuleSummary": "$0 statutory bond if qualifier's FICO credit score is 660+. If credit score is below 660, DBPR requires a Financially Responsible Officer bond ($20,000 Division I / $10,000 Division II, reducible 50% with an approved financial responsibility course).",
+      "glRequiredByBoard": "Mandatory: General & Building Contractors must carry at least $300,000 public liability and $50,000 property damage. All other CILB categories (Roofing, Plumbing, Mechanical/HVAC) must carry at least $100,000 public liability and $25,000 property damage.",
+      "glMinAmountUsd": 300000,
+      "wcRule": "Strict construction rule: Workers' Compensation is mandatory for Florida construction businesses with 1 or more employees (including corporate officers unless formally exempt).",
+      "feeNotes": "Initial certification fee is $245 (May 1 even year – Aug 31 odd year) or $145 (Sept 1 odd year – Apr 30 even year). Active individual biennial renewal is $205.",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Florida DBPR — Construction Industry Licensing Board (CILB)",
+          "url": "https://www2.myfloridalicense.com/construction-industry/faqs/"
+        },
+        {
+          "name": "",
+          "url": "https://www2.myfloridalicense.com/pro/cilb/documents/CC_Insert_Current.pdf"
+        }
+      ],
+      "sourceUrls": "https://www2.myfloridalicense.com/construction-industry/faqs/ | https://www2.myfloridalicense.com/pro/cilb/documents/CC_Insert_Current.pdf",
+      "calculatorUrl": "https://contractorbondindex.com/florida-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "Florida",
+      "stateCode": "FL",
+      "licensingBoard": "Florida DBPR — Construction Industry Licensing Board (CILB)",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Florida DBPR — Construction Industry Licensing Board (CILB)",
+          "url": "https://www2.myfloridalicense.com/construction-industry/faqs/"
+        },
+        {
+          "name": "",
+          "url": "https://www2.myfloridalicense.com/pro/cilb/documents/CC_Insert_Current.pdf"
+        }
+      ],
+      "sourceUrls": "https://www2.myfloridalicense.com/construction-industry/faqs/ | https://www2.myfloridalicense.com/pro/cilb/documents/CC_Insert_Current.pdf",
+      "trade": "general-contractor",
+      "tradeBondAmountUsd": 0,
+      "tradeApplicationFeeUsd": null,
+      "tradeRenewalFeeUsd": null,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "CILB Certified General Contractor: $245 (or $145 off-cycle) initial / $205 biennial renewal; $300k/$50k GL minimum",
+      "calculatorUrl": "https://contractorbondindex.com/florida-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "Florida",
+      "stateCode": "FL",
+      "licensingBoard": "Florida DBPR — Construction Industry Licensing Board (CILB)",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Florida DBPR — Construction Industry Licensing Board (CILB)",
+          "url": "https://www2.myfloridalicense.com/construction-industry/faqs/"
+        },
+        {
+          "name": "",
+          "url": "https://www2.myfloridalicense.com/pro/cilb/documents/CC_Insert_Current.pdf"
+        }
+      ],
+      "sourceUrls": "https://www2.myfloridalicense.com/construction-industry/faqs/ | https://www2.myfloridalicense.com/pro/cilb/documents/CC_Insert_Current.pdf",
+      "trade": "electrician",
+      "tradeBondAmountUsd": 0,
+      "tradeApplicationFeeUsd": null,
+      "tradeRenewalFeeUsd": null,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "ECLB Certified Electrical Contractor: separate board under DBPR; $300k/$50k GL + Workers' Comp rules apply",
+      "calculatorUrl": "https://contractorbondindex.com/florida-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "Florida",
+      "stateCode": "FL",
+      "licensingBoard": "Florida DBPR — Construction Industry Licensing Board (CILB)",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Florida DBPR — Construction Industry Licensing Board (CILB)",
+          "url": "https://www2.myfloridalicense.com/construction-industry/faqs/"
+        },
+        {
+          "name": "",
+          "url": "https://www2.myfloridalicense.com/pro/cilb/documents/CC_Insert_Current.pdf"
+        }
+      ],
+      "sourceUrls": "https://www2.myfloridalicense.com/construction-industry/faqs/ | https://www2.myfloridalicense.com/pro/cilb/documents/CC_Insert_Current.pdf",
+      "trade": "plumber",
+      "tradeBondAmountUsd": 0,
+      "tradeApplicationFeeUsd": null,
+      "tradeRenewalFeeUsd": null,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "CILB Certified Plumbing Contractor: $245 initial / $205 renewal; $100k/$25k statutory GL minimum",
+      "calculatorUrl": "https://contractorbondindex.com/florida-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "Florida",
+      "stateCode": "FL",
+      "licensingBoard": "Florida DBPR — Construction Industry Licensing Board (CILB)",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Florida DBPR — Construction Industry Licensing Board (CILB)",
+          "url": "https://www2.myfloridalicense.com/construction-industry/faqs/"
+        },
+        {
+          "name": "",
+          "url": "https://www2.myfloridalicense.com/pro/cilb/documents/CC_Insert_Current.pdf"
+        }
+      ],
+      "sourceUrls": "https://www2.myfloridalicense.com/construction-industry/faqs/ | https://www2.myfloridalicense.com/pro/cilb/documents/CC_Insert_Current.pdf",
+      "trade": "hvac",
+      "tradeBondAmountUsd": 0,
+      "tradeApplicationFeeUsd": null,
+      "tradeRenewalFeeUsd": null,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "CILB Certified Class A/B Air Conditioning: $245 initial / $205 renewal; $100k/$25k statutory GL minimum",
+      "calculatorUrl": "https://contractorbondindex.com/florida-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "Florida",
+      "stateCode": "FL",
+      "licensingBoard": "Florida DBPR — Construction Industry Licensing Board (CILB)",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Florida DBPR — Construction Industry Licensing Board (CILB)",
+          "url": "https://www2.myfloridalicense.com/construction-industry/faqs/"
+        },
+        {
+          "name": "",
+          "url": "https://www2.myfloridalicense.com/pro/cilb/documents/CC_Insert_Current.pdf"
+        }
+      ],
+      "sourceUrls": "https://www2.myfloridalicense.com/construction-industry/faqs/ | https://www2.myfloridalicense.com/pro/cilb/documents/CC_Insert_Current.pdf",
+      "trade": "roofer",
+      "tradeBondAmountUsd": 0,
+      "tradeApplicationFeeUsd": null,
+      "tradeRenewalFeeUsd": null,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "CILB Certified Roofing Contractor: $245 initial / $205 renewal; $100k/$25k statutory GL minimum (carriers/owners typically require $1M)",
+      "calculatorUrl": "https://contractorbondindex.com/florida-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state",
+      "state": "Georgia",
+      "stateCode": "GA",
+      "licensingBoard": "Georgia State Licensing Board for Residential and Commercial General Contractors",
+      "statewideGcLicense": true,
+      "licenseCycleYears": 2,
+      "applicationFeeUsd": 200,
+      "initialLicenseFeeSoleUsd": 0,
+      "initialLicenseFeeEntityUsd": 0,
+      "renewalFeeSoleUsd": 100,
+      "renewalFeeEntityUsd": 100,
+      "bondRequired": false,
+      "bondGeneralAmountUsd": 0,
+      "bondSpecialtyAmountUsd": 0,
+      "llcExtraBondUsd": 0,
+      "bondRuleSummary": "No statewide license surety bond for Residential/General Contractors. Instead, Georgia requires proof of minimum net worth ($150,000 General Contractor; $25,000 Residential Basic) or bank line of credit.",
+      "glRequiredByBoard": "Mandatory: General Contractors and Residential Light Commercial contractors must carry at least $500,000 General Liability; Residential Basic requires at least $300,000 General Liability.",
+      "glMinAmountUsd": 500000,
+      "wcRule": "Mandatory Workers' Compensation for Georgia businesses with 3 or more employees regularly in service.",
+      "feeNotes": "Official Georgia Secretary of State application fee is $200 ($210 by mail including $10 processing fee); biennial renewal is $100. General Contractors must affirm $150,000 minimum net worth ($25,000 Residential Basic).",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Georgia State Licensing Board for Residential and Commercial General Contractors",
+          "url": "https://sos.ga.gov/state-licensing-board-residential-and-commercial-general-contractors"
+        },
+        {
+          "name": "",
+          "url": "https://sos.ga.gov/how-to-guide-residential-contractors"
+        }
+      ],
+      "sourceUrls": "https://sos.ga.gov/state-licensing-board-residential-and-commercial-general-contractors | https://sos.ga.gov/how-to-guide-residential-contractors",
+      "calculatorUrl": "https://contractorbondindex.com/georgia-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "Georgia",
+      "stateCode": "GA",
+      "licensingBoard": "Georgia State Licensing Board for Residential and Commercial General Contractors",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Georgia State Licensing Board for Residential and Commercial General Contractors",
+          "url": "https://sos.ga.gov/state-licensing-board-residential-and-commercial-general-contractors"
+        },
+        {
+          "name": "",
+          "url": "https://sos.ga.gov/how-to-guide-residential-contractors"
+        }
+      ],
+      "sourceUrls": "https://sos.ga.gov/state-licensing-board-residential-and-commercial-general-contractors | https://sos.ga.gov/how-to-guide-residential-contractors",
+      "trade": "general-contractor",
+      "tradeBondAmountUsd": 0,
+      "tradeApplicationFeeUsd": null,
+      "tradeRenewalFeeUsd": null,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "GA SOS General Contractor: $200 app / $100 biennial renewal; $500k GL + $150k net worth required",
+      "calculatorUrl": "https://contractorbondindex.com/georgia-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "Georgia",
+      "stateCode": "GA",
+      "licensingBoard": "Georgia State Licensing Board for Residential and Commercial General Contractors",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Georgia State Licensing Board for Residential and Commercial General Contractors",
+          "url": "https://sos.ga.gov/state-licensing-board-residential-and-commercial-general-contractors"
+        },
+        {
+          "name": "",
+          "url": "https://sos.ga.gov/how-to-guide-residential-contractors"
+        }
+      ],
+      "sourceUrls": "https://sos.ga.gov/state-licensing-board-residential-and-commercial-general-contractors | https://sos.ga.gov/how-to-guide-residential-contractors",
+      "trade": "electrician",
+      "tradeBondAmountUsd": 0,
+      "tradeApplicationFeeUsd": null,
+      "tradeRenewalFeeUsd": null,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "GA Construction Industry Licensing Board (Electrical Division); statewide license required",
+      "calculatorUrl": "https://contractorbondindex.com/georgia-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "Georgia",
+      "stateCode": "GA",
+      "licensingBoard": "Georgia State Licensing Board for Residential and Commercial General Contractors",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Georgia State Licensing Board for Residential and Commercial General Contractors",
+          "url": "https://sos.ga.gov/state-licensing-board-residential-and-commercial-general-contractors"
+        },
+        {
+          "name": "",
+          "url": "https://sos.ga.gov/how-to-guide-residential-contractors"
+        }
+      ],
+      "sourceUrls": "https://sos.ga.gov/state-licensing-board-residential-and-commercial-general-contractors | https://sos.ga.gov/how-to-guide-residential-contractors",
+      "trade": "plumber",
+      "tradeBondAmountUsd": 0,
+      "tradeApplicationFeeUsd": null,
+      "tradeRenewalFeeUsd": null,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "GA Construction Industry Licensing Board (Plumbing Division); statewide Master Plumber required",
+      "calculatorUrl": "https://contractorbondindex.com/georgia-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "Georgia",
+      "stateCode": "GA",
+      "licensingBoard": "Georgia State Licensing Board for Residential and Commercial General Contractors",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Georgia State Licensing Board for Residential and Commercial General Contractors",
+          "url": "https://sos.ga.gov/state-licensing-board-residential-and-commercial-general-contractors"
+        },
+        {
+          "name": "",
+          "url": "https://sos.ga.gov/how-to-guide-residential-contractors"
+        }
+      ],
+      "sourceUrls": "https://sos.ga.gov/state-licensing-board-residential-and-commercial-general-contractors | https://sos.ga.gov/how-to-guide-residential-contractors",
+      "trade": "hvac",
+      "tradeBondAmountUsd": 0,
+      "tradeApplicationFeeUsd": null,
+      "tradeRenewalFeeUsd": null,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "GA Construction Industry Licensing Board (Conditioned Air Division); Class I or II license required",
+      "calculatorUrl": "https://contractorbondindex.com/georgia-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "Georgia",
+      "stateCode": "GA",
+      "licensingBoard": "Georgia State Licensing Board for Residential and Commercial General Contractors",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Georgia State Licensing Board for Residential and Commercial General Contractors",
+          "url": "https://sos.ga.gov/state-licensing-board-residential-and-commercial-general-contractors"
+        },
+        {
+          "name": "",
+          "url": "https://sos.ga.gov/how-to-guide-residential-contractors"
+        }
+      ],
+      "sourceUrls": "https://sos.ga.gov/state-licensing-board-residential-and-commercial-general-contractors | https://sos.ga.gov/how-to-guide-residential-contractors",
+      "trade": "roofer",
+      "tradeBondAmountUsd": 0,
+      "tradeApplicationFeeUsd": null,
+      "tradeRenewalFeeUsd": null,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "No separate GA state roofing license (residential/commercial work >$2,500 may fall under GC/local rules); $500k–$1M GL standard",
+      "calculatorUrl": "https://contractorbondindex.com/georgia-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state",
+      "state": "Illinois",
+      "stateCode": "IL",
+      "licensingBoard": "Illinois IDFPR (Roofing) & Local Municipal Boards (e.g., Chicago DOB)",
+      "statewideGcLicense": false,
+      "licenseCycleYears": 2,
+      "applicationFeeUsd": 125,
+      "initialLicenseFeeSoleUsd": 0,
+      "initialLicenseFeeEntityUsd": 0,
+      "renewalFeeSoleUsd": 125,
+      "renewalFeeEntityUsd": 125,
+      "bondRequired": true,
+      "bondGeneralAmountUsd": 0,
+      "bondSpecialtyAmountUsd": 25000,
+      "llcExtraBondUsd": 0,
+      "bondRuleSummary": "Mandatory for Illinois Roofing Contractors (68 Ill. Admin. Code § 1460.30): $10,000 continuous surety bond (Limited residential) or $25,000 continuous surety bond (Unlimited commercial & residential). Local city GC bonds vary.",
+      "glRequiredByBoard": "Mandatory for IDFPR Roofing Contractors: $250,000 property damage + $500,000 personal/bodily injury. City of Chicago GC licenses require $1,000,000 (Class E/D/C) up to $5,000,000 (Class A) GL.",
+      "glMinAmountUsd": 500000,
+      "wcRule": "Mandatory Workers' Compensation for virtually all Illinois employers with 1 or more employees (even a single part-time worker).",
+      "feeNotes": "Illinois licenses Roofing Contractors statewide via IDFPR ($125 application fee) and Plumbers via IDPH. General Contractors are licensed locally (e.g., Chicago DOB Class E $300 up to $500k projects, scaling to Class A $2,000–$3,500).",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Illinois IDFPR (Roofing) & Local Municipal Boards (e.g., Chicago DOB)",
+          "url": "https://idfpr.illinois.gov/profs/roof.html"
+        },
+        {
+          "name": "",
+          "url": "https://www.chicago.gov/city/en/depts/bldgs/provdrs/bldg_code/alerts/2025/december/2026changes.html"
+        }
+      ],
+      "sourceUrls": "https://idfpr.illinois.gov/profs/roof.html | https://www.chicago.gov/city/en/depts/bldgs/provdrs/bldg_code/alerts/2025/december/2026changes.html",
+      "calculatorUrl": "https://contractorbondindex.com/illinois-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "Illinois",
+      "stateCode": "IL",
+      "licensingBoard": "Illinois IDFPR (Roofing) & Local Municipal Boards (e.g., Chicago DOB)",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Illinois IDFPR (Roofing) & Local Municipal Boards (e.g., Chicago DOB)",
+          "url": "https://idfpr.illinois.gov/profs/roof.html"
+        },
+        {
+          "name": "",
+          "url": "https://www.chicago.gov/city/en/depts/bldgs/provdrs/bldg_code/alerts/2025/december/2026changes.html"
+        }
+      ],
+      "sourceUrls": "https://idfpr.illinois.gov/profs/roof.html | https://www.chicago.gov/city/en/depts/bldgs/provdrs/bldg_code/alerts/2025/december/2026changes.html",
+      "trade": "general-contractor",
+      "tradeBondAmountUsd": 0,
+      "tradeApplicationFeeUsd": 300,
+      "tradeRenewalFeeUsd": 300,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "Local municipal license (e.g., Chicago DOB Class E $300/yr up to $500k projects; $1M+ GL mandatory)",
+      "calculatorUrl": "https://contractorbondindex.com/illinois-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "Illinois",
+      "stateCode": "IL",
+      "licensingBoard": "Illinois IDFPR (Roofing) & Local Municipal Boards (e.g., Chicago DOB)",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Illinois IDFPR (Roofing) & Local Municipal Boards (e.g., Chicago DOB)",
+          "url": "https://idfpr.illinois.gov/profs/roof.html"
+        },
+        {
+          "name": "",
+          "url": "https://www.chicago.gov/city/en/depts/bldgs/provdrs/bldg_code/alerts/2025/december/2026changes.html"
+        }
+      ],
+      "sourceUrls": "https://idfpr.illinois.gov/profs/roof.html | https://www.chicago.gov/city/en/depts/bldgs/provdrs/bldg_code/alerts/2025/december/2026changes.html",
+      "trade": "electrician",
+      "tradeBondAmountUsd": 0,
+      "tradeApplicationFeeUsd": null,
+      "tradeRenewalFeeUsd": null,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "Local municipal Electrical Contractor license (e.g., City of Chicago Electrical Contractor)",
+      "calculatorUrl": "https://contractorbondindex.com/illinois-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "Illinois",
+      "stateCode": "IL",
+      "licensingBoard": "Illinois IDFPR (Roofing) & Local Municipal Boards (e.g., Chicago DOB)",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Illinois IDFPR (Roofing) & Local Municipal Boards (e.g., Chicago DOB)",
+          "url": "https://idfpr.illinois.gov/profs/roof.html"
+        },
+        {
+          "name": "",
+          "url": "https://www.chicago.gov/city/en/depts/bldgs/provdrs/bldg_code/alerts/2025/december/2026changes.html"
+        }
+      ],
+      "sourceUrls": "https://idfpr.illinois.gov/profs/roof.html | https://www.chicago.gov/city/en/depts/bldgs/provdrs/bldg_code/alerts/2025/december/2026changes.html",
+      "trade": "plumber",
+      "tradeBondAmountUsd": 20000,
+      "tradeApplicationFeeUsd": null,
+      "tradeRenewalFeeUsd": null,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "Statewide Illinois IDPH Plumbing Contractor registration + $20,000 indemnification bond & $100k/$300k GL",
+      "calculatorUrl": "https://contractorbondindex.com/illinois-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "Illinois",
+      "stateCode": "IL",
+      "licensingBoard": "Illinois IDFPR (Roofing) & Local Municipal Boards (e.g., Chicago DOB)",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Illinois IDFPR (Roofing) & Local Municipal Boards (e.g., Chicago DOB)",
+          "url": "https://idfpr.illinois.gov/profs/roof.html"
+        },
+        {
+          "name": "",
+          "url": "https://www.chicago.gov/city/en/depts/bldgs/provdrs/bldg_code/alerts/2025/december/2026changes.html"
+        }
+      ],
+      "sourceUrls": "https://idfpr.illinois.gov/profs/roof.html | https://www.chicago.gov/city/en/depts/bldgs/provdrs/bldg_code/alerts/2025/december/2026changes.html",
+      "trade": "hvac",
+      "tradeBondAmountUsd": 0,
+      "tradeApplicationFeeUsd": null,
+      "tradeRenewalFeeUsd": null,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "Local municipal HVAC/Mechanical license; $1M GL standard",
+      "calculatorUrl": "https://contractorbondindex.com/illinois-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "Illinois",
+      "stateCode": "IL",
+      "licensingBoard": "Illinois IDFPR (Roofing) & Local Municipal Boards (e.g., Chicago DOB)",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Illinois IDFPR (Roofing) & Local Municipal Boards (e.g., Chicago DOB)",
+          "url": "https://idfpr.illinois.gov/profs/roof.html"
+        },
+        {
+          "name": "",
+          "url": "https://www.chicago.gov/city/en/depts/bldgs/provdrs/bldg_code/alerts/2025/december/2026changes.html"
+        }
+      ],
+      "sourceUrls": "https://idfpr.illinois.gov/profs/roof.html | https://www.chicago.gov/city/en/depts/bldgs/provdrs/bldg_code/alerts/2025/december/2026changes.html",
+      "trade": "roofer",
+      "tradeBondAmountUsd": 25000,
+      "tradeApplicationFeeUsd": 125,
+      "tradeRenewalFeeUsd": 125,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "Statewide IDFPR Roofing License: $125 app fee; $10k (Limited) or $25k (Unlimited) surety bond + $250k/$500k GL",
+      "calculatorUrl": "https://contractorbondindex.com/illinois-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state",
+      "state": "New York",
+      "stateCode": "NY",
+      "licensingBoard": "NYC Dept. of Buildings (DOB) & NYSDOL Contractor Registry",
+      "statewideGcLicense": false,
+      "licenseCycleYears": 3,
+      "applicationFeeUsd": 300,
+      "initialLicenseFeeSoleUsd": 0,
+      "initialLicenseFeeEntityUsd": 0,
+      "renewalFeeSoleUsd": 240,
+      "renewalFeeEntityUsd": 240,
+      "bondRequired": false,
+      "bondGeneralAmountUsd": 0,
+      "bondSpecialtyAmountUsd": 0,
+      "llcExtraBondUsd": 0,
+      "bondRuleSummary": "$0 surety bond for standard NYC DOB General Contractor Registration (requires $25,000 bank balance proof or credit/financial documentation). NYC DCWP Home Improvement Contractors require a $20,000 bond or Trust Fund contribution.",
+      "glRequiredByBoard": "Mandatory for NYC DOB Registration: minimum $1,000,000 per occurrence Commercial General Liability on ISO Form CG 0001 (higher limits of $2M–$25M apply to major building permits).",
+      "glMinAmountUsd": 1000000,
+      "wcRule": "Mandatory Workers' Compensation (Form C-105.2 / U-26.3) AND NY Statutory Disability Benefits (Form DB-120.1) for virtually all NY employers with 1+ employees.",
+      "feeNotes": "New York has no statewide GC license; fees shown reflect NYC DOB General Contractor Registration ($300 initial for 3 years, $240 renewal, $50 late fee). Public-works contractors must also register with NYSDOL.",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "NYC Dept. of Buildings (DOB) & NYSDOL Contractor Registry",
+          "url": "https://www.nyc.gov/site/buildings/industry/general-contractor-registration.page"
+        },
+        {
+          "name": "",
+          "url": "https://dol.ny.gov/frequently-asked-questions-nysdol-contractor-registry"
+        }
+      ],
+      "sourceUrls": "https://www.nyc.gov/site/buildings/industry/general-contractor-registration.page | https://dol.ny.gov/frequently-asked-questions-nysdol-contractor-registry",
+      "calculatorUrl": "https://contractorbondindex.com/new-york-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "New York",
+      "stateCode": "NY",
+      "licensingBoard": "NYC Dept. of Buildings (DOB) & NYSDOL Contractor Registry",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "NYC Dept. of Buildings (DOB) & NYSDOL Contractor Registry",
+          "url": "https://www.nyc.gov/site/buildings/industry/general-contractor-registration.page"
+        },
+        {
+          "name": "",
+          "url": "https://dol.ny.gov/frequently-asked-questions-nysdol-contractor-registry"
+        }
+      ],
+      "sourceUrls": "https://www.nyc.gov/site/buildings/industry/general-contractor-registration.page | https://dol.ny.gov/frequently-asked-questions-nysdol-contractor-registry",
+      "trade": "general-contractor",
+      "tradeBondAmountUsd": 0,
+      "tradeApplicationFeeUsd": null,
+      "tradeRenewalFeeUsd": null,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "NYC DOB GC Registration: $300 initial (3-yr) / $240 renewal; $1M ISO CG 0001 GL mandatory",
+      "calculatorUrl": "https://contractorbondindex.com/new-york-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "New York",
+      "stateCode": "NY",
+      "licensingBoard": "NYC Dept. of Buildings (DOB) & NYSDOL Contractor Registry",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "NYC Dept. of Buildings (DOB) & NYSDOL Contractor Registry",
+          "url": "https://www.nyc.gov/site/buildings/industry/general-contractor-registration.page"
+        },
+        {
+          "name": "",
+          "url": "https://dol.ny.gov/frequently-asked-questions-nysdol-contractor-registry"
+        }
+      ],
+      "sourceUrls": "https://www.nyc.gov/site/buildings/industry/general-contractor-registration.page | https://dol.ny.gov/frequently-asked-questions-nysdol-contractor-registry",
+      "trade": "electrician",
+      "tradeBondAmountUsd": 0,
+      "tradeApplicationFeeUsd": null,
+      "tradeRenewalFeeUsd": null,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "Local municipal Master Electrician license (e.g., NYC DOB Master Electrician); $1M+ GL mandatory",
+      "calculatorUrl": "https://contractorbondindex.com/new-york-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "New York",
+      "stateCode": "NY",
+      "licensingBoard": "NYC Dept. of Buildings (DOB) & NYSDOL Contractor Registry",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "NYC Dept. of Buildings (DOB) & NYSDOL Contractor Registry",
+          "url": "https://www.nyc.gov/site/buildings/industry/general-contractor-registration.page"
+        },
+        {
+          "name": "",
+          "url": "https://dol.ny.gov/frequently-asked-questions-nysdol-contractor-registry"
+        }
+      ],
+      "sourceUrls": "https://www.nyc.gov/site/buildings/industry/general-contractor-registration.page | https://dol.ny.gov/frequently-asked-questions-nysdol-contractor-registry",
+      "trade": "plumber",
+      "tradeBondAmountUsd": 0,
+      "tradeApplicationFeeUsd": null,
+      "tradeRenewalFeeUsd": null,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "Local municipal Master Plumber license (e.g., NYC DOB Master Plumber); $1M+ GL mandatory",
+      "calculatorUrl": "https://contractorbondindex.com/new-york-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "New York",
+      "stateCode": "NY",
+      "licensingBoard": "NYC Dept. of Buildings (DOB) & NYSDOL Contractor Registry",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "NYC Dept. of Buildings (DOB) & NYSDOL Contractor Registry",
+          "url": "https://www.nyc.gov/site/buildings/industry/general-contractor-registration.page"
+        },
+        {
+          "name": "",
+          "url": "https://dol.ny.gov/frequently-asked-questions-nysdol-contractor-registry"
+        }
+      ],
+      "sourceUrls": "https://www.nyc.gov/site/buildings/industry/general-contractor-registration.page | https://dol.ny.gov/frequently-asked-questions-nysdol-contractor-registry",
+      "trade": "hvac",
+      "tradeBondAmountUsd": 0,
+      "tradeApplicationFeeUsd": null,
+      "tradeRenewalFeeUsd": null,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "Local municipal licensing; NYC DOB / local permit GL ($1M+) and NY WC/DBL required",
+      "calculatorUrl": "https://contractorbondindex.com/new-york-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "New York",
+      "stateCode": "NY",
+      "licensingBoard": "NYC Dept. of Buildings (DOB) & NYSDOL Contractor Registry",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "NYC Dept. of Buildings (DOB) & NYSDOL Contractor Registry",
+          "url": "https://www.nyc.gov/site/buildings/industry/general-contractor-registration.page"
+        },
+        {
+          "name": "",
+          "url": "https://dol.ny.gov/frequently-asked-questions-nysdol-contractor-registry"
+        }
+      ],
+      "sourceUrls": "https://www.nyc.gov/site/buildings/industry/general-contractor-registration.page | https://dol.ny.gov/frequently-asked-questions-nysdol-contractor-registry",
+      "trade": "roofer",
+      "tradeBondAmountUsd": 0,
+      "tradeApplicationFeeUsd": null,
+      "tradeRenewalFeeUsd": null,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "Local Home Improvement / GC registration; NY Labor Law §§ 240/241 ('Scaffold Law') drives elevated GL rates",
+      "calculatorUrl": "https://contractorbondindex.com/new-york-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state",
+      "state": "North Carolina",
+      "stateCode": "NC",
+      "licensingBoard": "North Carolina Licensing Board for General Contractors (NCLBGC)",
+      "statewideGcLicense": true,
+      "licenseCycleYears": 1,
+      "applicationFeeUsd": 75,
+      "initialLicenseFeeSoleUsd": 0,
+      "initialLicenseFeeEntityUsd": 0,
+      "renewalFeeSoleUsd": 75,
+      "renewalFeeEntityUsd": 75,
+      "bondRequired": false,
+      "bondGeneralAmountUsd": 175000,
+      "bondSpecialtyAmountUsd": 0,
+      "llcExtraBondUsd": 0,
+      "bondRuleSummary": "Optional in lieu of working capital/net worth: Limited requires $17,000 working capital (or $80,000 net worth) OR a $175,000 surety bond; Intermediate allows a $500,000 bond; Unlimited allows a $1,000,000 bond.",
+      "glRequiredByBoard": "NCLBGC does not statutorily mandate GL for license issuance, but $1,000,000/$2,000,000 GL is standard for NC building permits and commercial bids.",
+      "glMinAmountUsd": 1000000,
+      "wcRule": "Mandatory Workers' Compensation for North Carolina businesses with 3 or more employees.",
+      "feeNotes": "Annual NCLBGC fees by tier (NCAC Title 21 Ch. 12A .0304): Limited $75 (projects up to $750k), Intermediate $100 (up to $1.5M), Unlimited $125 (no limit). Exam fee up to $100.",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "North Carolina Licensing Board for General Contractors (NCLBGC)",
+          "url": "https://nclbgc.org/license-applicants/"
+        },
+        {
+          "name": "",
+          "url": "https://nclbgc.org/classifications-and-limitations/"
+        }
+      ],
+      "sourceUrls": "https://nclbgc.org/license-applicants/ | https://nclbgc.org/classifications-and-limitations/",
+      "calculatorUrl": "https://contractorbondindex.com/north-carolina-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "North Carolina",
+      "stateCode": "NC",
+      "licensingBoard": "North Carolina Licensing Board for General Contractors (NCLBGC)",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "North Carolina Licensing Board for General Contractors (NCLBGC)",
+          "url": "https://nclbgc.org/license-applicants/"
+        },
+        {
+          "name": "",
+          "url": "https://nclbgc.org/classifications-and-limitations/"
+        }
+      ],
+      "sourceUrls": "https://nclbgc.org/license-applicants/ | https://nclbgc.org/classifications-and-limitations/",
+      "trade": "general-contractor",
+      "tradeBondAmountUsd": 175000,
+      "tradeApplicationFeeUsd": null,
+      "tradeRenewalFeeUsd": null,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "NCLBGC Limited ($75/yr), Intermediate ($100/yr), or Unlimited ($125/yr); surety bond optional in lieu of working capital",
+      "calculatorUrl": "https://contractorbondindex.com/north-carolina-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "North Carolina",
+      "stateCode": "NC",
+      "licensingBoard": "North Carolina Licensing Board for General Contractors (NCLBGC)",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "North Carolina Licensing Board for General Contractors (NCLBGC)",
+          "url": "https://nclbgc.org/license-applicants/"
+        },
+        {
+          "name": "",
+          "url": "https://nclbgc.org/classifications-and-limitations/"
+        }
+      ],
+      "sourceUrls": "https://nclbgc.org/license-applicants/ | https://nclbgc.org/classifications-and-limitations/",
+      "trade": "electrician",
+      "tradeBondAmountUsd": 0,
+      "tradeApplicationFeeUsd": null,
+      "tradeRenewalFeeUsd": null,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "NC State Board of Examiners of Electrical Contractors (NCBEEC) separate state license",
+      "calculatorUrl": "https://contractorbondindex.com/north-carolina-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "North Carolina",
+      "stateCode": "NC",
+      "licensingBoard": "North Carolina Licensing Board for General Contractors (NCLBGC)",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "North Carolina Licensing Board for General Contractors (NCLBGC)",
+          "url": "https://nclbgc.org/license-applicants/"
+        },
+        {
+          "name": "",
+          "url": "https://nclbgc.org/classifications-and-limitations/"
+        }
+      ],
+      "sourceUrls": "https://nclbgc.org/license-applicants/ | https://nclbgc.org/classifications-and-limitations/",
+      "trade": "plumber",
+      "tradeBondAmountUsd": 0,
+      "tradeApplicationFeeUsd": null,
+      "tradeRenewalFeeUsd": null,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "NC State Board of Examiners of Plumbing, Heating & Fire Sprinkler Contractors",
+      "calculatorUrl": "https://contractorbondindex.com/north-carolina-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "North Carolina",
+      "stateCode": "NC",
+      "licensingBoard": "North Carolina Licensing Board for General Contractors (NCLBGC)",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "North Carolina Licensing Board for General Contractors (NCLBGC)",
+          "url": "https://nclbgc.org/license-applicants/"
+        },
+        {
+          "name": "",
+          "url": "https://nclbgc.org/classifications-and-limitations/"
+        }
+      ],
+      "sourceUrls": "https://nclbgc.org/license-applicants/ | https://nclbgc.org/classifications-and-limitations/",
+      "trade": "hvac",
+      "tradeBondAmountUsd": 0,
+      "tradeApplicationFeeUsd": null,
+      "tradeRenewalFeeUsd": null,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "NC State Board of Examiners of Plumbing, Heating & Fire Sprinkler Contractors (H-1/H-2/H-3)",
+      "calculatorUrl": "https://contractorbondindex.com/north-carolina-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "North Carolina",
+      "stateCode": "NC",
+      "licensingBoard": "North Carolina Licensing Board for General Contractors (NCLBGC)",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "North Carolina Licensing Board for General Contractors (NCLBGC)",
+          "url": "https://nclbgc.org/license-applicants/"
+        },
+        {
+          "name": "",
+          "url": "https://nclbgc.org/classifications-and-limitations/"
+        }
+      ],
+      "sourceUrls": "https://nclbgc.org/license-applicants/ | https://nclbgc.org/classifications-and-limitations/",
+      "trade": "roofer",
+      "tradeBondAmountUsd": 175000,
+      "tradeApplicationFeeUsd": null,
+      "tradeRenewalFeeUsd": null,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "NCLBGC Building or S(Roofing) specialty license required for projects >= $40,000",
+      "calculatorUrl": "https://contractorbondindex.com/north-carolina-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state",
+      "state": "Texas",
+      "stateCode": "TX",
+      "licensingBoard": "Texas Dept. of Licensing & Regulation (TDLR) & TSBPE",
+      "statewideGcLicense": false,
+      "licenseCycleYears": 1,
+      "applicationFeeUsd": 45,
+      "initialLicenseFeeSoleUsd": 0,
+      "initialLicenseFeeEntityUsd": 0,
+      "renewalFeeSoleUsd": 45,
+      "renewalFeeEntityUsd": 45,
+      "bondRequired": false,
+      "bondGeneralAmountUsd": 0,
+      "bondSpecialtyAmountUsd": 0,
+      "llcExtraBondUsd": 0,
+      "bondRuleSummary": "No statewide contractor license surety bond. Individual Texas cities (such as Austin, Dallas, Houston, or San Antonio) may require local permit/right-of-way bonds of $2,000–$10,000.",
+      "glRequiredByBoard": "Mandatory for state-licensed trades: TDLR Electrical Contractors require $300,000 per occurrence / $600,000 aggregate / $300,000 products & completed operations; TDLR Class A HVAC requires $300,000 per occurrence / $300,000 aggregate; TSBPE Responsible Master Plumbers require $300,000 commercial GL.",
+      "glMinAmountUsd": 300000,
+      "wcRule": "Texas does not mandate Workers' Comp for most private employers, EXCEPT TDLR Electrical Contractors must carry Workers' Compensation (or approved statutory compliance) and public-works contracts require it.",
+      "feeNotes": "Texas has no statewide General Contractor license (municipal registration applies). TDLR Electrical Contractor is $45/yr; TDLR Air Conditioning & Refrigeration (HVAC) Contractor is $115 initial / $75 renewal.",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Texas Dept. of Licensing & Regulation (TDLR) & TSBPE",
+          "url": "https://www.tdlr.texas.gov/electricians/"
+        },
+        {
+          "name": "",
+          "url": "https://www.tdlr.texas.gov/acr/"
+        }
+      ],
+      "sourceUrls": "https://www.tdlr.texas.gov/electricians/ | https://www.tdlr.texas.gov/acr/",
+      "calculatorUrl": "https://contractorbondindex.com/texas-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "Texas",
+      "stateCode": "TX",
+      "licensingBoard": "Texas Dept. of Licensing & Regulation (TDLR) & TSBPE",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Texas Dept. of Licensing & Regulation (TDLR) & TSBPE",
+          "url": "https://www.tdlr.texas.gov/electricians/"
+        },
+        {
+          "name": "",
+          "url": "https://www.tdlr.texas.gov/acr/"
+        }
+      ],
+      "sourceUrls": "https://www.tdlr.texas.gov/electricians/ | https://www.tdlr.texas.gov/acr/",
+      "trade": "general-contractor",
+      "tradeBondAmountUsd": 0,
+      "tradeApplicationFeeUsd": 0,
+      "tradeRenewalFeeUsd": 0,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "No statewide TX GC license ($0 state fee); check local city registration ($50–$150 typical)",
+      "calculatorUrl": "https://contractorbondindex.com/texas-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "Texas",
+      "stateCode": "TX",
+      "licensingBoard": "Texas Dept. of Licensing & Regulation (TDLR) & TSBPE",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Texas Dept. of Licensing & Regulation (TDLR) & TSBPE",
+          "url": "https://www.tdlr.texas.gov/electricians/"
+        },
+        {
+          "name": "",
+          "url": "https://www.tdlr.texas.gov/acr/"
+        }
+      ],
+      "sourceUrls": "https://www.tdlr.texas.gov/electricians/ | https://www.tdlr.texas.gov/acr/",
+      "trade": "electrician",
+      "tradeBondAmountUsd": 0,
+      "tradeApplicationFeeUsd": 45,
+      "tradeRenewalFeeUsd": 45,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "TDLR Electrical Contractor: $45 initial / $45 annual renewal; $300k/$600k GL + Workers' Comp required",
+      "calculatorUrl": "https://contractorbondindex.com/texas-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "Texas",
+      "stateCode": "TX",
+      "licensingBoard": "Texas Dept. of Licensing & Regulation (TDLR) & TSBPE",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Texas Dept. of Licensing & Regulation (TDLR) & TSBPE",
+          "url": "https://www.tdlr.texas.gov/electricians/"
+        },
+        {
+          "name": "",
+          "url": "https://www.tdlr.texas.gov/acr/"
+        }
+      ],
+      "sourceUrls": "https://www.tdlr.texas.gov/electricians/ | https://www.tdlr.texas.gov/acr/",
+      "trade": "plumber",
+      "tradeBondAmountUsd": 0,
+      "tradeApplicationFeeUsd": 75,
+      "tradeRenewalFeeUsd": 75,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "TSBPE Responsible Master Plumber: $300,000 minimum commercial GL required on file",
+      "calculatorUrl": "https://contractorbondindex.com/texas-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "Texas",
+      "stateCode": "TX",
+      "licensingBoard": "Texas Dept. of Licensing & Regulation (TDLR) & TSBPE",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Texas Dept. of Licensing & Regulation (TDLR) & TSBPE",
+          "url": "https://www.tdlr.texas.gov/electricians/"
+        },
+        {
+          "name": "",
+          "url": "https://www.tdlr.texas.gov/acr/"
+        }
+      ],
+      "sourceUrls": "https://www.tdlr.texas.gov/electricians/ | https://www.tdlr.texas.gov/acr/",
+      "trade": "hvac",
+      "tradeBondAmountUsd": 0,
+      "tradeApplicationFeeUsd": 115,
+      "tradeRenewalFeeUsd": 75,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "TDLR ACR Contractor: $115 initial / $75 annual renewal; $300k GL (Class A) or $100k (Class B)",
+      "calculatorUrl": "https://contractorbondindex.com/texas-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "Texas",
+      "stateCode": "TX",
+      "licensingBoard": "Texas Dept. of Licensing & Regulation (TDLR) & TSBPE",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Texas Dept. of Licensing & Regulation (TDLR) & TSBPE",
+          "url": "https://www.tdlr.texas.gov/electricians/"
+        },
+        {
+          "name": "",
+          "url": "https://www.tdlr.texas.gov/acr/"
+        }
+      ],
+      "sourceUrls": "https://www.tdlr.texas.gov/electricians/ | https://www.tdlr.texas.gov/acr/",
+      "trade": "roofer",
+      "tradeBondAmountUsd": 0,
+      "tradeApplicationFeeUsd": 0,
+      "tradeRenewalFeeUsd": 0,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "No statewide TX roofing license ($0 state fee); local city registration and $1M GL standard for storm/commercial work",
+      "calculatorUrl": "https://contractorbondindex.com/texas-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state",
+      "state": "Washington",
+      "stateCode": "WA",
+      "licensingBoard": "Washington Dept. of Labor & Industries (L&I)",
+      "statewideGcLicense": true,
+      "licenseCycleYears": 2,
+      "applicationFeeUsd": 150.2,
+      "initialLicenseFeeSoleUsd": 0,
+      "initialLicenseFeeEntityUsd": 0,
+      "renewalFeeSoleUsd": 150.2,
+      "renewalFeeEntityUsd": 150.2,
+      "bondRequired": true,
+      "bondGeneralAmountUsd": 30000,
+      "bondSpecialtyAmountUsd": 15000,
+      "llcExtraBondUsd": 0,
+      "bondRuleSummary": "Mandatory Washington Continuous Contractor Surety Bond: $30,000 for General Contractors and $15,000 for Specialty Contractors (updated under HB 1534).",
+      "glRequiredByBoard": "Mandatory: $200,000 public liability and $50,000 property damage, OR $250,000 Combined Single Limit (CSL), listing WA L&I as certificate holder.",
+      "glMinAmountUsd": 250000,
+      "wcRule": "Washington is a monopolistic Workers' Compensation state: all employers with employees must open an industrial insurance account directly through WA L&I.",
+      "feeNotes": "Official WA L&I 2-year Contractor Registration fee is $150.20. Electrical and Plumbing contractors hold separate trade licenses with additional L&I exam/licensing rules.",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Washington Dept. of Labor & Industries (L&I)",
+          "url": "https://lni.wa.gov/licensing-permits/contractors/register-as-a-contractor/"
+        },
+        {
+          "name": "",
+          "url": "https://lni.wa.gov/licensing-permits/contractors/register-as-a-contractor/"
+        }
+      ],
+      "sourceUrls": "https://lni.wa.gov/licensing-permits/contractors/register-as-a-contractor/ | https://lni.wa.gov/licensing-permits/contractors/register-as-a-contractor/",
+      "calculatorUrl": "https://contractorbondindex.com/washington-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "Washington",
+      "stateCode": "WA",
+      "licensingBoard": "Washington Dept. of Labor & Industries (L&I)",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Washington Dept. of Labor & Industries (L&I)",
+          "url": "https://lni.wa.gov/licensing-permits/contractors/register-as-a-contractor/"
+        },
+        {
+          "name": "",
+          "url": "https://lni.wa.gov/licensing-permits/contractors/register-as-a-contractor/"
+        }
+      ],
+      "sourceUrls": "https://lni.wa.gov/licensing-permits/contractors/register-as-a-contractor/ | https://lni.wa.gov/licensing-permits/contractors/register-as-a-contractor/",
+      "trade": "general-contractor",
+      "tradeBondAmountUsd": 30000,
+      "tradeApplicationFeeUsd": null,
+      "tradeRenewalFeeUsd": null,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "WA L&I General Contractor Registration: $150.20 (2-yr); $30,000 continuous surety bond required",
+      "calculatorUrl": "https://contractorbondindex.com/washington-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "Washington",
+      "stateCode": "WA",
+      "licensingBoard": "Washington Dept. of Labor & Industries (L&I)",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Washington Dept. of Labor & Industries (L&I)",
+          "url": "https://lni.wa.gov/licensing-permits/contractors/register-as-a-contractor/"
+        },
+        {
+          "name": "",
+          "url": "https://lni.wa.gov/licensing-permits/contractors/register-as-a-contractor/"
+        }
+      ],
+      "sourceUrls": "https://lni.wa.gov/licensing-permits/contractors/register-as-a-contractor/ | https://lni.wa.gov/licensing-permits/contractors/register-as-a-contractor/",
+      "trade": "electrician",
+      "tradeBondAmountUsd": 15000,
+      "tradeApplicationFeeUsd": null,
+      "tradeRenewalFeeUsd": null,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "WA L&I Electrical Contractor license (separate from general construction registration) + $4,000 electrical bond / L&I rules",
+      "calculatorUrl": "https://contractorbondindex.com/washington-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "Washington",
+      "stateCode": "WA",
+      "licensingBoard": "Washington Dept. of Labor & Industries (L&I)",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Washington Dept. of Labor & Industries (L&I)",
+          "url": "https://lni.wa.gov/licensing-permits/contractors/register-as-a-contractor/"
+        },
+        {
+          "name": "",
+          "url": "https://lni.wa.gov/licensing-permits/contractors/register-as-a-contractor/"
+        }
+      ],
+      "sourceUrls": "https://lni.wa.gov/licensing-permits/contractors/register-as-a-contractor/ | https://lni.wa.gov/licensing-permits/contractors/register-as-a-contractor/",
+      "trade": "plumber",
+      "tradeBondAmountUsd": 15000,
+      "tradeApplicationFeeUsd": null,
+      "tradeRenewalFeeUsd": null,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "WA L&I Plumbing Contractor license + $15,000 specialty bond / $250k CSL GL",
+      "calculatorUrl": "https://contractorbondindex.com/washington-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "Washington",
+      "stateCode": "WA",
+      "licensingBoard": "Washington Dept. of Labor & Industries (L&I)",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Washington Dept. of Labor & Industries (L&I)",
+          "url": "https://lni.wa.gov/licensing-permits/contractors/register-as-a-contractor/"
+        },
+        {
+          "name": "",
+          "url": "https://lni.wa.gov/licensing-permits/contractors/register-as-a-contractor/"
+        }
+      ],
+      "sourceUrls": "https://lni.wa.gov/licensing-permits/contractors/register-as-a-contractor/ | https://lni.wa.gov/licensing-permits/contractors/register-as-a-contractor/",
+      "trade": "hvac",
+      "tradeBondAmountUsd": 15000,
+      "tradeApplicationFeeUsd": null,
+      "tradeRenewalFeeUsd": null,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "WA L&I Specialty Contractor Registration: $150.20 (2-yr); $15,000 continuous surety bond + $250k CSL GL",
+      "calculatorUrl": "https://contractorbondindex.com/washington-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "Washington",
+      "stateCode": "WA",
+      "licensingBoard": "Washington Dept. of Labor & Industries (L&I)",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Washington Dept. of Labor & Industries (L&I)",
+          "url": "https://lni.wa.gov/licensing-permits/contractors/register-as-a-contractor/"
+        },
+        {
+          "name": "",
+          "url": "https://lni.wa.gov/licensing-permits/contractors/register-as-a-contractor/"
+        }
+      ],
+      "sourceUrls": "https://lni.wa.gov/licensing-permits/contractors/register-as-a-contractor/ | https://lni.wa.gov/licensing-permits/contractors/register-as-a-contractor/",
+      "trade": "roofer",
+      "tradeBondAmountUsd": 15000,
+      "tradeApplicationFeeUsd": null,
+      "tradeRenewalFeeUsd": null,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "WA L&I Specialty Contractor Registration: $150.20 (2-yr); $15,000 continuous surety bond + $250k CSL GL",
+      "calculatorUrl": "https://contractorbondindex.com/washington-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "trade-market-range",
+      "trade": "electrician",
+      "tradeName": "Electrician",
+      "riskTier": "Moderate",
+      "glMonthlyLowUsd": 55,
+      "glMonthlyHighUsd": 145,
+      "wcRatePer100LowUsd": 2.2,
+      "wcRatePer100HighUsd": 5.5,
+      "typicalLimits": "$1,000,000 per occurrence / $2,000,000 aggregate",
+      "tradeNote": "Illustrative market premium ranges used by the calculator, not statutory figures.",
+      "calculatorUrl": "https://contractorbondindex.com/electrician-insurance-cost-calculator/",
+      "sources": [],
+      "sourceUrls": ""
+    },
+    {
+      "recordType": "trade-market-range",
+      "trade": "plumber",
+      "tradeName": "Plumber",
+      "riskTier": "Moderate-High",
+      "glMonthlyLowUsd": 65,
+      "glMonthlyHighUsd": 175,
+      "wcRatePer100LowUsd": 2.8,
+      "wcRatePer100HighUsd": 6.5,
+      "typicalLimits": "$1,000,000 per occurrence / $2,000,000 aggregate",
+      "tradeNote": "Illustrative market premium ranges used by the calculator, not statutory figures.",
+      "calculatorUrl": "https://contractorbondindex.com/plumber-insurance-cost-calculator/",
+      "sources": [],
+      "sourceUrls": ""
+    },
+    {
+      "recordType": "trade-market-range",
+      "trade": "hvac",
+      "tradeName": "HVAC",
+      "riskTier": "Moderate-High",
+      "glMonthlyLowUsd": 70,
+      "glMonthlyHighUsd": 185,
+      "wcRatePer100LowUsd": 3,
+      "wcRatePer100HighUsd": 7.2,
+      "typicalLimits": "$1,000,000 per occurrence / $2,000,000 aggregate",
+      "tradeNote": "Illustrative market premium ranges used by the calculator, not statutory figures.",
+      "calculatorUrl": "https://contractorbondindex.com/hvac-insurance-cost-calculator/",
+      "sources": [],
+      "sourceUrls": ""
+    },
+    {
+      "recordType": "trade-market-range",
+      "trade": "roofer",
+      "tradeName": "Roofer",
+      "riskTier": "High",
+      "glMonthlyLowUsd": 140,
+      "glMonthlyHighUsd": 350,
+      "wcRatePer100LowUsd": 11,
+      "wcRatePer100HighUsd": 26,
+      "typicalLimits": "$1,000,000 per occurrence / $2,000,000 aggregate",
+      "tradeNote": "Illustrative market premium ranges used by the calculator, not statutory figures.",
+      "calculatorUrl": "https://contractorbondindex.com/roofer-insurance-cost-calculator/",
+      "sources": [],
+      "sourceUrls": ""
+    },
+    {
+      "recordType": "trade-market-range",
+      "trade": "general-contractor",
+      "tradeName": "General Contractor",
+      "riskTier": "Moderate-High",
+      "glMonthlyLowUsd": 85,
+      "glMonthlyHighUsd": 240,
+      "wcRatePer100LowUsd": 4.5,
+      "wcRatePer100HighUsd": 11.5,
+      "typicalLimits": "$1,000,000 per occurrence / $2,000,000 aggregate (+ Umbrella for commercial)",
+      "tradeNote": "Illustrative market premium ranges used by the calculator, not statutory figures.",
+      "calculatorUrl": "https://contractorbondindex.com/general-contractor-insurance-cost-calculator/",
+      "sources": [],
+      "sourceUrls": ""
+    },
+    {
+      "recordType": "state",
+      "state": "Michigan",
+      "stateCode": "MI",
+      "licensingBoard": "Michigan LARA Bureau of Construction Codes — Residential Builders",
+      "statewideGcLicense": true,
+      "licenseCycleYears": 3,
+      "applicationFeeUsd": 195,
+      "initialLicenseFeeSoleUsd": 0,
+      "initialLicenseFeeEntityUsd": 0,
+      "renewalFeeSoleUsd": 195,
+      "renewalFeeEntityUsd": 195,
+      "bondRequired": false,
+      "bondGeneralAmountUsd": 0,
+      "bondSpecialtyAmountUsd": 0,
+      "llcExtraBondUsd": 0,
+      "bondRuleSummary": "No statewide surety bond is listed for Michigan residential builder licensing; local municipalities may impose their own requirements.",
+      "glRequiredByBoard": "No statewide general liability minimum is listed by LARA for residential builder licensing; owners and municipalities commonly require coverage by contract.",
+      "glMinAmountUsd": 0,
+      "wcRule": "Michigan employers with employees are generally subject to the Michigan Workers' Disability Compensation Act.",
+      "feeNotes": "LARA Residential Builders FAQ lists $195 for residential builder company license applications. Licenses renew every three (3) years by 5/31. Michigan licenses residential builders; it does not license commercial builders statewide.",
+      "lastVerifiedDate": "2026-12-21",
+      "sources": [
+        {
+          "name": "Michigan LARA Bureau of Construction Codes — Residential Builders",
+          "url": "https://www.michigan.gov/lara/bureau-list/bcc/forms/licensing/builders/license-fees"
+        },
+        {
+          "name": "",
+          "url": "https://www.michigan.gov/lara/bureau-list/bcc/sections/licensing-section/license-registration-renewals"
+        }
+      ],
+      "sourceUrls": "https://www.michigan.gov/lara/bureau-list/bcc/forms/licensing/builders/license-fees | https://www.michigan.gov/lara/bureau-list/bcc/sections/licensing-section/license-registration-renewals",
+      "calculatorUrl": "https://contractorbondindex.com/michigan-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "Michigan",
+      "stateCode": "MI",
+      "licensingBoard": "Michigan LARA Bureau of Construction Codes — Residential Builders",
+      "lastVerifiedDate": "2026-12-21",
+      "sources": [
+        {
+          "name": "Michigan LARA Bureau of Construction Codes — Residential Builders",
+          "url": "https://www.michigan.gov/lara/bureau-list/bcc/forms/licensing/builders/license-fees"
+        },
+        {
+          "name": "",
+          "url": "https://www.michigan.gov/lara/bureau-list/bcc/sections/licensing-section/license-registration-renewals"
+        }
+      ],
+      "sourceUrls": "https://www.michigan.gov/lara/bureau-list/bcc/forms/licensing/builders/license-fees | https://www.michigan.gov/lara/bureau-list/bcc/sections/licensing-section/license-registration-renewals",
+      "trade": "general-contractor",
+      "tradeBondAmountUsd": 0,
+      "tradeApplicationFeeUsd": 195,
+      "tradeRenewalFeeUsd": 195,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "Michigan Residential Builder company license: $195 application; 3-year renewal cycle; no statewide bond listed",
+      "calculatorUrl": "https://contractorbondindex.com/michigan-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "Michigan",
+      "stateCode": "MI",
+      "licensingBoard": "Michigan LARA Bureau of Construction Codes — Residential Builders",
+      "lastVerifiedDate": "2026-12-21",
+      "sources": [
+        {
+          "name": "Michigan LARA Bureau of Construction Codes — Residential Builders",
+          "url": "https://www.michigan.gov/lara/bureau-list/bcc/forms/licensing/builders/license-fees"
+        },
+        {
+          "name": "",
+          "url": "https://www.michigan.gov/lara/bureau-list/bcc/sections/licensing-section/license-registration-renewals"
+        }
+      ],
+      "sourceUrls": "https://www.michigan.gov/lara/bureau-list/bcc/forms/licensing/builders/license-fees | https://www.michigan.gov/lara/bureau-list/bcc/sections/licensing-section/license-registration-renewals",
+      "trade": "electrician",
+      "tradeBondAmountUsd": 0,
+      "tradeApplicationFeeUsd": 195,
+      "tradeRenewalFeeUsd": 195,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "Michigan electrical contractors are licensed by LARA skilled trades (separate from residential builder licensing); no statewide bond modeled",
+      "calculatorUrl": "https://contractorbondindex.com/michigan-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "Michigan",
+      "stateCode": "MI",
+      "licensingBoard": "Michigan LARA Bureau of Construction Codes — Residential Builders",
+      "lastVerifiedDate": "2026-12-21",
+      "sources": [
+        {
+          "name": "Michigan LARA Bureau of Construction Codes — Residential Builders",
+          "url": "https://www.michigan.gov/lara/bureau-list/bcc/forms/licensing/builders/license-fees"
+        },
+        {
+          "name": "",
+          "url": "https://www.michigan.gov/lara/bureau-list/bcc/sections/licensing-section/license-registration-renewals"
+        }
+      ],
+      "sourceUrls": "https://www.michigan.gov/lara/bureau-list/bcc/forms/licensing/builders/license-fees | https://www.michigan.gov/lara/bureau-list/bcc/sections/licensing-section/license-registration-renewals",
+      "trade": "plumber",
+      "tradeBondAmountUsd": 0,
+      "tradeApplicationFeeUsd": 195,
+      "tradeRenewalFeeUsd": 195,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "Michigan plumbing contractors are licensed by LARA skilled trades (separate from residential builder licensing); no statewide bond modeled",
+      "calculatorUrl": "https://contractorbondindex.com/michigan-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "Michigan",
+      "stateCode": "MI",
+      "licensingBoard": "Michigan LARA Bureau of Construction Codes — Residential Builders",
+      "lastVerifiedDate": "2026-12-21",
+      "sources": [
+        {
+          "name": "Michigan LARA Bureau of Construction Codes — Residential Builders",
+          "url": "https://www.michigan.gov/lara/bureau-list/bcc/forms/licensing/builders/license-fees"
+        },
+        {
+          "name": "",
+          "url": "https://www.michigan.gov/lara/bureau-list/bcc/sections/licensing-section/license-registration-renewals"
+        }
+      ],
+      "sourceUrls": "https://www.michigan.gov/lara/bureau-list/bcc/forms/licensing/builders/license-fees | https://www.michigan.gov/lara/bureau-list/bcc/sections/licensing-section/license-registration-renewals",
+      "trade": "hvac",
+      "tradeBondAmountUsd": 0,
+      "tradeApplicationFeeUsd": 195,
+      "tradeRenewalFeeUsd": 195,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "Michigan mechanical contractors are licensed by LARA skilled trades; no statewide bond modeled",
+      "calculatorUrl": "https://contractorbondindex.com/michigan-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "Michigan",
+      "stateCode": "MI",
+      "licensingBoard": "Michigan LARA Bureau of Construction Codes — Residential Builders",
+      "lastVerifiedDate": "2026-12-21",
+      "sources": [
+        {
+          "name": "Michigan LARA Bureau of Construction Codes — Residential Builders",
+          "url": "https://www.michigan.gov/lara/bureau-list/bcc/forms/licensing/builders/license-fees"
+        },
+        {
+          "name": "",
+          "url": "https://www.michigan.gov/lara/bureau-list/bcc/sections/licensing-section/license-registration-renewals"
+        }
+      ],
+      "sourceUrls": "https://www.michigan.gov/lara/bureau-list/bcc/forms/licensing/builders/license-fees | https://www.michigan.gov/lara/bureau-list/bcc/sections/licensing-section/license-registration-renewals",
+      "trade": "roofer",
+      "tradeBondAmountUsd": 0,
+      "tradeApplicationFeeUsd": 195,
+      "tradeRenewalFeeUsd": 195,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "Residential roofing falls under Michigan residential builder / maintenance & alteration licensing; $195 company application",
+      "calculatorUrl": "https://contractorbondindex.com/michigan-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state",
+      "state": "Nevada",
+      "stateCode": "NV",
+      "licensingBoard": "Nevada State Contractors Board (NSCB)",
+      "statewideGcLicense": true,
+      "licenseCycleYears": 2,
+      "applicationFeeUsd": 300,
+      "initialLicenseFeeSoleUsd": 600,
+      "initialLicenseFeeEntityUsd": 600,
+      "renewalFeeSoleUsd": 600,
+      "renewalFeeEntityUsd": 600,
+      "bondRequired": true,
+      "bondGeneralAmountUsd": 1000,
+      "bondSpecialtyAmountUsd": 1000,
+      "llcExtraBondUsd": 0,
+      "bondRuleSummary": "The NSCB sets the contractor license bond at approval, from $1,000 to $500,000, based on license type, monetary limit, financial responsibility, experience and character. The calculator uses the $1,000 statutory floor, so actual bond premiums are often higher.",
+      "glRequiredByBoard": "The NSCB application brochure focuses on bond, exams, experience and financial statements; general liability insurance is commonly required by project owners and contracts even where not a board license condition.",
+      "glMinAmountUsd": 0,
+      "wcRule": "Nevada employers with employees must carry workers' compensation insurance through a private carrier.",
+      "feeNotes": "NSCB license application brochure: one-time non-refundable application fee of $300, plus a $600 biennial license fee upon approval. Exam fees are paid separately to PSI.",
+      "lastVerifiedDate": "2026-12-21",
+      "sources": [
+        {
+          "name": "Nevada State Contractors Board (NSCB)",
+          "url": "https://www.nvcontractorsboard.com/licensing/license-requirements/"
+        },
+        {
+          "name": "",
+          "url": "https://www.nvcontractorsboard.com/licensing/bonds/"
+        }
+      ],
+      "sourceUrls": "https://www.nvcontractorsboard.com/licensing/license-requirements/ | https://www.nvcontractorsboard.com/licensing/bonds/",
+      "calculatorUrl": "https://contractorbondindex.com/nevada-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "Nevada",
+      "stateCode": "NV",
+      "licensingBoard": "Nevada State Contractors Board (NSCB)",
+      "lastVerifiedDate": "2026-12-21",
+      "sources": [
+        {
+          "name": "Nevada State Contractors Board (NSCB)",
+          "url": "https://www.nvcontractorsboard.com/licensing/license-requirements/"
+        },
+        {
+          "name": "",
+          "url": "https://www.nvcontractorsboard.com/licensing/bonds/"
+        }
+      ],
+      "sourceUrls": "https://www.nvcontractorsboard.com/licensing/license-requirements/ | https://www.nvcontractorsboard.com/licensing/bonds/",
+      "trade": "general-contractor",
+      "tradeBondAmountUsd": 1000,
+      "tradeApplicationFeeUsd": 300,
+      "tradeRenewalFeeUsd": 600,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "NSCB contractor license: $300 application + $600 biennial license fee; bond set by the Board ($1,000-$500,000)",
+      "calculatorUrl": "https://contractorbondindex.com/nevada-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "Nevada",
+      "stateCode": "NV",
+      "licensingBoard": "Nevada State Contractors Board (NSCB)",
+      "lastVerifiedDate": "2026-12-21",
+      "sources": [
+        {
+          "name": "Nevada State Contractors Board (NSCB)",
+          "url": "https://www.nvcontractorsboard.com/licensing/license-requirements/"
+        },
+        {
+          "name": "",
+          "url": "https://www.nvcontractorsboard.com/licensing/bonds/"
+        }
+      ],
+      "sourceUrls": "https://www.nvcontractorsboard.com/licensing/license-requirements/ | https://www.nvcontractorsboard.com/licensing/bonds/",
+      "trade": "electrician",
+      "tradeBondAmountUsd": 1000,
+      "tradeApplicationFeeUsd": 300,
+      "tradeRenewalFeeUsd": 600,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "NSCB electrical classification (C-2): $300 application + $600 biennial license fee; bond set by the Board ($1,000-$500,000)",
+      "calculatorUrl": "https://contractorbondindex.com/nevada-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "Nevada",
+      "stateCode": "NV",
+      "licensingBoard": "Nevada State Contractors Board (NSCB)",
+      "lastVerifiedDate": "2026-12-21",
+      "sources": [
+        {
+          "name": "Nevada State Contractors Board (NSCB)",
+          "url": "https://www.nvcontractorsboard.com/licensing/license-requirements/"
+        },
+        {
+          "name": "",
+          "url": "https://www.nvcontractorsboard.com/licensing/bonds/"
+        }
+      ],
+      "sourceUrls": "https://www.nvcontractorsboard.com/licensing/license-requirements/ | https://www.nvcontractorsboard.com/licensing/bonds/",
+      "trade": "plumber",
+      "tradeBondAmountUsd": 1000,
+      "tradeApplicationFeeUsd": 300,
+      "tradeRenewalFeeUsd": 600,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "NSCB plumbing classification (C-1): $300 application + $600 biennial license fee; bond set by the Board ($1,000-$500,000)",
+      "calculatorUrl": "https://contractorbondindex.com/nevada-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "Nevada",
+      "stateCode": "NV",
+      "licensingBoard": "Nevada State Contractors Board (NSCB)",
+      "lastVerifiedDate": "2026-12-21",
+      "sources": [
+        {
+          "name": "Nevada State Contractors Board (NSCB)",
+          "url": "https://www.nvcontractorsboard.com/licensing/license-requirements/"
+        },
+        {
+          "name": "",
+          "url": "https://www.nvcontractorsboard.com/licensing/bonds/"
+        }
+      ],
+      "sourceUrls": "https://www.nvcontractorsboard.com/licensing/license-requirements/ | https://www.nvcontractorsboard.com/licensing/bonds/",
+      "trade": "hvac",
+      "tradeBondAmountUsd": 1000,
+      "tradeApplicationFeeUsd": 300,
+      "tradeRenewalFeeUsd": 600,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "NSCB classification license: $300 application + $600 biennial license fee; bond set by the Board ($1,000-$500,000)",
+      "calculatorUrl": "https://contractorbondindex.com/nevada-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "Nevada",
+      "stateCode": "NV",
+      "licensingBoard": "Nevada State Contractors Board (NSCB)",
+      "lastVerifiedDate": "2026-12-21",
+      "sources": [
+        {
+          "name": "Nevada State Contractors Board (NSCB)",
+          "url": "https://www.nvcontractorsboard.com/licensing/license-requirements/"
+        },
+        {
+          "name": "",
+          "url": "https://www.nvcontractorsboard.com/licensing/bonds/"
+        }
+      ],
+      "sourceUrls": "https://www.nvcontractorsboard.com/licensing/license-requirements/ | https://www.nvcontractorsboard.com/licensing/bonds/",
+      "trade": "roofer",
+      "tradeBondAmountUsd": 1000,
+      "tradeApplicationFeeUsd": 300,
+      "tradeRenewalFeeUsd": 600,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "NSCB classification license: $300 application + $600 biennial license fee; bond set by the Board ($1,000-$500,000)",
+      "calculatorUrl": "https://contractorbondindex.com/nevada-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state",
+      "state": "Oregon",
+      "stateCode": "OR",
+      "licensingBoard": "Oregon Construction Contractors Board (CCB)",
+      "statewideGcLicense": true,
+      "licenseCycleYears": 2,
+      "applicationFeeUsd": 400,
+      "initialLicenseFeeSoleUsd": 0,
+      "initialLicenseFeeEntityUsd": 0,
+      "renewalFeeSoleUsd": 400,
+      "renewalFeeEntityUsd": 400,
+      "bondRequired": true,
+      "bondGeneralAmountUsd": 25000,
+      "bondSpecialtyAmountUsd": 20000,
+      "llcExtraBondUsd": 0,
+      "bondRuleSummary": "CCB surety bonds: Residential General Contractor $25,000; Residential Specialty Contractor $20,000; Commercial General Contractor Level 1 $80,000 and Level 2 $25,000; Commercial Specialty Level 1 $55,000 and Level 2 $25,000.",
+      "glRequiredByBoard": "Required general liability per occurrence: Residential General Contractor $500,000; Residential Specialty $300,000; with the CCB named as certificate holder.",
+      "glMinAmountUsd": 500000,
+      "wcRule": "Oregon non-exempt contractors with employees must carry workers' compensation insurance; exempt contractors without employees generally do not.",
+      "feeNotes": "CCB initial application and two-year renewal fee is $400 (beginning 7/1/2025). The CCB license exam, paid to the exam provider, is $60.",
+      "lastVerifiedDate": "2026-12-21",
+      "sources": [
+        {
+          "name": "Oregon Construction Contractors Board (CCB)",
+          "url": "https://www.oregon.gov/ccb/Pages/CCB%20License.aspx"
+        },
+        {
+          "name": "",
+          "url": "https://www.oregon.gov/ccb/Pages/CCB%20License.aspx"
+        }
+      ],
+      "sourceUrls": "https://www.oregon.gov/ccb/Pages/CCB%20License.aspx | https://www.oregon.gov/ccb/Pages/CCB%20License.aspx",
+      "calculatorUrl": "https://contractorbondindex.com/oregon-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "Oregon",
+      "stateCode": "OR",
+      "licensingBoard": "Oregon Construction Contractors Board (CCB)",
+      "lastVerifiedDate": "2026-12-21",
+      "sources": [
+        {
+          "name": "Oregon Construction Contractors Board (CCB)",
+          "url": "https://www.oregon.gov/ccb/Pages/CCB%20License.aspx"
+        },
+        {
+          "name": "",
+          "url": "https://www.oregon.gov/ccb/Pages/CCB%20License.aspx"
+        }
+      ],
+      "sourceUrls": "https://www.oregon.gov/ccb/Pages/CCB%20License.aspx | https://www.oregon.gov/ccb/Pages/CCB%20License.aspx",
+      "trade": "general-contractor",
+      "tradeBondAmountUsd": 25000,
+      "tradeApplicationFeeUsd": 400,
+      "tradeRenewalFeeUsd": 400,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "Oregon CCB Residential General Contractor: $400 two-year license; $25,000 bond; $500,000 GL per occurrence",
+      "calculatorUrl": "https://contractorbondindex.com/oregon-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "Oregon",
+      "stateCode": "OR",
+      "licensingBoard": "Oregon Construction Contractors Board (CCB)",
+      "lastVerifiedDate": "2026-12-21",
+      "sources": [
+        {
+          "name": "Oregon Construction Contractors Board (CCB)",
+          "url": "https://www.oregon.gov/ccb/Pages/CCB%20License.aspx"
+        },
+        {
+          "name": "",
+          "url": "https://www.oregon.gov/ccb/Pages/CCB%20License.aspx"
+        }
+      ],
+      "sourceUrls": "https://www.oregon.gov/ccb/Pages/CCB%20License.aspx | https://www.oregon.gov/ccb/Pages/CCB%20License.aspx",
+      "trade": "electrician",
+      "tradeBondAmountUsd": 20000,
+      "tradeApplicationFeeUsd": 400,
+      "tradeRenewalFeeUsd": 400,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "Oregon CCB residential specialty endorsement: $400 two-year license; $20,000 bond (electrical work also requires Oregon BCD electrical licensing)",
+      "calculatorUrl": "https://contractorbondindex.com/oregon-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "Oregon",
+      "stateCode": "OR",
+      "licensingBoard": "Oregon Construction Contractors Board (CCB)",
+      "lastVerifiedDate": "2026-12-21",
+      "sources": [
+        {
+          "name": "Oregon Construction Contractors Board (CCB)",
+          "url": "https://www.oregon.gov/ccb/Pages/CCB%20License.aspx"
+        },
+        {
+          "name": "",
+          "url": "https://www.oregon.gov/ccb/Pages/CCB%20License.aspx"
+        }
+      ],
+      "sourceUrls": "https://www.oregon.gov/ccb/Pages/CCB%20License.aspx | https://www.oregon.gov/ccb/Pages/CCB%20License.aspx",
+      "trade": "plumber",
+      "tradeBondAmountUsd": 20000,
+      "tradeApplicationFeeUsd": 400,
+      "tradeRenewalFeeUsd": 400,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "Oregon CCB residential specialty endorsement: $400 two-year license; $20,000 bond (plumbing work also requires Oregon plumbing licensing)",
+      "calculatorUrl": "https://contractorbondindex.com/oregon-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "Oregon",
+      "stateCode": "OR",
+      "licensingBoard": "Oregon Construction Contractors Board (CCB)",
+      "lastVerifiedDate": "2026-12-21",
+      "sources": [
+        {
+          "name": "Oregon Construction Contractors Board (CCB)",
+          "url": "https://www.oregon.gov/ccb/Pages/CCB%20License.aspx"
+        },
+        {
+          "name": "",
+          "url": "https://www.oregon.gov/ccb/Pages/CCB%20License.aspx"
+        }
+      ],
+      "sourceUrls": "https://www.oregon.gov/ccb/Pages/CCB%20License.aspx | https://www.oregon.gov/ccb/Pages/CCB%20License.aspx",
+      "trade": "hvac",
+      "tradeBondAmountUsd": 20000,
+      "tradeApplicationFeeUsd": 400,
+      "tradeRenewalFeeUsd": 400,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "Oregon CCB Residential Specialty Contractor: $400 two-year license; $20,000 bond; $300,000 GL per occurrence",
+      "calculatorUrl": "https://contractorbondindex.com/oregon-contractor-license-bond-calculator/"
+    },
+    {
+      "recordType": "state-trade",
+      "state": "Oregon",
+      "stateCode": "OR",
+      "licensingBoard": "Oregon Construction Contractors Board (CCB)",
+      "lastVerifiedDate": "2026-12-21",
+      "sources": [
+        {
+          "name": "Oregon Construction Contractors Board (CCB)",
+          "url": "https://www.oregon.gov/ccb/Pages/CCB%20License.aspx"
+        },
+        {
+          "name": "",
+          "url": "https://www.oregon.gov/ccb/Pages/CCB%20License.aspx"
+        }
+      ],
+      "sourceUrls": "https://www.oregon.gov/ccb/Pages/CCB%20License.aspx | https://www.oregon.gov/ccb/Pages/CCB%20License.aspx",
+      "trade": "roofer",
+      "tradeBondAmountUsd": 20000,
+      "tradeApplicationFeeUsd": 400,
+      "tradeRenewalFeeUsd": 400,
+      "tradeInitialFeeUsd": null,
+      "tradeNote": "Oregon CCB Residential Specialty Contractor: $400 two-year license; $20,000 bond; $300,000 GL per occurrence",
+      "calculatorUrl": "https://contractorbondindex.com/oregon-contractor-license-bond-calculator/"
+    }
+  ]
+}

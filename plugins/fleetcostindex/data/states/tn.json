@@ -1,0 +1,32 @@
+{
+  "slug": "tennessee",
+  "code": "TN",
+  "name": "Tennessee",
+  "quarter": "4Q 2026",
+  "iftaMatrixUpdated": "2026-12-17",
+  "lastVerifiedDate": "2026-12-20",
+  "dieselRate": 0.27,
+  "gasolineRate": 0.26,
+  "surchargeRate": 0,
+  "splitRateNote": null,
+  "iftaSourceUrl": "https://www.iftach.org/taxmatrix4/Taxmatrix.php?QY=4Q2026",
+  "stateAgencyName": "Tennessee Department of Revenue",
+  "stateAgencyUrl": "https://www.tn.gov/revenue/motor-carrier/international-fuel-tax-agreement.html",
+  "irpNote": "Tennessee Department of Revenue administers both IFTA and IRP through TNTAP (Tennessee Taxpayer Access Point).",
+  "fuelPermitNote": "Qualified interstate trucks without IFTA credentials must obtain a Tennessee 7-day temporary fuel permit before entering.",
+  "corridorHighlights": "With Memphis, Nashville, and Chattanooga anchoring I-40, I-24, I-65, and I-75, Tennessee's $0.2700/gal Special Diesel rate is the second-lowest in our 10-state freight index—making it a popular fueling corridor, though low pump tax creates smaller IFTA credits when running north into IL ($0.7380) or IN ($0.6300).",
+  "faqs": [
+    {
+      "q": "What is the Tennessee IFTA diesel tax rate for 4Q 2026?",
+      "a": "Per the official IFTA, Inc. 4Q 2026 Tax Matrix, Tennessee Special Diesel and Biodiesel are taxed at $0.2700 per U.S. gallon (Gasoline is $0.2600/gal)."
+    },
+    {
+      "q": "How do Tennessee carriers file quarterly IFTA returns?",
+      "a": "Tennessee-based carriers file quarterly IFTA returns electronically through TNTAP on the Tennessee Department of Revenue website."
+    },
+    {
+      "q": "Is buying diesel in Tennessee always cheaper after IFTA?",
+      "a": "Only if the pre-tax price (pump price minus $0.2700/gal) is lower than the pre-tax price in neighboring states like Georgia (pump minus $0.3730) or Indiana (pump minus $0.6300)."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "pennsylvania",
+  "name": "Pennsylvania",
+  "code": "PA",
+  "region": "Mid-Atlantic",
+  "lastVerifiedDate": "2026-12-20",
+  "domesticFormationFee": 125,
+  "domesticNotes": "Certificate of Organization (DSCB:15-8821) statutory filing fee is $125 via PA Business Filing Services.",
+  "foreignQualificationFee": 250,
+  "foreignNotes": "Foreign Registration Statement (DSCB:15-412) statutory filing fee is $250.",
+  "initialReportFee": 0,
+  "reportFrequency": "annual",
+  "reportFee": 7,
+  "annualFranchiseOrMinTax": 0,
+  "franchiseTaxNotes": "Pennsylvania replaced its old $70 decennial report with a new mandatory $7/year Annual Report (Act 122, effective 2025 and ongoing in 2026; verified on pa.gov). No corporate franchise tax for pass-through LLCs.",
+  "reportDueSchedule": "Annual Report ($7) due between January 1 and September 30 every year for domestic and foreign LLCs.",
+  "latePenalty": "No dollar late fee during the transition period, but administrative dissolution/cancellation enforcement for non-filing begins in 2027 (verified on pa.gov).",
+  "processingNotes": "Filed online via PA Department of State Business Filing Services (file.dos.pa.gov); online approvals typically complete in 1–3 business days.",
+  "publicationRequirement": false,
+  "publicationNotes": "No newspaper publication requirement for LLCs.",
+  "sources": [
+    {
+      "label": "Pennsylvania Department of State — Annual Reports ($7 Fee & Sept 30 LLC Deadline)",
+      "url": "https://www.pa.gov/agencies/dos/programs/business/types-of-filings-and-registrations/annual-reports.html"
+    },
+    {
+      "label": "Pennsylvania Department of State — Business Fees & Payments",
+      "url": "https://www.pa.gov/agencies/dos/resources/business-resources/fees-and-payments.html"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Pennsylvania require an LLC Annual Report in 2026?",
+      "a": "Yes. Under Act 122 (effective starting 2025), all domestic and foreign Pennsylvania LLCs must file an Annual Report for $7 between January 1 and September 30 every year."
+    },
+    {
+      "q": "What happens if a Pennsylvania LLC misses the $7 Annual Report?",
+      "a": "The PA Department of State begins administrative dissolution and foreign registration cancellation enforcement in 2027 for entities that fail to file their annual reports."
+    },
+    {
+      "q": "How much does it cost to foreign-qualify an LLC in Pennsylvania?",
+      "a": "The statutory Foreign Registration Statement fee in Pennsylvania is $250 (double the $125 domestic fee), plus the $7/year Annual Report."
+    }
+  ]
+}

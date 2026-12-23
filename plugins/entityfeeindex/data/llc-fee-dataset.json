@@ -1,0 +1,570 @@
+{
+  "dataset": "EntityFeeIndex State LLC Fee Dataset",
+  "publisher": "Cane Capital LLC",
+  "site": "https://entityfeeindex.com/",
+  "description": "Statutory LLC formation, foreign qualification, periodic report and minimum franchise/entity tax fees for 18 US states, with computed first-year and 5-year domestic statutory cost, official source URLs and last-verified dates.",
+  "dateModified": "2026-12-21",
+  "methodology": "Fees are statutory Secretary of State / revenue agency fees as recorded in the EntityFeeIndex calculator data files. statutoryYear1DomesticUsd = domestic formation fee + initial report fee + annual franchise/minimum tax. statutory5YearDomesticUsd adds periodic report fees over years 2-5 (annual or biennial per state) and franchise/minimum tax for 5 years, using the same formula as the site calculator. Registered agent service fees, expedite fees and card convenience fees are excluded. Where a franchise/minimum tax depends on revenue, the value reflects the rule described in franchiseTaxNotes in the JSON.",
+  "recordCount": 18,
+  "license": "Free to cite, quote and reuse with attribution to the site name and a link to its /data/ page. Figures are informational estimates compiled from the cited primary sources; underlying government publications remain subject to their publishers' terms. See the site Terms of Use.",
+  "records": [
+    {
+      "state": "Arizona",
+      "stateCode": "AZ",
+      "region": "Southwest",
+      "domesticFormationFeeUsd": 50,
+      "foreignQualificationFeeUsd": 150,
+      "initialReportFeeUsd": 0,
+      "reportFrequency": "none",
+      "periodicReportFeeUsd": 0,
+      "annualFranchiseOrMinTaxUsd": 0,
+      "statutoryYear1DomesticUsd": 50,
+      "statutory5YearDomesticUsd": 50,
+      "reportDueSchedule": "No annual report required for LLCs (only keep Statutory Agent and address current).",
+      "latePenalty": "None for annual reports (not applicable to LLCs).",
+      "publicationRequirement": true,
+      "formationNotes": "Articles of Organization statutory fee is $50 standard ($85 expedited) via Arizona Corporation Commission (eCorp).",
+      "franchiseTaxNotes": "Arizona LLCs have NO annual report and NO minimum franchise tax—making Arizona's 5-year statutory SOS cost just $50 for domestic LLCs in Maricopa or Pima County.",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Arizona Corporation Commission — LLC Fee Schedule & Formation Portal",
+          "url": "https://azcc.gov/corporations"
+        },
+        {
+          "name": "Arizona Revised Statutes § 29-3201 — LLC Formation",
+          "url": "https://www.azleg.gov/ars/29/03201.htm"
+        }
+      ],
+      "sourceUrls": "https://azcc.gov/corporations | https://www.azleg.gov/ars/29/03201.htm",
+      "calculatorUrl": "https://entityfeeindex.com/arizona-llc-cost-calculator/"
+    },
+    {
+      "state": "California",
+      "stateCode": "CA",
+      "region": "West",
+      "domesticFormationFeeUsd": 70,
+      "foreignQualificationFeeUsd": 70,
+      "initialReportFeeUsd": 20,
+      "reportFrequency": "biennial",
+      "periodicReportFeeUsd": 20,
+      "annualFranchiseOrMinTaxUsd": 800,
+      "statutoryYear1DomesticUsd": 890,
+      "statutory5YearDomesticUsd": 4130,
+      "reportDueSchedule": "Initial Statement of Information ($20) due within 90 days of formation, then biennially (every 2 years) during the anniversary filing window. FTB $800 tax due annually.",
+      "latePenalty": "$250 SOS penalty for late Statement of Information; FTB assesses separate tax penalties and interest on unpaid $800 annual tax.",
+      "publicationRequirement": false,
+      "formationNotes": "Form LLC-1 Articles of Organization statutory filing fee is $70 online via bizfile Online.",
+      "franchiseTaxNotes": "Every LLC organized or doing business in California must pay the Franchise Tax Board (FTB) $800 Annual LLC Tax every year (due 15th day of the 4th month via FTB 3522; the temporary Year-1 exemption expired Jan 1, 2024). LLCs with California gross receipts ≥ $250,000 owe an additional graduated LLC fee ($900 to $11,790).",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "California Franchise Tax Board — LLC $800 Annual Tax & Gross Receipts Fee",
+          "url": "https://www.ftb.ca.gov/file/business/types/limited-liability-company/index.html"
+        },
+        {
+          "name": "California Secretary of State — Domestic & Foreign LLC Forms",
+          "url": "https://www.sos.ca.gov/business-programs/business-entities/forms/limited-liability-companies-foreign-out-state-or-out-country"
+        }
+      ],
+      "sourceUrls": "https://www.ftb.ca.gov/file/business/types/limited-liability-company/index.html | https://www.sos.ca.gov/business-programs/business-entities/forms/limited-liability-companies-foreign-out-state-or-out-country",
+      "calculatorUrl": "https://entityfeeindex.com/california-llc-cost-calculator/"
+    },
+    {
+      "state": "Colorado",
+      "stateCode": "CO",
+      "region": "Mountain West",
+      "domesticFormationFeeUsd": 50,
+      "foreignQualificationFeeUsd": 100,
+      "initialReportFeeUsd": 0,
+      "reportFrequency": "annual",
+      "periodicReportFeeUsd": 25,
+      "annualFranchiseOrMinTaxUsd": 0,
+      "statutoryYear1DomesticUsd": 50,
+      "statutory5YearDomesticUsd": 150,
+      "reportDueSchedule": "Periodic Report ($25 online) due annually during the 3-month window beginning on the 1st day of the anniversary month.",
+      "latePenalty": "$50 statutory late filing penalty (verified on sos.state.co.us) if filed after the 3-month reporting window.",
+      "publicationRequirement": false,
+      "formationNotes": "Articles of Organization statutory fee is $50 online (online filing is mandatory in Colorado).",
+      "franchiseTaxNotes": "No franchise tax or minimum entity tax. One of the lowest 5-year statutory LLC total costs in the United States ($150 over 5 years).",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Colorado Secretary of State — Business Organizations Fee Schedule ($50 / $100 / $25)",
+          "url": "https://www.sos.state.co.us/pubs/info_center/fees/business.html"
+        }
+      ],
+      "sourceUrls": "https://www.sos.state.co.us/pubs/info_center/fees/business.html",
+      "calculatorUrl": "https://entityfeeindex.com/colorado-llc-cost-calculator/"
+    },
+    {
+      "state": "Delaware",
+      "stateCode": "DE",
+      "region": "Mid-Atlantic",
+      "domesticFormationFeeUsd": 110,
+      "foreignQualificationFeeUsd": 200,
+      "initialReportFeeUsd": 0,
+      "reportFrequency": "none",
+      "periodicReportFeeUsd": 0,
+      "annualFranchiseOrMinTaxUsd": 400,
+      "statutoryYear1DomesticUsd": 510,
+      "statutory5YearDomesticUsd": 2110,
+      "reportDueSchedule": "Annual LLC Tax ($400) due on or before June 1 each calendar year.",
+      "latePenalty": "$200 flat statutory penalty plus 1.5% monthly interest on unpaid tax and penalty.",
+      "publicationRequirement": false,
+      "formationNotes": "Certificate of Formation statutory filing fee is $110 (includes $90 base + $20 county/copy statutory adjustment enacted under DE HB 154).",
+      "franchiseTaxNotes": "Delaware LLCs do not file an annual report, but must pay a flat $400 Annual LLC Tax to the Division of Corporations (verified on corp.delaware.gov; increased from $300).",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Delaware Division of Corporations — LLC/LP/GP Annual Tax Instructions ($400)",
+          "url": "https://corp.delaware.gov/alt-entitytaxinstructions/"
+        },
+        {
+          "name": "Delaware Division of Corporations — How to Form a New Business Entity",
+          "url": "https://corp.delaware.gov/howtoform/"
+        }
+      ],
+      "sourceUrls": "https://corp.delaware.gov/alt-entitytaxinstructions/ | https://corp.delaware.gov/howtoform/",
+      "calculatorUrl": "https://entityfeeindex.com/delaware-llc-cost-calculator/"
+    },
+    {
+      "state": "Florida",
+      "stateCode": "FL",
+      "region": "Southeast",
+      "domesticFormationFeeUsd": 125,
+      "foreignQualificationFeeUsd": 125,
+      "initialReportFeeUsd": 0,
+      "reportFrequency": "annual",
+      "periodicReportFeeUsd": 138.75,
+      "annualFranchiseOrMinTaxUsd": 0,
+      "statutoryYear1DomesticUsd": 125,
+      "statutory5YearDomesticUsd": 680.0,
+      "reportDueSchedule": "Annual Report ($138.75) due between January 1 and May 1 every year starting the year after formation.",
+      "latePenalty": "Strict $400 mandatory late fee if filed after May 1 (cannot be waived by the Division of Corporations); administrative dissolution occurs in late September.",
+      "publicationRequirement": false,
+      "formationNotes": "$125 total ($100 Articles of Organization + $25 mandatory Registered Agent designation fee) via Sunbiz.",
+      "franchiseTaxNotes": "No state personal income tax; pass-through LLCs pay no Florida corporate income tax (only C-Corp taxed entities pay FL corporate tax).",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Florida Division of Corporations (Sunbiz) — LLC Articles of Organization Fees",
+          "url": "https://efile.sunbiz.org/llc_filing_help.html"
+        },
+        {
+          "name": "Florida Division of Corporations (Sunbiz) — LLC Annual Report ($138.75) & $400 Late Fee",
+          "url": "https://efile.sunbiz.org/llc_ar_help.html"
+        }
+      ],
+      "sourceUrls": "https://efile.sunbiz.org/llc_filing_help.html | https://efile.sunbiz.org/llc_ar_help.html",
+      "calculatorUrl": "https://entityfeeindex.com/florida-llc-cost-calculator/"
+    },
+    {
+      "state": "Georgia",
+      "stateCode": "GA",
+      "region": "Southeast",
+      "domesticFormationFeeUsd": 100,
+      "foreignQualificationFeeUsd": 225,
+      "initialReportFeeUsd": 0,
+      "reportFrequency": "annual",
+      "periodicReportFeeUsd": 50,
+      "annualFranchiseOrMinTaxUsd": 0,
+      "statutoryYear1DomesticUsd": 100,
+      "statutory5YearDomesticUsd": 300,
+      "reportDueSchedule": "Annual Registration ($50 online; $60 by mail) due between January 1 and April 1 each year.",
+      "latePenalty": "$25 late fee after April 1 (verified on georgia.gov/renew-llc); continued failure leads to administrative dissolution.",
+      "publicationRequirement": false,
+      "formationNotes": "Articles of Organization statutory fee is $100 online ($110 by mail/paper with $10 service charge).",
+      "franchiseTaxNotes": "No franchise tax or minimum annual LLC tax for pass-through LLCs; standard Georgia state income tax applies to members.",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Georgia.gov — Renew an LLC (April 1 Deadline & $25 Late Fee)",
+          "url": "https://georgia.gov/renew-llc"
+        },
+        {
+          "name": "Georgia Secretary of State — Corporations Division eCorp Portal",
+          "url": "https://ecorp.sos.ga.gov/"
+        }
+      ],
+      "sourceUrls": "https://georgia.gov/renew-llc | https://ecorp.sos.ga.gov/",
+      "calculatorUrl": "https://entityfeeindex.com/georgia-llc-cost-calculator/"
+    },
+    {
+      "state": "Illinois",
+      "stateCode": "IL",
+      "region": "Midwest",
+      "domesticFormationFeeUsd": 150,
+      "foreignQualificationFeeUsd": 150,
+      "initialReportFeeUsd": 0,
+      "reportFrequency": "annual",
+      "periodicReportFeeUsd": 75,
+      "annualFranchiseOrMinTaxUsd": 0,
+      "statutoryYear1DomesticUsd": 150,
+      "statutory5YearDomesticUsd": 450,
+      "reportDueSchedule": "Annual Report ($75) due prior to the 1st day of the LLC's anniversary month each year.",
+      "latePenalty": "$100 statutory penalty if the annual report is filed more than 60 days past the due date.",
+      "publicationRequirement": false,
+      "formationNotes": "Form LLC-5.5 Articles of Organization statutory filing fee is $150 under 805 ILCS 180/50-10.",
+      "franchiseTaxNotes": "Illinois LLCs do not pay corporate franchise tax, but pass-through LLCs are subject to the 1.5% Illinois Personal Property Replacement Tax on net Illinois business income.",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Illinois Compiled Statutes — 805 ILCS 180/50-10 LLC Statutory Fee Schedule",
+          "url": "https://law.justia.com/codes/illinois/chapter-805/act-805-ilcs-180/article-50/"
+        },
+        {
+          "name": "Illinois Secretary of State — LLC Online Formation & Annual Report Portal",
+          "url": "https://www.ilsos.gov/departments/business_services/annual_reports/llc_instructions.html"
+        }
+      ],
+      "sourceUrls": "https://law.justia.com/codes/illinois/chapter-805/act-805-ilcs-180/article-50/ | https://www.ilsos.gov/departments/business_services/annual_reports/llc_instructions.html",
+      "calculatorUrl": "https://entityfeeindex.com/illinois-llc-cost-calculator/"
+    },
+    {
+      "state": "Michigan",
+      "stateCode": "MI",
+      "region": "Midwest",
+      "domesticFormationFeeUsd": 50,
+      "foreignQualificationFeeUsd": 50,
+      "initialReportFeeUsd": 0,
+      "reportFrequency": "annual",
+      "periodicReportFeeUsd": 25,
+      "annualFranchiseOrMinTaxUsd": 0,
+      "statutoryYear1DomesticUsd": 50,
+      "statutory5YearDomesticUsd": 150,
+      "reportDueSchedule": "Annual Statement ($25) due February 15 each year, starting the year after formation (LLCs formed after September 30 skip the immediately following February 15).",
+      "latePenalty": "$50 penalty if the annual statement is received after the February 15 due date (LARA).",
+      "publicationRequirement": false,
+      "formationNotes": "Articles of Organization fee is $50 under MCL 450.5101(1)(b) of the Michigan Limited Liability Company Act.",
+      "franchiseTaxNotes": "Michigan LLCs file an annual statement; the $25 fee applies through September 30, 2027 (then $15 under MCL 450.5101(1)(g)). No minimum franchise tax applies to LLCs.",
+      "lastVerifiedDate": "2026-12-21",
+      "sources": [
+        {
+          "name": "Michigan Limited Liability Company Act, MCL 450.5101 — Filing Fees (Articles $50; foreign certificate of authority $50; annual statement $25 through Sept 30, 2027)",
+          "url": "https://www.legislature.mi.gov/documents/mcl/pdf/mcl-450-5101.pdf"
+        },
+        {
+          "name": "Michigan LARA — Corporations Division FAQ (annual statement timing, February 15)",
+          "url": "https://www.michigan.gov/lara/bureau-list/cscl/corps/frequently-asked-questions"
+        },
+        {
+          "name": "Michigan LARA — Annual Reports and Annual Statements ($25 LLC; $50 penalty after February 15)",
+          "url": "https://www.michigan.gov/lara/bureau-list/cscl/corps/michigan-business-roadmap/annual-reports-and-annual-statements"
+        }
+      ],
+      "sourceUrls": "https://www.legislature.mi.gov/documents/mcl/pdf/mcl-450-5101.pdf | https://www.michigan.gov/lara/bureau-list/cscl/corps/frequently-asked-questions | https://www.michigan.gov/lara/bureau-list/cscl/corps/michigan-business-roadmap/annual-reports-and-annual-statements",
+      "calculatorUrl": "https://entityfeeindex.com/michigan-llc-cost-calculator/"
+    },
+    {
+      "state": "Nevada",
+      "stateCode": "NV",
+      "region": "Mountain West",
+      "domesticFormationFeeUsd": 425,
+      "foreignQualificationFeeUsd": 425,
+      "initialReportFeeUsd": 0,
+      "reportFrequency": "annual",
+      "periodicReportFeeUsd": 350,
+      "annualFranchiseOrMinTaxUsd": 0,
+      "statutoryYear1DomesticUsd": 425,
+      "statutory5YearDomesticUsd": 1825,
+      "reportDueSchedule": "Annual List ($150) + State Business License ($200) = $350 due every year by the last day of the anniversary month.",
+      "latePenalty": "$175 combined statutory late penalty ($75 late Annual List + $100 late State Business License).",
+      "publicationRequirement": false,
+      "formationNotes": "Total mandatory statutory startup cost is $425: $75 Articles of Organization + $150 Initial List of Managers/Members + $200 State Business License (all due at startup/within initial window).",
+      "franchiseTaxNotes": "No state corporate or personal income tax; Nevada Commerce Tax applies only to businesses with >$4 million in Nevada gross revenue. However, every LLC pays $350/year combined for the Annual List ($150) + State Business License renewal ($200).",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Nevada Secretary of State — Limited Liability Company Filing & Fee Portal",
+          "url": "https://www.nvsos.gov/sos/businesses/start-a-business/limited-liability-company"
+        },
+        {
+          "name": "Nevada Secretary of State — Business Entity Fee Schedule",
+          "url": "https://www.nvsos.gov/sos/businesses/commercial-recordings/forms-fees"
+        }
+      ],
+      "sourceUrls": "https://www.nvsos.gov/sos/businesses/start-a-business/limited-liability-company | https://www.nvsos.gov/sos/businesses/commercial-recordings/forms-fees",
+      "calculatorUrl": "https://entityfeeindex.com/nevada-llc-cost-calculator/"
+    },
+    {
+      "state": "New Jersey",
+      "stateCode": "NJ",
+      "region": "Mid-Atlantic",
+      "domesticFormationFeeUsd": 100,
+      "foreignQualificationFeeUsd": 100,
+      "initialReportFeeUsd": 0,
+      "reportFrequency": "annual",
+      "periodicReportFeeUsd": 75,
+      "annualFranchiseOrMinTaxUsd": 0,
+      "statutoryYear1DomesticUsd": 100,
+      "statutory5YearDomesticUsd": 400,
+      "reportDueSchedule": "Annual Report ($75) filed with the NJ Division of Revenue and Enterprise Services, due each year by the end of the LLC's anniversary month.",
+      "latePenalty": "Continued failure to file annual reports can lead to revocation of the LLC's charter; confirm current reinstatement fees with NJ DORES.",
+      "publicationRequirement": false,
+      "formationNotes": "Certificate of Formation statutory fee is $100 per the NJ Division of Revenue and Enterprise Services LLC filing fee schedule.",
+      "franchiseTaxNotes": "No separate Secretary of State franchise tax is listed on the LLC filing fee schedule; the $75 Annual Report is the recurring state filing. New Jersey partnership/LLC filing fees or minimum taxes administered by the Division of Taxation are not included.",
+      "lastVerifiedDate": "2026-12-21",
+      "sources": [
+        {
+          "name": "NJ Division of Revenue and Enterprise Services — Filing Fees (LLC Certificate of Formation $100, Foreign $100, Annual Report $75)",
+          "url": "https://www.state.nj.us/treasury/revenue/fees.shtml"
+        },
+        {
+          "name": "Business.NJ.gov — Taxes and Annual Report",
+          "url": "https://business.nj.gov/pages/filings-and-accounting"
+        }
+      ],
+      "sourceUrls": "https://www.state.nj.us/treasury/revenue/fees.shtml | https://business.nj.gov/pages/filings-and-accounting",
+      "calculatorUrl": "https://entityfeeindex.com/new-jersey-llc-cost-calculator/"
+    },
+    {
+      "state": "New York",
+      "stateCode": "NY",
+      "region": "Northeast",
+      "domesticFormationFeeUsd": 200,
+      "foreignQualificationFeeUsd": 250,
+      "initialReportFeeUsd": 50,
+      "reportFrequency": "biennial",
+      "periodicReportFeeUsd": 9,
+      "annualFranchiseOrMinTaxUsd": 25,
+      "statutoryYear1DomesticUsd": 275,
+      "statutory5YearDomesticUsd": 393,
+      "reportDueSchedule": "Biennial Statement ($9) due every 2 years during the calendar month of formation. Certificate of Publication ($50 + newspaper fees) due within 120 days of formation.",
+      "latePenalty": "Failure to publish within 120 days suspends the LLC's authority to carry on business in NY; missing the Biennial Statement marks the entity past due.",
+      "publicationRequirement": true,
+      "formationNotes": "Articles of Organization statutory filing fee is $200. Plus mandatory $50 Certificate of Publication filing fee (and newspaper ad costs) within 120 days.",
+      "franchiseTaxNotes": "New York levies an annual IT-204-LL LLC Filing Fee starting at $25/year for LLCs with NY-source gross income ≤ $100,000, scaling up to $4,500/year for NY gross income over $25M.",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "New York Department of State — Official LLC Fee Schedule",
+          "url": "https://dos.ny.gov/fee-schedules"
+        },
+        {
+          "name": "New York Department of State — Foreign LLC Application for Authority",
+          "url": "https://dos.ny.gov/application-authority-foreign-limited-liability-company"
+        }
+      ],
+      "sourceUrls": "https://dos.ny.gov/fee-schedules | https://dos.ny.gov/application-authority-foreign-limited-liability-company",
+      "calculatorUrl": "https://entityfeeindex.com/new-york-llc-cost-calculator/"
+    },
+    {
+      "state": "North Carolina",
+      "stateCode": "NC",
+      "region": "Southeast",
+      "domesticFormationFeeUsd": 125,
+      "foreignQualificationFeeUsd": 250,
+      "initialReportFeeUsd": 0,
+      "reportFrequency": "annual",
+      "periodicReportFeeUsd": 200,
+      "annualFranchiseOrMinTaxUsd": 0,
+      "statutoryYear1DomesticUsd": 125,
+      "statutory5YearDomesticUsd": 925,
+      "reportDueSchedule": "Annual Report ($200 paper / $203 online) due April 15 every year starting the year after formation.",
+      "latePenalty": "No immediate late dollar fine, but the Secretary of State initiates administrative dissolution proceedings if delinquent.",
+      "publicationRequirement": false,
+      "formationNotes": "Form L-01 Articles of Organization statutory filing fee is $125 (verified on sosnc.gov).",
+      "franchiseTaxNotes": "Pass-through LLCs are exempt from North Carolina corporate franchise tax, but NC's $200/year LLC Annual Report ($203 online with $3 portal fee) is among the highest standalone annual report fees in the country.",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "North Carolina Secretary of State — LLC Statutory Fee Schedule ($125 / $250 / $200)",
+          "url": "https://www.sosnc.gov/fees/by_title/_Business_Registration_Limited_liability_companies"
+        },
+        {
+          "name": "North Carolina Secretary of State — Annual Report Due Dates",
+          "url": "https://www.sosnc.gov/divisions/Business_Registration/annual_report_due_dates"
+        }
+      ],
+      "sourceUrls": "https://www.sosnc.gov/fees/by_title/_Business_Registration_Limited_liability_companies | https://www.sosnc.gov/divisions/Business_Registration/annual_report_due_dates",
+      "calculatorUrl": "https://entityfeeindex.com/north-carolina-llc-cost-calculator/"
+    },
+    {
+      "state": "Ohio",
+      "stateCode": "OH",
+      "region": "Midwest",
+      "domesticFormationFeeUsd": 99,
+      "foreignQualificationFeeUsd": 99,
+      "initialReportFeeUsd": 0,
+      "reportFrequency": "none",
+      "periodicReportFeeUsd": 0,
+      "annualFranchiseOrMinTaxUsd": 0,
+      "statutoryYear1DomesticUsd": 99,
+      "statutory5YearDomesticUsd": 99,
+      "reportDueSchedule": "No annual or biennial report required for Ohio LLCs.",
+      "latePenalty": "None for annual reports (not applicable to LLCs).",
+      "publicationRequirement": false,
+      "formationNotes": "Form 610 Articles of Organization statutory filing fee is $99 (verified on ohiosos.gov).",
+      "franchiseTaxNotes": "Ohio LLCs have NO annual report and $0 ongoing Secretary of State renewal fees. Ohio's Commercial Activity Tax (CAT) applies only to businesses with over $6 million in annual Ohio taxable gross receipts (2025–2026 exemption threshold).",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Ohio Secretary of State — Business Filing Forms & Fee Schedule ($99 Domestic & Foreign)",
+          "url": "https://www.ohiosos.gov/business/business-filing-forms"
+        }
+      ],
+      "sourceUrls": "https://www.ohiosos.gov/business/business-filing-forms",
+      "calculatorUrl": "https://entityfeeindex.com/ohio-llc-cost-calculator/"
+    },
+    {
+      "state": "Pennsylvania",
+      "stateCode": "PA",
+      "region": "Mid-Atlantic",
+      "domesticFormationFeeUsd": 125,
+      "foreignQualificationFeeUsd": 250,
+      "initialReportFeeUsd": 0,
+      "reportFrequency": "annual",
+      "periodicReportFeeUsd": 7,
+      "annualFranchiseOrMinTaxUsd": 0,
+      "statutoryYear1DomesticUsd": 125,
+      "statutory5YearDomesticUsd": 153,
+      "reportDueSchedule": "Annual Report ($7) due between January 1 and September 30 every year for domestic and foreign LLCs.",
+      "latePenalty": "No dollar late fee during the transition period, but administrative dissolution/cancellation enforcement for non-filing begins in 2027 (verified on pa.gov).",
+      "publicationRequirement": false,
+      "formationNotes": "Certificate of Organization (DSCB:15-8821) statutory filing fee is $125 via PA Business Filing Services.",
+      "franchiseTaxNotes": "Pennsylvania replaced its old $70 decennial report with a new mandatory $7/year Annual Report (Act 122, effective 2025 and ongoing in 2026; verified on pa.gov). No corporate franchise tax for pass-through LLCs.",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Pennsylvania Department of State — Annual Reports ($7 Fee & Sept 30 LLC Deadline)",
+          "url": "https://www.pa.gov/agencies/dos/programs/business/types-of-filings-and-registrations/annual-reports.html"
+        },
+        {
+          "name": "Pennsylvania Department of State — Business Fees & Payments",
+          "url": "https://www.pa.gov/agencies/dos/resources/business-resources/fees-and-payments.html"
+        }
+      ],
+      "sourceUrls": "https://www.pa.gov/agencies/dos/programs/business/types-of-filings-and-registrations/annual-reports.html | https://www.pa.gov/agencies/dos/resources/business-resources/fees-and-payments.html",
+      "calculatorUrl": "https://entityfeeindex.com/pennsylvania-llc-cost-calculator/"
+    },
+    {
+      "state": "Texas",
+      "stateCode": "TX",
+      "region": "South",
+      "domesticFormationFeeUsd": 300,
+      "foreignQualificationFeeUsd": 750,
+      "initialReportFeeUsd": 0,
+      "reportFrequency": "annual",
+      "periodicReportFeeUsd": 0,
+      "annualFranchiseOrMinTaxUsd": 0,
+      "statutoryYear1DomesticUsd": 300,
+      "statutory5YearDomesticUsd": 300,
+      "reportDueSchedule": "Public Information Report (and Franchise Tax Report if >$2.65M revenue) due May 15 each year.",
+      "latePenalty": "$50 late filing penalty per overdue report, plus 5%–10% penalty on any unpaid tax if revenue exceeds $2.65M.",
+      "publicationRequirement": false,
+      "formationNotes": "Form 205 Certificate of Formation statutory filing fee is $300 (SOSDirect adds a 2.7% credit card convenience fee if paid by card).",
+      "franchiseTaxNotes": "For 2026 reports, the Texas Franchise Tax No Tax Due threshold is $2.65 million in annualized total revenue (verified on comptroller.texas.gov). Entities at or below $2.65M owe $0 franchise tax and do not file a No Tax Due Report, but MUST still file an annual Public Information Report (PIR) at $0 fee.",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Texas Comptroller — 2026 Franchise Tax Report Forms & $2.65M Threshold",
+          "url": "https://comptroller.texas.gov/taxes/franchise/forms/2026-franchise.php"
+        },
+        {
+          "name": "Texas Secretary of State — Form 205 LLC Certificate of Formation Instructions",
+          "url": "https://www.sos.state.tx.us/corp/instructions/205.shtml"
+        }
+      ],
+      "sourceUrls": "https://comptroller.texas.gov/taxes/franchise/forms/2026-franchise.php | https://www.sos.state.tx.us/corp/instructions/205.shtml",
+      "calculatorUrl": "https://entityfeeindex.com/texas-llc-cost-calculator/"
+    },
+    {
+      "state": "Virginia",
+      "stateCode": "VA",
+      "region": "Mid-Atlantic",
+      "domesticFormationFeeUsd": 100,
+      "foreignQualificationFeeUsd": 100,
+      "initialReportFeeUsd": 0,
+      "reportFrequency": "annual",
+      "periodicReportFeeUsd": 50,
+      "annualFranchiseOrMinTaxUsd": 0,
+      "statutoryYear1DomesticUsd": 100,
+      "statutory5YearDomesticUsd": 300,
+      "reportDueSchedule": "Annual registration fee ($50) due on or before the last day of the month in which the LLC was organized or registered.",
+      "latePenalty": "$25 penalty for LLCs and other non-corporate business types not paid by the due date (Virginia SCC); continued non-payment leads to cancellation.",
+      "publicationRequirement": false,
+      "formationNotes": "Form a new Virginia LLC (LLC1011) statutory fee is $100 per the Virginia SCC fee schedule.",
+      "franchiseTaxNotes": "Virginia LLCs pay a $50 annual registration fee instead of an annual report; no minimum franchise tax applies to LLCs.",
+      "lastVerifiedDate": "2026-12-21",
+      "sources": [
+        {
+          "name": "Virginia SCC — Virginia Limited Liability Companies (Form a new Virginia LLC $100)",
+          "url": "https://www.scc.virginia.gov/businesses/forms-and-fees/virginia-limited-liability-companies/"
+        },
+        {
+          "name": "Virginia SCC — Foreign Limited Liability Companies (Register a new Foreign LLC $100)",
+          "url": "https://www.scc.virginia.gov/businesses/forms-and-fees/foreign-limited-liability-companies/"
+        },
+        {
+          "name": "Virginia SCC — Annual Registration Fees (LLC $50; $25 late penalty for LLCs)",
+          "url": "https://www.scc.virginia.gov/businesses/business-faqs/annual-registration-fees/"
+        }
+      ],
+      "sourceUrls": "https://www.scc.virginia.gov/businesses/forms-and-fees/virginia-limited-liability-companies/ | https://www.scc.virginia.gov/businesses/forms-and-fees/foreign-limited-liability-companies/ | https://www.scc.virginia.gov/businesses/business-faqs/annual-registration-fees/",
+      "calculatorUrl": "https://entityfeeindex.com/virginia-llc-cost-calculator/"
+    },
+    {
+      "state": "Washington",
+      "stateCode": "WA",
+      "region": "Pacific Northwest",
+      "domesticFormationFeeUsd": 200,
+      "foreignQualificationFeeUsd": 200,
+      "initialReportFeeUsd": 10,
+      "reportFrequency": "annual",
+      "periodicReportFeeUsd": 70,
+      "annualFranchiseOrMinTaxUsd": 0,
+      "statutoryYear1DomesticUsd": 210,
+      "statutory5YearDomesticUsd": 490,
+      "reportDueSchedule": "Initial Report ($10) due within 120 days of formation; Annual Report ($70, verified on sos.wa.gov) due by the end of the anniversary month each year.",
+      "latePenalty": "$25 delinquency fee ($95 total for a delinquent annual report); administrative dissolution follows if unresolved.",
+      "publicationRequirement": false,
+      "formationNotes": "Certificate of Formation is $200 online ($180 by mail; online includes expedited electronic processing).",
+      "franchiseTaxNotes": "No state personal or corporate income tax. However, Washington levies a Business & Occupation (B&O) gross receipts tax administered by WA Dept. of Revenue (small business credits often offset B&O for lower-revenue LLCs).",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Washington Secretary of State — Official Fee Schedule ($180/$200 Formation, $70 Annual Report)",
+          "url": "https://www.sos.wa.gov/corporations-charities/frequently-asked-questions-faqs/fee-scheduleexpedited-service"
+        },
+        {
+          "name": "Washington Secretary of State — Online Annual Report Filing",
+          "url": "https://www.sos.wa.gov/corporations-charities/business-entities"
+        }
+      ],
+      "sourceUrls": "https://www.sos.wa.gov/corporations-charities/frequently-asked-questions-faqs/fee-scheduleexpedited-service | https://www.sos.wa.gov/corporations-charities/business-entities",
+      "calculatorUrl": "https://entityfeeindex.com/washington-llc-cost-calculator/"
+    },
+    {
+      "state": "Wyoming",
+      "stateCode": "WY",
+      "region": "Mountain West",
+      "domesticFormationFeeUsd": 100,
+      "foreignQualificationFeeUsd": 150,
+      "initialReportFeeUsd": 0,
+      "reportFrequency": "annual",
+      "periodicReportFeeUsd": 60,
+      "annualFranchiseOrMinTaxUsd": 0,
+      "statutoryYear1DomesticUsd": 100,
+      "statutory5YearDomesticUsd": 340,
+      "reportDueSchedule": "Due on the 1st day of the anniversary month of formation/qualification each year.",
+      "latePenalty": "No immediate dollar late fee, but the LLC becomes delinquent and faces administrative dissolution 60 days after the due date.",
+      "publicationRequirement": false,
+      "formationNotes": "Articles of Organization statutory fee is $100 ($102 when filed online with the $2 portal convenience fee).",
+      "franchiseTaxNotes": "No state corporate or personal income tax. Annual Report license tax is $60 minimum (or $0.0002 per dollar of assets located and employed in Wyoming, whichever is greater; $62 online).",
+      "lastVerifiedDate": "2026-12-20",
+      "sources": [
+        {
+          "name": "Wyoming Secretary of State — Business Filing Fee Schedule",
+          "url": "https://sos.wyo.gov/Business/docs/BusinessFees-Effective-07.01.2021.pdf"
+        },
+        {
+          "name": "Wyoming Secretary of State — Business Division Portal",
+          "url": "https://sos.wyo.gov/Business/Default.aspx"
+        }
+      ],
+      "sourceUrls": "https://sos.wyo.gov/Business/docs/BusinessFees-Effective-07.01.2021.pdf | https://sos.wyo.gov/Business/Default.aspx",
+      "calculatorUrl": "https://entityfeeindex.com/wyoming-llc-cost-calculator/"
+    }
+  ]
+}

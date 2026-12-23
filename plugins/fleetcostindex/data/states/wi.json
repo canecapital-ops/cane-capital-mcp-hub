@@ -1,0 +1,32 @@
+{
+ "slug": "wisconsin",
+ "code": "WI",
+ "name": "Wisconsin",
+ "quarter": "4Q 2026",
+ "iftaMatrixUpdated": "2026-12-21",
+ "lastVerifiedDate": "2026-12-21",
+ "dieselRate": 0.329,
+ "gasolineRate": 0.329,
+ "surchargeRate": 0,
+ "splitRateNote": null,
+ "iftaSourceUrl": "https://www.iftach.org/taxmatrix4/Taxmatrix.php?QY=4Q2026",
+ "stateAgencyName": "Wisconsin Department of Transportation — Motor Carriers & Truckers",
+ "stateAgencyUrl": "https://wisconsindot.gov/Pages/dmv/com-drv-vehs/mtr-car-trkr/default.aspx",
+ "irpNote": "Wisconsin-based interstate carriers register IRP apportioned plates and IFTA licenses through WisDOT Motor Carrier Services.",
+ "fuelPermitNote": "Qualified motor vehicles (26,001+ lbs GVW or 3+ axles) without an IFTA license must buy a temporary Wisconsin trip/fuel permit before operating in the state; confirm current permit terms with Wisconsin Department of Transportation.",
+ "corridorHighlights": "At $0.3290/gal for Special Diesel in 4Q 2026, Wisconsin is below neighboring Illinois ($0.7380/gal), so carriers fueling in Wisconsin and running Chicago-area miles often owe the difference on their quarterly IFTA return.",
+ "faqs": [
+  {
+   "q": "What is the Wisconsin IFTA diesel fuel tax rate for 4Q 2026?",
+   "a": "Per the official IFTA, Inc. 4Q 2026 Tax Matrix (checked Dec 21, 2026), Wisconsin gasoline and Special Diesel are both taxed at $0.3290 per U.S. gallon, with no separate IFTA surcharge."
+  },
+  {
+   "q": "When are Wisconsin quarterly IFTA returns due?",
+   "a": "IFTA returns are due by the last day of the month following each quarter: April 30 (Q1), July 31 (Q2), October 31 (Q3), and January 31 (Q4)."
+  },
+  {
+   "q": "How do I calculate net Wisconsin IFTA tax owed?",
+   "a": "Divide Wisconsin taxable miles by your fleet's quarterly MPG to get Wisconsin taxable gallons, subtract tax-paid diesel gallons purchased in Wisconsin, and multiply the net gallons by $0.3290."
+  }
+ ]
+}

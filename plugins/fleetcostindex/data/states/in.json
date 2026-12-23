@@ -1,0 +1,32 @@
+{
+  "slug": "indiana",
+  "code": "IN",
+  "name": "Indiana",
+  "quarter": "4Q 2026",
+  "iftaMatrixUpdated": "2026-12-17",
+  "lastVerifiedDate": "2026-12-20",
+  "dieselRate": 0.63,
+  "gasolineRate": 0.37,
+  "surchargeRate": 0,
+  "splitRateNote": "Indiana Special Diesel remained $0.6300/gal throughout 4Q 2026 (note: Indiana's separate $0.6300 surcharge row on the 4Q 2026 matrix applies to Propane only, not diesel; Gasoline resumed $0.3700/gal on 12/5/2026).",
+  "iftaSourceUrl": "https://www.iftach.org/taxmatrix4/Taxmatrix.php?QY=4Q2026",
+  "stateAgencyName": "Indiana Department of Revenue — Motor Carrier Services",
+  "stateAgencyUrl": "https://www.in.gov/dor/motor-carrier-services/fuel-tax/new-ifta-account-registration-checklist/",
+  "irpNote": "Indiana Department of Revenue Motor Carrier Services administers both IFTA and IRP accounts through INTIME / Motor Carrier portals.",
+  "fuelPermitNote": "Non-IFTA interstate carriers traversing Indiana's I-65, I-70, I-69, or I-80/I-90 corridors require an Indiana Trip Permit before entry.",
+  "corridorHighlights": "Known as the Crossroads of America, Indiana charges $0.6300/gal on Special Diesel in 4Q 2026 (combining its motor fuel tax and surcharge into the published IFTA diesel rate). High I-65/I-70/I-80 transit miles make Indiana one of the top Midwest IFTA cost drivers.",
+  "faqs": [
+    {
+      "q": "What is the Indiana IFTA diesel tax rate for 4Q 2026?",
+      "a": "Per the official IFTA, Inc. 4Q 2026 Tax Matrix, Indiana Special Diesel and Biodiesel are taxed at $0.6300 per U.S. gallon throughout the entire quarter."
+    },
+    {
+      "q": "Does Indiana still have a separate diesel surcharge line on IFTA?",
+      "a": "No. In 4Q 2026, Indiana's $0.6300/gal Special Diesel rate is reported on the main diesel line; the separate Indiana SurChg row ($0.6300) on the 4Q 2026 IFTA matrix applies only to Propane."
+    },
+    {
+      "q": "Does Indiana tax electric or hydrogen commercial trucks under IFTA?",
+      "a": "Yes. Per IFTA Footnote #31, Indiana taxes Electricity, Hydrogen, and Hythane at $0.0800 per taxable mile traveled on Indiana roads."
+    }
+  ]
+}

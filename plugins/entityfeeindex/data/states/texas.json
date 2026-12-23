@@ -1,0 +1,45 @@
+{
+  "slug": "texas",
+  "name": "Texas",
+  "code": "TX",
+  "region": "South",
+  "lastVerifiedDate": "2026-12-20",
+  "domesticFormationFee": 300,
+  "domesticNotes": "Form 205 Certificate of Formation statutory filing fee is $300 (SOSDirect adds a 2.7% credit card convenience fee if paid by card).",
+  "foreignQualificationFee": 750,
+  "foreignNotes": "Form 304 Application for Registration of a Foreign LLC is $750—one of the highest foreign qualification fees in the US.",
+  "initialReportFee": 0,
+  "reportFrequency": "annual",
+  "reportFee": 0,
+  "annualFranchiseOrMinTax": 0,
+  "franchiseTaxNotes": "For 2026 reports, the Texas Franchise Tax No Tax Due threshold is $2.65 million in annualized total revenue (verified on comptroller.texas.gov). Entities at or below $2.65M owe $0 franchise tax and do not file a No Tax Due Report, but MUST still file an annual Public Information Report (PIR) at $0 fee.",
+  "reportDueSchedule": "Public Information Report (and Franchise Tax Report if >$2.65M revenue) due May 15 each year.",
+  "latePenalty": "$50 late filing penalty per overdue report, plus 5%–10% penalty on any unpaid tax if revenue exceeds $2.65M.",
+  "processingNotes": "Filed online via Texas SOSDirect (sos.state.tx.us); typical approval in 2–5 business days.",
+  "publicationRequirement": false,
+  "publicationNotes": "No newspaper publication requirement.",
+  "sources": [
+    {
+      "label": "Texas Comptroller — 2026 Franchise Tax Report Forms & $2.65M Threshold",
+      "url": "https://comptroller.texas.gov/taxes/franchise/forms/2026-franchise.php"
+    },
+    {
+      "label": "Texas Secretary of State — Form 205 LLC Certificate of Formation Instructions",
+      "url": "https://www.sos.state.tx.us/corp/instructions/205.shtml"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why is forming a Delaware or Wyoming LLC expensive if I live in Texas?",
+      "a": "Texas charges $750 to foreign-qualify an out-of-state LLC—2.5× the $300 domestic Texas LLC formation fee. Forming directly in Texas saves $450 on Day 1 plus eliminates a second state's annual tax and registered agent fee."
+    },
+    {
+      "q": "What is the Texas Franchise Tax threshold for 2026?",
+      "a": "Per the Texas Comptroller, the 2026 No Tax Due threshold is $2.65 million in annualized total revenue. LLCs at or below $2.65M pay $0 tax and only file a $0 Public Information Report (PIR) by May 15."
+    },
+    {
+      "q": "Does a Texas LLC have an annual report fee?",
+      "a": "No. Filing the required annual Public Information Report (PIR) with the Texas Comptroller carries a $0 statutory fee, though late filing incurs a $50 penalty."
+    }
+  ]
+}

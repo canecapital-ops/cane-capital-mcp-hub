@@ -1,0 +1,32 @@
+{
+  "slug": "florida",
+  "code": "FL",
+  "name": "Florida",
+  "quarter": "4Q 2026",
+  "iftaMatrixUpdated": "2026-12-17",
+  "lastVerifiedDate": "2026-12-20",
+  "dieselRate": 0.4097,
+  "gasolineRate": 0.411,
+  "surchargeRate": 0,
+  "splitRateNote": null,
+  "iftaSourceUrl": "https://www.iftach.org/taxmatrix4/Taxmatrix.php?QY=4Q2026",
+  "stateAgencyName": "Florida Department of Highway Safety and Motor Vehicles (FLHSMV)",
+  "stateAgencyUrl": "https://www.flhsmv.gov/driver-licenses-id-cards/commercial-motor-vehicle-drivers/international-fuel-tax-agreement/",
+  "irpNote": "Florida administers both IFTA and IRP through FLHSMV's Bureau of Commercial Vehicle and Driver Services.",
+  "fuelPermitNote": "Out-of-state qualified carriers without IFTA decals must obtain a Florida temporary fuel use permit before entering on I-10, I-75, or I-95.",
+  "corridorHighlights": "Florida's 4Q 2026 Special Diesel rate is $0.4097/gal (slightly higher than Georgia's $0.3730/gal). Carriers running I-95 and I-75 produce/port lanes should track deadhead miles carefully because every Florida mile carries a $0.4097/gal fuel tax obligation.",
+  "faqs": [
+    {
+      "q": "What is the Florida IFTA diesel tax rate for 4Q 2026?",
+      "a": "Per the official IFTA, Inc. 4Q 2026 Tax Matrix, Florida's Special Diesel and Biodiesel rate is $0.4097 per U.S. gallon (Gasoline is $0.4110/gal)."
+    },
+    {
+      "q": "Which agency handles Florida IFTA filings?",
+      "a": "The Florida Department of Highway Safety and Motor Vehicles (FLHSMV) manages Florida IFTA licenses, decals, and quarterly returns."
+    },
+    {
+      "q": "Do I have to file a Florida IFTA return if I drove zero miles?",
+      "a": "Yes. Active IFTA licensees must file a zero-mile return every quarter by the deadline to avoid late-filing penalties ($50 or 10% of net tax due, whichever is greater)."
+    }
+  ]
+}

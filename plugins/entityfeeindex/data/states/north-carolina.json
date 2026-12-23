@@ -1,0 +1,45 @@
+{
+  "slug": "north-carolina",
+  "name": "North Carolina",
+  "code": "NC",
+  "region": "Southeast",
+  "lastVerifiedDate": "2026-12-20",
+  "domesticFormationFee": 125,
+  "domesticNotes": "Form L-01 Articles of Organization statutory filing fee is $125 (verified on sosnc.gov).",
+  "foreignQualificationFee": 250,
+  "foreignNotes": "Form L-09 Application for Certificate of Authority is $250 (verified on sosnc.gov).",
+  "initialReportFee": 0,
+  "reportFrequency": "annual",
+  "reportFee": 200,
+  "annualFranchiseOrMinTax": 0,
+  "franchiseTaxNotes": "Pass-through LLCs are exempt from North Carolina corporate franchise tax, but NC's $200/year LLC Annual Report ($203 online with $3 portal fee) is among the highest standalone annual report fees in the country.",
+  "reportDueSchedule": "Annual Report ($200 paper / $203 online) due April 15 every year starting the year after formation.",
+  "latePenalty": "No immediate late dollar fine, but the Secretary of State initiates administrative dissolution proceedings if delinquent.",
+  "processingNotes": "Filed online via North Carolina Secretary of State (sosnc.gov); standard turnaround ~5–7 business days.",
+  "publicationRequirement": false,
+  "publicationNotes": "No newspaper publication requirement.",
+  "sources": [
+    {
+      "label": "North Carolina Secretary of State — LLC Statutory Fee Schedule ($125 / $250 / $200)",
+      "url": "https://www.sosnc.gov/fees/by_title/_Business_Registration_Limited_liability_companies"
+    },
+    {
+      "label": "North Carolina Secretary of State — Annual Report Due Dates",
+      "url": "https://www.sosnc.gov/divisions/Business_Registration/annual_report_due_dates"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much is the North Carolina LLC Annual Report?",
+      "a": "The North Carolina LLC Annual Report statutory fee is $200 ($203 when submitted online with the $3 electronic filing fee), due April 15 each year."
+    },
+    {
+      "q": "What is the foreign LLC registration fee in North Carolina?",
+      "a": "An Application for Certificate of Authority for a foreign LLC in North Carolina costs $250—twice the $125 domestic LLC formation fee."
+    },
+    {
+      "q": "Do North Carolina LLCs pay corporate franchise tax?",
+      "a": "No, unless the LLC elects to be taxed as a C-Corporation. Pass-through LLCs only pay the $200 annual report fee to the Secretary of State."
+    }
+  ]
+}

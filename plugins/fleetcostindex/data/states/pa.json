@@ -1,0 +1,32 @@
+{
+  "slug": "pennsylvania",
+  "code": "PA",
+  "name": "Pennsylvania",
+  "quarter": "4Q 2026",
+  "iftaMatrixUpdated": "2026-12-17",
+  "lastVerifiedDate": "2026-12-20",
+  "dieselRate": 0.741,
+  "gasolineRate": 0.576,
+  "surchargeRate": 0,
+  "splitRateNote": null,
+  "iftaSourceUrl": "https://www.iftach.org/taxmatrix4/Taxmatrix.php?QY=4Q2026",
+  "stateAgencyName": "Pennsylvania Department of Revenue",
+  "stateAgencyUrl": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/motor-and-alternative-fuel-taxes/motor-carriers-road-tax",
+  "irpNote": "Pennsylvania administers Motor Carriers Road Tax (MCRT)/IFTA through the PA Department of Revenue (myPATH) and IRP plates through PennDOT.",
+  "fuelPermitNote": "Non-IFTA qualified motor vehicles entering PA must obtain a 5-day temporary fuel permit before operating on PA highways.",
+  "corridorHighlights": "At $0.7410/gal in 4Q 2026, Pennsylvania has the second-highest IFTA diesel tax rate in our top-10 freight index. Heavy I-76, I-78, I-80, and I-81 Northeast freight corridors make accurate ELD mileage capture critical to avoid costly PA MCRT audits.",
+  "faqs": [
+    {
+      "q": "What is the Pennsylvania IFTA diesel tax rate for 4Q 2026?",
+      "a": "Per the official IFTA, Inc. 4Q 2026 Tax Matrix, Pennsylvania Special Diesel and Biodiesel are taxed at $0.7410 per U.S. gallon (Gasoline is $0.5760/gal)."
+    },
+    {
+      "q": "What is Pennsylvania MCRT vs. IFTA?",
+      "a": "Pennsylvania's Motor Carriers Road Tax (MCRT) is the state statute under which PA participates in IFTA. Interstate carriers file quarterly under IFTA via the PA Department of Revenue."
+    },
+    {
+      "q": "Are Pennsylvania Turnpike miles exempt from IFTA?",
+      "a": "No. All miles traveled on the Pennsylvania Turnpike and other toll roads are fully taxable IFTA miles."
+    }
+  ]
+}

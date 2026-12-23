@@ -1,0 +1,45 @@
+{
+  "slug": "washington",
+  "name": "Washington",
+  "code": "WA",
+  "region": "Pacific Northwest",
+  "lastVerifiedDate": "2026-12-20",
+  "domesticFormationFee": 200,
+  "domesticNotes": "Certificate of Formation is $200 online ($180 by mail; online includes expedited electronic processing).",
+  "foreignQualificationFee": 200,
+  "foreignNotes": "Foreign LLC Registration Statement is $200 online ($180 by mail).",
+  "initialReportFee": 10,
+  "reportFrequency": "annual",
+  "reportFee": 70,
+  "annualFranchiseOrMinTax": 0,
+  "franchiseTaxNotes": "No state personal or corporate income tax. However, Washington levies a Business & Occupation (B&O) gross receipts tax administered by WA Dept. of Revenue (small business credits often offset B&O for lower-revenue LLCs).",
+  "reportDueSchedule": "Initial Report ($10) due within 120 days of formation; Annual Report ($70, verified on sos.wa.gov) due by the end of the anniversary month each year.",
+  "latePenalty": "$25 delinquency fee ($95 total for a delinquent annual report); administrative dissolution follows if unresolved.",
+  "processingNotes": "Online filings via WA Corporations & Charities Filing System (ccfs.sos.wa.gov) typically process within 2–3 business days.",
+  "publicationRequirement": false,
+  "publicationNotes": "No newspaper publication requirement.",
+  "sources": [
+    {
+      "label": "Washington Secretary of State — Official Fee Schedule ($180/$200 Formation, $70 Annual Report)",
+      "url": "https://www.sos.wa.gov/corporations-charities/frequently-asked-questions-faqs/fee-scheduleexpedited-service"
+    },
+    {
+      "label": "Washington Secretary of State — Online Annual Report Filing",
+      "url": "https://www.sos.wa.gov/corporations-charities/business-entities"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much is the Washington LLC Annual Report in 2026?",
+      "a": "Per the Washington Secretary of State fee schedule, the LLC Annual Report fee is $70 per year ($95 including the $25 delinquency fee if filed late)."
+    },
+    {
+      "q": "What is the Washington LLC Initial Report?",
+      "a": "Newly formed Washington LLCs must file an Initial Report ($10) within 120 days of formation unless submitted simultaneously with the Certificate of Formation."
+    },
+    {
+      "q": "Does Washington charge state income tax on LLCs?",
+      "a": "Washington has no personal or corporate income tax, though businesses must register with the Department of Revenue for Washington's Business & Occupation (B&O) gross receipts tax."
+    }
+  ]
+}

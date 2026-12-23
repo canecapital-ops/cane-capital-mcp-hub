@@ -1,0 +1,32 @@
+{
+  "slug": "north-carolina",
+  "code": "NC",
+  "name": "North Carolina",
+  "quarter": "4Q 2026",
+  "iftaMatrixUpdated": "2026-12-17",
+  "lastVerifiedDate": "2026-12-20",
+  "dieselRate": 0.41,
+  "gasolineRate": 0.41,
+  "surchargeRate": 0,
+  "splitRateNote": null,
+  "iftaSourceUrl": "https://www.iftach.org/taxmatrix4/Taxmatrix.php?QY=4Q2026",
+  "stateAgencyName": "North Carolina Department of Revenue (NCDOR)",
+  "stateAgencyUrl": "https://www.ncdor.gov/iftaintrastate-e-file",
+  "irpNote": "North Carolina IFTA accounts are administered by NCDOR (IFTA/Intrastate eFile), while IRP apportioned plates are managed by NCDMV.",
+  "fuelPermitNote": "Non-IFTA interstate carriers must secure a North Carolina temporary fuel trip permit prior to entering along I-95, I-85, I-40, or I-77.",
+  "corridorHighlights": "North Carolina's flat $0.4100/gal rate across diesel, gasoline, and alternative fuels in 4Q 2026 puts it right in the middle of East Coast freight states—close to Florida ($0.4097) and well below Pennsylvania ($0.7410).",
+  "faqs": [
+    {
+      "q": "What is the North Carolina IFTA diesel tax rate for 4Q 2026?",
+      "a": "Per the official IFTA, Inc. 4Q 2026 Tax Matrix, North Carolina taxes Special Diesel, Gasoline, and Biodiesel at $0.4100 per U.S. gallon."
+    },
+    {
+      "q": "Where do North Carolina carriers file IFTA returns?",
+      "a": "Carriers based in North Carolina file quarterly IFTA returns and order decals online via the NCDOR IFTA/Intrastate eFile portal."
+    },
+    {
+      "q": "Does North Carolina change its fuel tax rate annually?",
+      "a": "Yes. Under NC statute, NCDOR recalculates the motor fuel excise tax rate each January 1 based on population growth and CPI energy changes."
+    }
+  ]
+}

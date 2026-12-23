@@ -1,0 +1,45 @@
+{
+  "slug": "california",
+  "name": "California",
+  "code": "CA",
+  "region": "West",
+  "lastVerifiedDate": "2026-12-20",
+  "domesticFormationFee": 70,
+  "domesticNotes": "Form LLC-1 Articles of Organization statutory filing fee is $70 online via bizfile Online.",
+  "foreignQualificationFee": 70,
+  "foreignNotes": "Form LLC-5 Application to Register a Foreign LLC is $70 online via bizfile Online.",
+  "initialReportFee": 20,
+  "reportFrequency": "biennial",
+  "reportFee": 20,
+  "annualFranchiseOrMinTax": 800,
+  "franchiseTaxNotes": "Every LLC organized or doing business in California must pay the Franchise Tax Board (FTB) $800 Annual LLC Tax every year (due 15th day of the 4th month via FTB 3522; the temporary Year-1 exemption expired Jan 1, 2024). LLCs with California gross receipts ≥ $250,000 owe an additional graduated LLC fee ($900 to $11,790).",
+  "reportDueSchedule": "Initial Statement of Information ($20) due within 90 days of formation, then biennially (every 2 years) during the anniversary filing window. FTB $800 tax due annually.",
+  "latePenalty": "$250 SOS penalty for late Statement of Information; FTB assesses separate tax penalties and interest on unpaid $800 annual tax.",
+  "processingNotes": "Filed online via California Secretary of State bizfile Online (bizfileonline.sos.ca.gov); typically processed in 3–5 business days.",
+  "publicationRequirement": false,
+  "publicationNotes": "No newspaper publication requirement.",
+  "sources": [
+    {
+      "label": "California Franchise Tax Board — LLC $800 Annual Tax & Gross Receipts Fee",
+      "url": "https://www.ftb.ca.gov/file/business/types/limited-liability-company/index.html"
+    },
+    {
+      "label": "California Secretary of State — Domestic & Foreign LLC Forms",
+      "url": "https://www.sos.ca.gov/business-programs/business-entities/forms/limited-liability-companies-foreign-out-state-or-out-country"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does California still waive the $800 LLC tax for the first year in 2026?",
+      "a": "No. California's temporary first-year $800 LLC tax exemption applied only to entities formed between 2021 and 2023. In 2026, all newly formed or foreign-registered California LLCs owe the $800 annual tax starting in Year 1."
+    },
+    {
+      "q": "Can I avoid California's $800 LLC tax by forming in Wyoming or Delaware?",
+      "a": "No. If you live in or operate your business from California, California considers your out-of-state LLC to be 'doing business in California,' requiring $70 foreign registration AND the same $800/year FTB tax—plus your Wyoming or Delaware fees."
+    },
+    {
+      "q": "How often is the California LLC Statement of Information due?",
+      "a": "An initial Statement of Information ($20) is due within 90 days of formation, and a biennial Statement of Information ($20) is due every 2 years thereafter."
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "lastVerifiedDate": "2026-12-20",
+  "sourceName": "Unified Carrier Registration (UCR) Plan — Official Fee Brackets",
+  "sourceUrl": "https://plan.ucr.gov/fee-brackets/",
+  "federalRegisterNote": "2027 UCR registration portal opened October 1, 2026; annual fee due before January 1 of the registration year.",
+  "years": {
+    "2026": {
+      "effectiveDate": "2025-10-01",
+      "dueBefore": "2026-01-01",
+      "brokerLeasingFee": 46,
+      "brackets": [
+        {
+          "code": "B1",
+          "label": "0–2 vehicles",
+          "minVehicles": 0,
+          "maxVehicles": 2,
+          "carrierFee": 46,
+          "brokerFee": 46
+        },
+        {
+          "code": "B2",
+          "label": "3–5 vehicles",
+          "minVehicles": 3,
+          "maxVehicles": 5,
+          "carrierFee": 138,
+          "brokerFee": 46
+        },
+        {
+          "code": "B3",
+          "label": "6–20 vehicles",
+          "minVehicles": 6,
+          "maxVehicles": 20,
+          "carrierFee": 276,
+          "brokerFee": 46
+        },
+        {
+          "code": "B4",
+          "label": "21–100 vehicles",
+          "minVehicles": 21,
+          "maxVehicles": 100,
+          "carrierFee": 963,
+          "brokerFee": 46
+        },
+        {
+          "code": "B5",
+          "label": "101–1,000 vehicles",
+          "minVehicles": 101,
+          "maxVehicles": 1000,
+          "carrierFee": 4592,
+          "brokerFee": 46
+        },
+        {
+          "code": "B6",
+          "label": "1,001+ vehicles",
+          "minVehicles": 1001,
+          "maxVehicles": null,
+          "carrierFee": 44836,
+          "brokerFee": 46
+        }
+      ]
+    },
+    "2027": {
+      "effectiveDate": "2026-10-01",
+      "dueBefore": "2027-01-01",
+      "brokerLeasingFee": 55,
+      "brackets": [
+        {
+          "code": "B1",
+          "label": "0–2 vehicles",
+          "minVehicles": 0,
+          "maxVehicles": 2,
+          "carrierFee": 55,
+          "brokerFee": 55
+        },
+        {
+          "code": "B2",
+          "label": "3–5 vehicles",
+          "minVehicles": 3,
+          "maxVehicles": 5,
+          "carrierFee": 167,
+          "brokerFee": 55
+        },
+        {
+          "code": "B3",
+          "label": "6–20 vehicles",
+          "minVehicles": 6,
+          "maxVehicles": 20,
+          "carrierFee": 333,
+          "brokerFee": 55
+        },
+        {
+          "code": "B4",
+          "label": "21–100 vehicles",
+          "minVehicles": 21,
+          "maxVehicles": 100,
+          "carrierFee": 1163,
+          "brokerFee": 55
+        },
+        {
+          "code": "B5",
+          "label": "101–1,000 vehicles",
+          "minVehicles": 101,
+          "maxVehicles": 1000,
+          "carrierFee": 5548,
+          "brokerFee": 55
+        },
+        {
+          "code": "B6",
+          "label": "1,001+ vehicles",
+          "minVehicles": 1001,
+          "maxVehicles": null,
+          "carrierFee": 54165,
+          "brokerFee": 55
+        }
+      ]
+    }
+  }
+}

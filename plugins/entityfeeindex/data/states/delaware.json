@@ -1,0 +1,45 @@
+{
+  "slug": "delaware",
+  "name": "Delaware",
+  "code": "DE",
+  "region": "Mid-Atlantic",
+  "lastVerifiedDate": "2026-12-20",
+  "domesticFormationFee": 110,
+  "domesticNotes": "Certificate of Formation statutory filing fee is $110 (includes $90 base + $20 county/copy statutory adjustment enacted under DE HB 154).",
+  "foreignQualificationFee": 200,
+  "foreignNotes": "Certificate of Registration of Foreign LLC is $200 plus Certificate of Good Standing from home jurisdiction.",
+  "initialReportFee": 0,
+  "reportFrequency": "none",
+  "reportFee": 0,
+  "annualFranchiseOrMinTax": 400,
+  "franchiseTaxNotes": "Delaware LLCs do not file an annual report, but must pay a flat $400 Annual LLC Tax to the Division of Corporations (verified on corp.delaware.gov; increased from $300).",
+  "reportDueSchedule": "Annual LLC Tax ($400) due on or before June 1 each calendar year.",
+  "latePenalty": "$200 flat statutory penalty plus 1.5% monthly interest on unpaid tax and penalty.",
+  "processingNotes": "Standard processing via Delaware Division of Corporations (corp.delaware.gov) typically 3–10 business days; 24-hour ($50–$100) and same-day expedited options available.",
+  "publicationRequirement": false,
+  "publicationNotes": "No newspaper publication requirement.",
+  "sources": [
+    {
+      "label": "Delaware Division of Corporations — LLC/LP/GP Annual Tax Instructions ($400)",
+      "url": "https://corp.delaware.gov/alt-entitytaxinstructions/"
+    },
+    {
+      "label": "Delaware Division of Corporations — How to Form a New Business Entity",
+      "url": "https://corp.delaware.gov/howtoform/"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much is the Delaware LLC annual tax in 2026?",
+      "a": "Delaware LLCs owe a flat $400 annual tax due on or before June 1 each year. No separate annual information report is required for LLCs."
+    },
+    {
+      "q": "Is forming a Delaware LLC cheaper if I operate in another state?",
+      "a": "Usually not for a single-state small business. If you operate physically in another state (such as California, Texas, or Florida), you must also foreign-qualify your Delaware LLC in your home state—paying both Delaware's $110 formation + $400/yr tax AND your home state's foreign registration and annual fees."
+    },
+    {
+      "q": "What is the penalty for paying the Delaware LLC tax late?",
+      "a": "Missing the June 1 deadline triggers a $200 statutory penalty plus 1.5% interest per month on the unpaid tax and penalty."
+    }
+  ]
+}

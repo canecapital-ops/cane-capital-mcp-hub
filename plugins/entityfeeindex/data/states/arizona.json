@@ -1,0 +1,45 @@
+{
+  "slug": "arizona",
+  "name": "Arizona",
+  "code": "AZ",
+  "region": "Southwest",
+  "lastVerifiedDate": "2026-12-20",
+  "domesticFormationFee": 50,
+  "domesticNotes": "Articles of Organization statutory fee is $50 standard ($85 expedited) via Arizona Corporation Commission (eCorp).",
+  "foreignQualificationFee": 150,
+  "foreignNotes": "Foreign Registration Statement is $150 standard ($185 expedited).",
+  "initialReportFee": 0,
+  "reportFrequency": "none",
+  "reportFee": 0,
+  "annualFranchiseOrMinTax": 0,
+  "franchiseTaxNotes": "Arizona LLCs have NO annual report and NO minimum franchise tax—making Arizona's 5-year statutory SOS cost just $50 for domestic LLCs in Maricopa or Pima County.",
+  "reportDueSchedule": "No annual report required for LLCs (only keep Statutory Agent and address current).",
+  "latePenalty": "None for annual reports (not applicable to LLCs).",
+  "processingNotes": "Filed online via Arizona Corporation Commission eCorp (ecorp.azcc.gov); standard processing 2–3 weeks or +$35 for expedited (~3–5 business days).",
+  "publicationRequirement": true,
+  "publicationNotes": "LLCs with a statutory agent in Maricopa or Pima County are published online by the AZCC at $0 cost. LLCs in all other 13 Arizona counties must publish notice in a local newspaper for 3 consecutive weeks (~$60–$300).",
+  "sources": [
+    {
+      "label": "Arizona Corporation Commission — LLC Fee Schedule & Formation Portal",
+      "url": "https://azcc.gov/corporations"
+    },
+    {
+      "label": "Arizona Revised Statutes § 29-3201 — LLC Formation",
+      "url": "https://www.azleg.gov/ars/29/03201.htm"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do Arizona LLCs have to file an annual report?",
+      "a": "No. Unlike corporations, Arizona LLCs are exempt from annual reports and owe $0/year in ongoing Arizona Corporation Commission fees."
+    },
+    {
+      "q": "Do I still have to pay for newspaper publication for an Arizona LLC?",
+      "a": "Not if your LLC's statutory agent is located in Maricopa County (Phoenix) or Pima County (Tucson)—the AZCC satisfies publication automatically online at $0 cost. Other counties still require 3 weeks of local newspaper publication."
+    },
+    {
+      "q": "How much is foreign LLC registration in Arizona?",
+      "a": "Registering a foreign LLC in Arizona costs $150 standard ($185 expedited), with $0 ongoing annual report fees."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "texas",
+  "code": "TX",
+  "name": "Texas",
+  "quarter": "4Q 2026",
+  "iftaMatrixUpdated": "2026-12-17",
+  "lastVerifiedDate": "2026-12-20",
+  "dieselRate": 0.2,
+  "gasolineRate": 0.2,
+  "surchargeRate": 0,
+  "splitRateNote": null,
+  "iftaSourceUrl": "https://www.iftach.org/taxmatrix4/Taxmatrix.php?QY=4Q2026",
+  "stateAgencyName": "Texas Comptroller of Public Accounts",
+  "stateAgencyUrl": "https://comptroller.texas.gov/taxes/fuels/ifta.php",
+  "irpNote": "Texas-based interstate carriers register apportioned plates through TxDMV (IRP) alongside their Texas Comptroller IFTA license.",
+  "fuelPermitNote": "Qualified motor vehicles (26,001+ lbs GVW or 3+ axles) without an IFTA license must obtain a Texas trip/fuel permit before entering.",
+  "corridorHighlights": "At $0.2000/gal for Special Diesel, Texas has one of the lowest IFTA fuel tax rates among major freight hubs (I-10, I-35, I-20, I-45). Buying fuel in Texas while burning miles in higher-tax states typically creates an IFTA balance owed in those destination states.",
+  "faqs": [
+    {
+      "q": "What is the Texas IFTA diesel fuel tax rate for 4Q 2026?",
+      "a": "Per the official IFTA, Inc. 4Q 2026 Tax Matrix (updated Dec 17, 2026), Texas Special Diesel is taxed at $0.2000 per U.S. gallon with no separate IFTA surcharge."
+    },
+    {
+      "q": "When are Texas quarterly IFTA returns due?",
+      "a": "IFTA returns are due by the last day of the month following each quarter: April 30 (Q1), July 31 (Q2), October 31 (Q3), and January 31 (Q4). Returns are filed online via Texas Comptroller Webfile."
+    },
+    {
+      "q": "Why do carriers often owe IFTA tax when fueling in Texas?",
+      "a": "Because Texas charges only $0.2000/gal at the pump, you receive a $0.2000/gal tax-paid credit. If you burn that diesel in a higher-tax state like Illinois ($0.7380/gal) or California ($0.9790/gal), you owe the difference on your quarterly IFTA return."
+    }
+  ]
+}

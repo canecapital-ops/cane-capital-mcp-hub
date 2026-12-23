@@ -1,0 +1,41 @@
+{
+  "slug": "colorado",
+  "name": "Colorado",
+  "code": "CO",
+  "region": "Mountain West",
+  "lastVerifiedDate": "2026-12-20",
+  "domesticFormationFee": 50,
+  "domesticNotes": "Articles of Organization statutory fee is $50 online (online filing is mandatory in Colorado).",
+  "foreignQualificationFee": 100,
+  "foreignNotes": "Statement of Foreign Entity Authority is $100 online (verified on sos.state.co.us).",
+  "initialReportFee": 0,
+  "reportFrequency": "annual",
+  "reportFee": 25,
+  "annualFranchiseOrMinTax": 0,
+  "franchiseTaxNotes": "No franchise tax or minimum entity tax. One of the lowest 5-year statutory LLC total costs in the United States ($150 over 5 years).",
+  "reportDueSchedule": "Periodic Report ($25 online) due annually during the 3-month window beginning on the 1st day of the anniversary month.",
+  "latePenalty": "$50 statutory late filing penalty (verified on sos.state.co.us) if filed after the 3-month reporting window.",
+  "processingNotes": "All filings are submitted online via Colorado Secretary of State (sos.state.co.us) with instant approval.",
+  "publicationRequirement": false,
+  "publicationNotes": "No newspaper publication requirement.",
+  "sources": [
+    {
+      "label": "Colorado Secretary of State — Business Organizations Fee Schedule ($50 / $100 / $25)",
+      "url": "https://www.sos.state.co.us/pubs/info_center/fees/business.html"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does a Colorado LLC cost over 5 years?",
+      "a": "Colorado charges $50 to form a domestic LLC and $25/year for the Periodic Report—just $150 in total 5-year statutory SOS fees, making it one of the lowest-cost states in the US."
+    },
+    {
+      "q": "What is the penalty for a late Colorado Periodic Report?",
+      "a": "Per the Colorado Secretary of State fee schedule, the Periodic Report late filing penalty is $50 (on top of the $25 report fee)."
+    },
+    {
+      "q": "Can I file Colorado LLC Articles of Organization by mail?",
+      "a": "No. Colorado requires all business entity formations, foreign qualifications, and periodic reports to be filed online."
+    }
+  ]
+}

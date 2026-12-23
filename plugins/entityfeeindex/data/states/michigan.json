@@ -1,0 +1,49 @@
+{
+ "slug": "michigan",
+ "name": "Michigan",
+ "code": "MI",
+ "region": "Midwest",
+ "lastVerifiedDate": "2026-12-21",
+ "domesticFormationFee": 50,
+ "domesticNotes": "Articles of Organization fee is $50 under MCL 450.5101(1)(b) of the Michigan Limited Liability Company Act.",
+ "foreignQualificationFee": 50,
+ "foreignNotes": "Application of a foreign LLC for a certificate of authority is $50 under MCL 450.5101(1)(n).",
+ "initialReportFee": 0,
+ "reportFrequency": "annual",
+ "reportFee": 25,
+ "annualFranchiseOrMinTax": 0,
+ "franchiseTaxNotes": "Michigan LLCs file an annual statement; the $25 fee applies through September 30, 2027 (then $15 under MCL 450.5101(1)(g)). No minimum franchise tax applies to LLCs.",
+ "reportDueSchedule": "Annual Statement ($25) due February 15 each year, starting the year after formation (LLCs formed after September 30 skip the immediately following February 15).",
+ "latePenalty": "$50 penalty if the annual statement is received after the February 15 due date (LARA).",
+ "processingNotes": "Filed online through the MiBusiness Registry Portal (michigan.gov/fileonline).",
+ "publicationRequirement": false,
+ "publicationNotes": "No newspaper publication requirement.",
+ "sources": [
+  {
+   "label": "Michigan Limited Liability Company Act, MCL 450.5101 — Filing Fees (Articles $50; foreign certificate of authority $50; annual statement $25 through Sept 30, 2027)",
+   "url": "https://www.legislature.mi.gov/documents/mcl/pdf/mcl-450-5101.pdf"
+  },
+  {
+   "label": "Michigan LARA — Corporations Division FAQ (annual statement timing, February 15)",
+   "url": "https://www.michigan.gov/lara/bureau-list/cscl/corps/frequently-asked-questions"
+  },
+  {
+   "label": "Michigan LARA — Annual Reports and Annual Statements ($25 LLC; $50 penalty after February 15)",
+   "url": "https://www.michigan.gov/lara/bureau-list/cscl/corps/michigan-business-roadmap/annual-reports-and-annual-statements"
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How much does it cost to form an LLC in Michigan?",
+   "a": "Michigan charges $50 to file LLC Articles of Organization (MCL 450.5101)."
+  },
+  {
+   "q": "What is the Michigan LLC Annual Statement fee and deadline?",
+   "a": "The LLC Annual Statement is $25 and is due February 15 each year, starting the year after formation. A $50 penalty applies if it is received after February 15."
+  },
+  {
+   "q": "How much does it cost to register a foreign LLC in Michigan?",
+   "a": "A foreign LLC's application for a certificate of authority costs $50, plus the $25 Annual Statement each year."
+  }
+ ]
+}
