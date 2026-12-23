@@ -95,17 +95,45 @@ const PLUGINS = {
   },
 };
 
+// --- Added for ChatGPT directory submission: per-plugin domain-verification challenge and
+// per-hostname / per-port plugin binding. Defaults are unchanged when none of these env vars are set.
+//   OPENAI_CHALLENGE_<SLUG>   exact token served at /.well-known/openai-apps-challenge for that plugin's hostname/port
+//   OPENAI_APPS_CHALLENGE     fallback token for any host/port that is not bound to a plugin
+//   PLUGIN_PORTS              JSON map of extra listening ports to plugin slugs, e.g. {"8101":"contractorbondindex"}
+const CHALLENGES = Object.fromEntries(
+  Object.keys(PLUGINS).map((s) => [s, process.env["OPENAI_CHALLENGE_" + s.toUpperCase()]]).filter(([, v]) => v),
+);
+const PORT_PLUGINS = JSON.parse(process.env.PLUGIN_PORTS || "{}");
+function pluginFromHost(host) {
+  const first = String(host || "").split(":")[0].toLowerCase().split(".")[0];
+  return PLUGINS[first] ? first : null;
+}
+
 function sendJson(res, status, payload) {
   res.writeHead(status, { ...CORS, "content-type": "application/json; charset=utf-8" });
   res.end(JSON.stringify(payload, null, 2));
 }
 
-export function createHubServer() {
+export function createHubServer(boundSlug = null) {
   return createHttpServer(async (req, res) => {
     try {
       const origin = "http://" + (req.headers.host || HOST + ":" + PORT);
       const parsed = new URL(req.url || "/", origin);
-      const pathname = parsed.pathname;
+      let pathname = parsed.pathname;
+      const bound = boundSlug || pluginFromHost(req.headers.host);
+
+      if (pathname === "/.well-known/openai-apps-challenge" && (req.method === "GET" || req.method === "HEAD")) {
+        const token = (bound && CHALLENGES[bound]) || process.env.OPENAI_APPS_CHALLENGE;
+        if (token) {
+          res.writeHead(200, { ...CORS, "content-type": "text/plain; charset=utf-8", "cache-control": "no-store" });
+          res.end(req.method === "HEAD" ? undefined : token);
+        } else {
+          res.writeHead(404, { ...CORS, "content-type": "text/plain; charset=utf-8" });
+          res.end("Not found");
+        }
+        return;
+      }
+      if (bound && (pathname === "/mcp" || pathname.startsWith("/mcp/"))) pathname = "/" + bound + pathname;
 
       if (req.method === "OPTIONS") {
         res.writeHead(204, CORS);
@@ -167,6 +195,10 @@ export function createHubServer() {
 
 if (import.meta.url === "file://" + process.argv[1]) {
   const server = createHubServer();
+  for (const [port, slug] of Object.entries(PORT_PLUGINS)) {
+    if (!PLUGINS[slug]) continue;
+    createHubServer(slug).listen(Number(port), HOST, () => console.log("  port " + port + " -> /" + slug + "/mcp (host-bound)"));
+  }
   server.listen(PORT, HOST, () => {
     console.log("Cane Capital MCP Hub listening on http://" + HOST + ":" + PORT);
     for (const s of Object.keys(PLUGINS)) {
